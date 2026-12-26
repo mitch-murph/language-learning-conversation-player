@@ -1,0 +1,105 @@
+{
+  "id": "ko-at-the-market",
+  "title": "At the market",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "shopping"
+  ],
+  "createdAt": "2026-12-26T12:45:58.523Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "어서 오세요!",
+      "translation": "Welcome!",
+      "romanization": "eoseo oseyo!",
+      "audioHash": "c4fed9679b86"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "안녕하세요. 이거 얼마예요?",
+      "translation": "Hello. How much is this?",
+      "romanization": "annyeonghaseyo. igeo eolmayeyo?",
+      "audioHash": "ffb213c5fbf1"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "천 원이에요.",
+      "translation": "It's one thousand won.",
+      "romanization": "cheon won-ieyo",
+      "audioHash": "6094e5bcfc25"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "두 개 주세요.",
+      "translation": "Two, please.",
+      "romanization": "du gae juseyo",
+      "audioHash": "cda10ceb2d66"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "네, 여기 있어요.",
+      "translation": "Sure, here you are.",
+      "romanization": "ne, yeogi isseoyo",
+      "audioHash": "7acedcd72c2b"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "감사합니다.",
+      "translation": "Thank you.",
+      "romanization": "gamsahamnida",
+      "audioHash": "7db8111d7eb7"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true,
+      "audioHash": "5d55c867b53a"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "audioHash": "ec309f4602cc"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true,
+      "audioHash": "996b39935439"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true,
+      "audioHash": "6ff40db78792"
+    },
+    {
+      "n": 10,
+      "speaker": "A",
+      "text": "또 오세요!",
+      "translation": "Come again!",
+      "romanization": "tto oseyo!",
+      "audioHash": "4b9dda679a24"
+    }
+  ]
+}

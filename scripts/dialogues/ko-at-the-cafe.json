@@ -1,0 +1,68 @@
+{
+  "title": "At the café",
+  "difficulty": "easy",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "café"
+  ],
+  "knownLines": "4/8",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "커피 좋아해요?",
+      "translation": "Do you like coffee?",
+      "romanization": "keopi joahaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "네, 좋아해요.",
+      "translation": "Yes, I do.",
+      "romanization": "ne, joahaeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "known": false
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "At the market",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "tags": [
+    "shopping"
+  ],
+  "knownLines": "1/12",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Em mua gì vậy?",
+      "translation": "What would you like to buy?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Chị ơi, trái này bao nhiêu tiền?",
+      "translation": "Excuse me, how much is this fruit?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Ba chục ngàn một ký đó em.",
+      "translation": "Thirty thousand a kilo.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Mắc quá! Bớt chút được hông chị?",
+      "translation": "That's expensive! Can you lower it a bit?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Thôi được, chị tính em hai mươi lăm ngàn nè.",
+      "translation": "All right, I'll charge you twenty-five thousand.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Vậy cho em một ký.",
+      "translation": "Then I'll take one kilo.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Nhà vệ sinh ở đâu?",
+      "translation": "Where is the toilet?",
+      "romanization": "",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Ở đằng kia nè em.",
+      "translation": "It's over there.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Em cảm ơn chị.",
+      "translation": "Thank you.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Em tên là gì?",
+      "translation": "What is your name?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Em tên là Mitchell.",
+      "translation": "My name is Mitchell.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Rất vui được gặp em.",
+      "translation": "Nice to meet you.",
+      "romanization": "",
+      "known": false
+    }
+  ]
+}

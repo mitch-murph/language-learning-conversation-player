@@ -1,0 +1,83 @@
+{
+  "title": "At the café",
+  "difficulty": "easy",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "tags": [
+    "café"
+  ],
+  "knownLines": "5/10",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Bạn tên là gì?",
+      "translation": "What is your name?",
+      "romanization": "",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Mình tên là Mitchell.",
+      "translation": "My name is Mitchell.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Rất vui được gặp bạn.",
+      "translation": "Nice to meet you.",
+      "romanization": "",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Rất vui được gặp bạn.",
+      "translation": "Nice to meet you.",
+      "romanization": "",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn có uống cà phê hông?",
+      "translation": "Would you like some coffee?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, có. Cảm ơn bạn.",
+      "translation": "Yes, thank you.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Nhà vệ sinh ở đâu?",
+      "translation": "Where is the toilet?",
+      "romanization": "",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Ở đằng kia nè.",
+      "translation": "It's over there.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Nhà vệ sinh ở đâu?",
+      "translation": "Where is the toilet?",
+      "romanization": "",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Ở đằng kia nè.",
+      "translation": "It's over there.",
+      "romanization": "",
+      "known": false
+    }
+  ]
+}

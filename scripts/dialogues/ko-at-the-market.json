@@ -1,0 +1,89 @@
+{
+  "title": "At the market",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "shopping"
+  ],
+  "knownLines": "3/11",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "어서 오세요!",
+      "translation": "Welcome!",
+      "romanization": "eoseo oseyo!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "안녕하세요. 이거 얼마예요?",
+      "translation": "Hello. How much is this?",
+      "romanization": "annyeonghaseyo. igeo eolmayeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "천 원이에요.",
+      "translation": "It's one thousand won.",
+      "romanization": "cheon won-ieyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "두 개 주세요.",
+      "translation": "Two, please.",
+      "romanization": "du gae juseyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네, 여기 있어요.",
+      "translation": "Sure, here you are.",
+      "romanization": "ne, yeogi isseoyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "감사합니다.",
+      "translation": "Thank you.",
+      "romanization": "gamsahamnida",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "또 오세요!",
+      "translation": "Come again!",
+      "romanization": "tto oseyo!",
+      "known": false
+    }
+  ]
+}

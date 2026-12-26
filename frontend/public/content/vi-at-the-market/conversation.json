@@ -1,0 +1,99 @@
+{
+  "id": "vi-at-the-market",
+  "title": "At the market",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 1,
+  "tags": [
+    "shopping"
+  ],
+  "createdAt": "2026-12-26T12:47:00.381Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Em mua gì vậy?",
+      "translation": "What would you like to buy?",
+      "audioHash": "7043d38e0902"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Chị ơi, trái này bao nhiêu tiền?",
+      "translation": "Excuse me, how much is this fruit?",
+      "audioHash": "86e30fbbd198"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Ba chục ngàn một ký đó em.",
+      "translation": "Thirty thousand a kilo.",
+      "audioHash": "f1dd27378005"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Mắc quá! Bớt chút được hông chị?",
+      "translation": "That's expensive! Can you lower it a bit?",
+      "audioHash": "044e6697d7a9"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Thôi được, chị tính em hai mươi lăm ngàn nè.",
+      "translation": "All right, I'll charge you twenty-five thousand.",
+      "audioHash": "23328570f030"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Vậy cho em một ký.",
+      "translation": "Then I'll take one kilo.",
+      "audioHash": "5f58b13ede3a"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "Nhà vệ sinh ở đâu?",
+      "translation": "Where is the toilet?",
+      "known": true,
+      "audioHash": "59e4fe2dbb12"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "Ở đằng kia nè em.",
+      "translation": "It's over there.",
+      "audioHash": "8e3e6a4ff072"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "Em cảm ơn chị.",
+      "translation": "Thank you.",
+      "audioHash": "64a687c23525"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "Em tên là gì?",
+      "translation": "What is your name?",
+      "audioHash": "cde961241701"
+    },
+    {
+      "n": 10,
+      "speaker": "B",
+      "text": "Em tên là Mitchell.",
+      "translation": "My name is Mitchell.",
+      "audioHash": "d5c9f60bb774"
+    },
+    {
+      "n": 11,
+      "speaker": "A",
+      "text": "Rất vui được gặp em.",
+      "translation": "Nice to meet you.",
+      "audioHash": "24c632824adc"
+    }
+  ]
+}

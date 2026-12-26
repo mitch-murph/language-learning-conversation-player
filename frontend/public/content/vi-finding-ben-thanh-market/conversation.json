@@ -1,0 +1,99 @@
+{
+  "id": "vi-finding-ben-thanh-market",
+  "title": "Finding Bến Thành Market",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "hard",
+  "knownLines": 1,
+  "tags": [
+    "directions"
+  ],
+  "createdAt": "2026-12-26T12:48:53.681Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "Xin lỗi, chợ Bến Thành ở đâu vậy?",
+      "translation": "Excuse me, where is Bến Thành Market?",
+      "audioHash": "9abb19df8dae"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "Bạn đi thẳng theo đường này nè.",
+      "translation": "Go straight along this street.",
+      "audioHash": "578385ada5c1"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Tới ngã tư thì quẹo phải.",
+      "translation": "At the intersection, turn right.",
+      "audioHash": "44103018c0f6"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Từ đây tới đó xa hông?",
+      "translation": "Is it far from here?",
+      "audioHash": "a6fbe1ebafd7"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Hông xa đâu, gần lắm.",
+      "translation": "Not far, it's very close.",
+      "audioHash": "e31615c756b4"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Đi bộ mất bao lâu?",
+      "translation": "How long does it take to walk?",
+      "audioHash": "cba6868cb31f"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "Chừng năm phút thôi.",
+      "translation": "Only about five minutes.",
+      "audioHash": "9cbd828f175f"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "Trời nóng quá ha!",
+      "translation": "It's so hot, isn't it!",
+      "audioHash": "5ae1733be7ee"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "Ừ, bạn nhớ uống nước nghen.",
+      "translation": "Yeah, remember to drink some water.",
+      "audioHash": "c7f8de3460be"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "Cảm ơn bạn nhiều nha.",
+      "translation": "Thanks a lot.",
+      "audioHash": "80e85c7af97f"
+    },
+    {
+      "n": 10,
+      "speaker": "A",
+      "text": "Hông có chi. Bạn đi chơi vui nghen!",
+      "translation": "You're welcome. Have fun!",
+      "audioHash": "d7d90516e9b6"
+    },
+    {
+      "n": 11,
+      "speaker": "B",
+      "text": "Rất vui được gặp bạn.",
+      "translation": "Nice to meet you.",
+      "known": true,
+      "audioHash": "e3ea4351f5ee"
+    }
+  ]
+}

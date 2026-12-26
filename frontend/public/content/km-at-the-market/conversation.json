@@ -1,0 +1,97 @@
+{
+  "id": "km-at-the-market",
+  "title": "At the market",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "shopping"
+  ],
+  "createdAt": "2026-12-26T12:47:43.160Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "សួស្តី!",
+      "translation": "Hello!",
+      "romanization": "suostei!",
+      "audioHash": "4f11f5983da9"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "សួស្តី!",
+      "translation": "Hello!",
+      "romanization": "suostei!",
+      "audioHash": "66a135e8d71e"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "នេះតម្លៃប៉ុន្មាន?",
+      "translation": "How much is this?",
+      "romanization": "nih domlai ponman?",
+      "audioHash": "ff5843e1dcaa"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "មួយពាន់រៀល។",
+      "translation": "One thousand riel.",
+      "romanization": "muoy poan riel",
+      "audioHash": "1ca9af3b290f"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "ខ្ញុំយកពីរ។",
+      "translation": "I'll take two.",
+      "romanization": "khnhom yok pii",
+      "audioHash": "9b361d0e51b8"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "អរគុណ។",
+      "translation": "Thank you.",
+      "romanization": "orkun",
+      "audioHash": "7138068fcce9"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "តើបន្ទប់ទឹកនៅទីណា?",
+      "translation": "Where is the toilet?",
+      "romanization": "tae bantobtuk now tinea?",
+      "known": true,
+      "audioHash": "e4a02a70b080"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "នៅទីនោះ។",
+      "translation": "It's over there.",
+      "romanization": "now tinoh",
+      "audioHash": "e87a05e5bc86"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "រីករាយដែលបានជួបអ្នក",
+      "translation": "Nice to meet you.",
+      "romanization": "rikreay del ban chuob anak",
+      "known": true,
+      "audioHash": "0abef1ccb5f9"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "រីករាយដែលបានជួបអ្នក",
+      "translation": "Nice to meet you.",
+      "romanization": "rikreay del ban chuob anak",
+      "known": true,
+      "audioHash": "1ebb245a8449"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ko-at-the-cafe",
+  "title": "At the café",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "easy",
+  "knownLines": 4,
+  "tags": [
+    "café"
+  ],
+  "createdAt": "2026-12-26T12:45:08.785Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true,
+      "audioHash": "6ff40db78792"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true,
+      "audioHash": "996b39935439"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "커피 좋아해요?",
+      "translation": "Do you like coffee?",
+      "romanization": "keopi joahaeyo?",
+      "audioHash": "3ce11c500106"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "네, 좋아해요.",
+      "translation": "Yes, I do.",
+      "romanization": "ne, joahaeyo",
+      "audioHash": "3cf875312698"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true,
+      "audioHash": "5d55c867b53a"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "audioHash": "ec309f4602cc"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true,
+      "audioHash": "5d55c867b53a"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "audioHash": "ec309f4602cc"
+    }
+  ]
+}
