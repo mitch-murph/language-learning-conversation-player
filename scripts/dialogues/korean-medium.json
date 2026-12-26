@@ -1,0 +1,96 @@
+{
+  "title": "Introductions",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "medium"
+  ],
+  "knownLines": "3/12",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "안녕하세요!",
+      "translation": "Hello!",
+      "known": false,
+      "romanization": "annyeonghaseyo!"
+    },
+    {
+      "speaker": "B",
+      "text": "안녕하세요!",
+      "translation": "Hello!",
+      "known": false,
+      "romanization": "annyeonghaseyo!"
+    },
+    {
+      "speaker": "A",
+      "text": "이름이 뭐예요?",
+      "translation": "What's your name?",
+      "known": false,
+      "romanization": "ireumi mwoyeyo?"
+    },
+    {
+      "speaker": "B",
+      "text": "제 이름은 미첼이에요.",
+      "translation": "My name is Mitchell.",
+      "known": false,
+      "romanization": "je ireumeun michel-ieyo"
+    },
+    {
+      "speaker": "B",
+      "text": "이름이 뭐예요?",
+      "translation": "What's your name?",
+      "known": false,
+      "romanization": "ireumi mwoyeyo?"
+    },
+    {
+      "speaker": "A",
+      "text": "저는 지은이에요.",
+      "translation": "I'm Jieun.",
+      "known": false,
+      "romanization": "jeoneun jieun-ieyo"
+    },
+    {
+      "speaker": "B",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "known": true,
+      "romanization": "mannaseo bangawoyo"
+    },
+    {
+      "speaker": "A",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "known": true,
+      "romanization": "mannaseo bangawoyo"
+    },
+    {
+      "speaker": "B",
+      "text": "실례합니다.",
+      "translation": "Excuse me.",
+      "known": false,
+      "romanization": "sillyehamnida"
+    },
+    {
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "known": true,
+      "romanization": "hwajangsil-eun eodie issnayo?"
+    },
+    {
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "known": false,
+      "romanization": "jeogiyeyo"
+    },
+    {
+      "speaker": "B",
+      "text": "감사합니다.",
+      "translation": "Thank you.",
+      "known": false,
+      "romanization": "gamsahamnida"
+    }
+  ]
+}

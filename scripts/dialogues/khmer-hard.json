@@ -1,0 +1,97 @@
+{
+  "title": "Getting to know each other",
+  "difficulty": "hard",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "tags": [
+    "hard"
+  ],
+  "knownLines": "2/12",
+  "ttsLanguageCode": "en-US",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "សួស្តី!",
+      "translation": "Hello!",
+      "known": false,
+      "romanization": "suostei!"
+    },
+    {
+      "speaker": "B",
+      "text": "សួស្តី!",
+      "translation": "Hello!",
+      "known": false,
+      "romanization": "suostei!"
+    },
+    {
+      "speaker": "A",
+      "text": "អ្នកឈ្មោះអ្វី?",
+      "translation": "What's your name?",
+      "known": false,
+      "romanization": "neak chhmuah avei?"
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំឈ្មោះ Mitchell។",
+      "translation": "My name is Mitchell.",
+      "known": false,
+      "romanization": "khnhom chhmuah Mitchell"
+    },
+    {
+      "speaker": "A",
+      "text": "រីករាយដែលបានជួបអ្នក",
+      "translation": "Nice to meet you.",
+      "known": true,
+      "romanization": "rikreay del ban chuob anak"
+    },
+    {
+      "speaker": "A",
+      "text": "អ្នកមកពីណា?",
+      "translation": "Where are you from?",
+      "known": false,
+      "romanization": "neak mok pi na?"
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំមកពីអូស្ត្រាលី។",
+      "translation": "I'm from Australia.",
+      "known": false,
+      "romanization": "khnhom mok pi australi"
+    },
+    {
+      "speaker": "A",
+      "text": "តើអ្នកចូលចិត្តកម្ពុជាទេ?",
+      "translation": "Do you like Cambodia?",
+      "known": false,
+      "romanization": "tae neak chol chet kampuchea te?"
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំចូលចិត្តណាស់។",
+      "translation": "I like it a lot.",
+      "known": false,
+      "romanization": "khnhom chol chet nas"
+    },
+    {
+      "speaker": "B",
+      "text": "សូមទោស។",
+      "translation": "Excuse me.",
+      "known": false,
+      "romanization": "som toh"
+    },
+    {
+      "speaker": "B",
+      "text": "តើបន្ទប់ទឹកនៅទីណា?",
+      "translation": "Where is the toilet?",
+      "known": true,
+      "romanization": "tae bantobtuk now tinea?"
+    },
+    {
+      "speaker": "A",
+      "text": "នៅទីនោះ។",
+      "translation": "It's over there.",
+      "known": false,
+      "romanization": "now tinoh"
+    }
+  ]
+}

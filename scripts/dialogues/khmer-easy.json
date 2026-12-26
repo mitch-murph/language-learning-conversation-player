@@ -1,0 +1,69 @@
+{
+  "title": "Where's the toilet?",
+  "difficulty": "easy",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "tags": [
+    "easy"
+  ],
+  "knownLines": "4/8",
+  "ttsLanguageCode": "en-US",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "រីករាយដែលបានជួបអ្នក",
+      "translation": "Nice to meet you.",
+      "known": true,
+      "romanization": "rikreay del ban chuob anak"
+    },
+    {
+      "speaker": "B",
+      "text": "រីករាយដែលបានជួបអ្នក",
+      "translation": "Nice to meet you.",
+      "known": true,
+      "romanization": "rikreay del ban chuob anak"
+    },
+    {
+      "speaker": "B",
+      "text": "សូមទោស។",
+      "translation": "Excuse me.",
+      "known": false,
+      "romanization": "som toh"
+    },
+    {
+      "speaker": "B",
+      "text": "តើបន្ទប់ទឹកនៅទីណា?",
+      "translation": "Where is the toilet?",
+      "known": true,
+      "romanization": "tae bantobtuk now tinea?"
+    },
+    {
+      "speaker": "A",
+      "text": "នៅទីនោះ។",
+      "translation": "It's over there.",
+      "known": false,
+      "romanization": "now tinoh"
+    },
+    {
+      "speaker": "B",
+      "text": "តើបន្ទប់ទឹកនៅទីណា?",
+      "translation": "Where is the toilet?",
+      "known": true,
+      "romanization": "tae bantobtuk now tinea?"
+    },
+    {
+      "speaker": "A",
+      "text": "នៅទីនោះ។",
+      "translation": "It's over there.",
+      "known": false,
+      "romanization": "now tinoh"
+    },
+    {
+      "speaker": "B",
+      "text": "អរគុណ។",
+      "translation": "Thank you.",
+      "known": false,
+      "romanization": "orkun"
+    }
+  ]
+}
