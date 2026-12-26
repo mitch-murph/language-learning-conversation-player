@@ -1,0 +1,113 @@
+{
+  "id": "ko-introductions",
+  "title": "Introductions",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "medium"
+  ],
+  "createdAt": "2026-12-25T12:19:06.202Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "안녕하세요!",
+      "translation": "Hello!",
+      "romanization": "annyeonghaseyo!",
+      "audioHash": "a966ee597e6e"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "안녕하세요!",
+      "translation": "Hello!",
+      "romanization": "annyeonghaseyo!",
+      "audioHash": "d0a4d2d96b11"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "이름이 뭐예요?",
+      "translation": "What's your name?",
+      "romanization": "ireumi mwoyeyo?",
+      "audioHash": "ddd7c690e2fe"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "제 이름은 미첼이에요.",
+      "translation": "My name is Mitchell.",
+      "romanization": "je ireumeun michel-ieyo",
+      "audioHash": "64e09d8ab855"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "이름이 뭐예요?",
+      "translation": "What's your name?",
+      "romanization": "ireumi mwoyeyo?",
+      "audioHash": "cbcf226bb162"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "저는 지은이에요.",
+      "translation": "I'm Jieun.",
+      "romanization": "jeoneun jieun-ieyo",
+      "audioHash": "44fcd3a12277"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true,
+      "audioHash": "996b39935439"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "만나서 반가워요",
+      "translation": "Nice to meet you.",
+      "romanization": "mannaseo bangawoyo",
+      "known": true,
+      "audioHash": "6ff40db78792"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "실례합니다.",
+      "translation": "Excuse me.",
+      "romanization": "sillyehamnida",
+      "audioHash": "af6197f4d19f"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true,
+      "audioHash": "5d55c867b53a"
+    },
+    {
+      "n": 10,
+      "speaker": "A",
+      "text": "저기예요.",
+      "translation": "It's over there.",
+      "romanization": "jeogiyeyo",
+      "audioHash": "ec309f4602cc"
+    },
+    {
+      "n": 11,
+      "speaker": "B",
+      "text": "감사합니다.",
+      "translation": "Thank you.",
+      "romanization": "gamsahamnida",
+      "audioHash": "7db8111d7eb7"
+    }
+  ]
+}

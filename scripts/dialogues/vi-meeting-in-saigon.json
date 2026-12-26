@@ -1,0 +1,99 @@
+{
+  "title": "Meeting in Saigon",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "tags": [
+    "greetings",
+    "small talk",
+    "southern dialect"
+  ],
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Chào anh! Anh khỏe hông?",
+      "translation": "Hello! How are you?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ khỏe, cảm ơn chị. Còn chị thì sao?",
+      "translation": "I'm well, thank you. And you?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Tui khỏe. Anh tên gì vậy?",
+      "translation": "I'm good. What's your name?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, tui tên là Mitchell. Rất vui được gặp chị.",
+      "translation": "My name is Mitchell. Nice to meet you.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Tui cũng vậy. Anh ở đâu tới vậy?",
+      "translation": "Me too. Where are you from?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tui đến từ nước Úc.",
+      "translation": "I'm from Australia.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Ồ, xa dữ ha! Anh qua Sài Gòn chơi hả?",
+      "translation": "Oh, that's really far! Did you come to Saigon to visit?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ đúng rồi. Ở đây vui lắm.",
+      "translation": "Yes, that's right. It's really fun here.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Anh đói bụng hông?",
+      "translation": "Are you hungry?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ đói rồi. Chị biết quán nào ngon hông?",
+      "translation": "Yes, I am. Do you know a good place?",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Có, gần đây nè. Đi với tui đi.",
+      "translation": "Yes, it's close by. Come with me.",
+      "romanization": "",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, cảm ơn chị nhiều!",
+      "translation": "Thank you so much!",
+      "romanization": "",
+      "known": false
+    }
+  ],
+  "difficulty": "hard",
+  "knownLines": "0/12"
+}

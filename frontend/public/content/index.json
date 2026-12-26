@@ -1,0 +1,95 @@
+[
+  {
+    "id": "km-getting-to-know-each-other",
+    "title": "Getting to know each other",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "hard",
+    "knownLines": 2,
+    "tags": [
+      "hard"
+    ],
+    "lineCount": 12,
+    "createdAt": "2026-12-25T12:22:13.431Z"
+  },
+  {
+    "id": "km-introductions",
+    "title": "Introductions",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "medium"
+    ],
+    "lineCount": 12,
+    "createdAt": "2026-12-25T12:21:59.888Z"
+  },
+  {
+    "id": "km-wheres-the-toilet",
+    "title": "Where's the toilet?",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "easy",
+    "knownLines": 4,
+    "tags": [
+      "easy"
+    ],
+    "lineCount": 8,
+    "createdAt": "2026-12-25T12:21:46.473Z"
+  },
+  {
+    "id": "ko-getting-to-know-each-other",
+    "title": "Getting to know each other",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 2,
+    "tags": [
+      "hard"
+    ],
+    "lineCount": 12,
+    "createdAt": "2026-12-25T12:19:50.126Z"
+  },
+  {
+    "id": "ko-introductions",
+    "title": "Introductions",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "medium"
+    ],
+    "lineCount": 12,
+    "createdAt": "2026-12-25T12:19:06.202Z"
+  },
+  {
+    "id": "ko-wheres-the-toilet",
+    "title": "Where's the toilet?",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "easy",
+    "knownLines": 4,
+    "tags": [
+      "easy"
+    ],
+    "lineCount": 8,
+    "createdAt": "2026-12-25T12:18:53.883Z"
+  },
+  {
+    "id": "vi-meeting-in-saigon",
+    "title": "Meeting in Saigon",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "hard",
+    "knownLines": 0,
+    "tags": [
+      "greetings",
+      "small talk",
+      "southern dialect"
+    ],
+    "lineCount": 12,
+    "createdAt": "2026-12-25T12:00:53.382Z"
+  }
+]

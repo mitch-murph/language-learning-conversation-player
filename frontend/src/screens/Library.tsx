@@ -54,8 +54,8 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
 
         {error && (
           <div role="alert" style={{ padding: "32px 8px", textAlign: "center", display: "flex", flexDirection: "column", gap: 12, alignItems: "center" }}>
-            <h2 style={{ fontSize: 20, fontWeight: 600 }}>Can't reach the server</h2>
-            <div style={{ color: "var(--mu)", lineHeight: 1.5 }}>Is the backend running? Check your connection, then try again.</div>
+            <h2 style={{ fontSize: 20, fontWeight: 600 }}>Can't load conversations</h2>
+            <div style={{ color: "var(--mu)", lineHeight: 1.5 }}>Check your connection, then try again.</div>
             <button className="main" onClick={onRefresh} style={{ minWidth: 180 }}>Try again</button>
           </div>
         )}
@@ -63,7 +63,7 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
         {list && list.length === 0 && (
           <div style={{ padding: "32px 8px", textAlign: "center", display: "flex", flexDirection: "column", gap: 12, alignItems: "center" }}>
             <h2 style={{ fontSize: 20, fontWeight: 600 }}>No conversations yet</h2>
-            <div style={{ color: "var(--mu)", lineHeight: 1.5 }}>Ask your assistant to make one. It will appear here.</div>
+            <div style={{ color: "var(--mu)", lineHeight: 1.5 }}>Ask Claude to generate one, then rebuild.</div>
             <button className="main" onClick={onRefresh} style={{ minWidth: 180 }}>Refresh</button>
           </div>
         )}

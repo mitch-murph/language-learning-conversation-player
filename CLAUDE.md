@@ -3,23 +3,22 @@
 Listening player for generated two-speaker dialogues. See README.md for running it.
 
 ## Design decisions
-- **The app never generates content and never calls an LLM.** Claude, run locally by the user, writes
-  dialogues, calls TTS (one call per line, fixed voice per speaker: A = Kore, B = Charon, Gemini TTS via the
-  cxl proxy) and POSTs to `/conversations`. The app is a player + reveal UI (no quiz, no status/progress badges — both removed on request).
+- **The app never generates content and never calls an LLM, and there is no backend.** Claude, run locally by the user,
+  writes dialogues and calls TTS (one call per line, fixed voice per speaker: A = Kore, B = Charon, Gemini TTS via the
+  cxl proxy) into static files under `frontend/public/content/`, committed to git and deployed to GitHub Pages
+  (format: `docs/content-format.md`). The app is a player + reveal UI (no quiz, no status/progress badges — both removed on request).
 - **Per-line audio**, so the app controls timing (gap between lines, replay, slow, loop, jump).
 - **"Hidden until reveal" is UI-level only.** The API returns the full script; the player simply doesn't
   render text until the user peeks/reveals.
-- **Backend** mirrors language-learning-tts-phrasebook: `routes/` parse + validate, `usecases/` hold
-  logic against `IConversationRepository` / `IAudioStore` interfaces. Today they're file-backed
-  (`backend/data/`); swap in DynamoDB/S3 implementations for deploy without touching use cases.
+- **Static content**: `frontend/public/content/index.json` + `<slug>/conversation.json` + `NN.mp3`. Slugs are `<lang>-<topic>`, never include difficulty (many conversations per language/difficulty are expected).
 - **Visuals**: layout from the "Player" Claude Design canvas; colours copied from
   `../language-learning-mobile-phrasebook/src/theme.js` (blue accent, white / `#0f1115`). Fonts: IBM Plex
   (Sans, Sans KR, Thai Looped, Mono) + Noto Sans Khmer. Don't reintroduce the comic/ink themes.
-- Ports: API 8787, UI 5180 (strict — 5173 is used by other projects).
+- Dev UI port 5180 (strict — 5173 is used by other projects). Deployed to GitHub Pages by `.github/workflows/deploy-pages.yml` at `/<repo-name>/` (`BASE_PATH`).
 
 ## Generating conversations
 Use the `new-conversation` skill (`.claude/skills/new-conversation/`). Helpers: `scripts/fetch-phrasebook.mjs`
-(known phrases), `scripts/review.mjs` (prompt for validating on another LLM), `scripts/seed.mjs` (TTS + upload).
+(known phrases), `scripts/review.mjs` (prompt for validating on another LLM), `scripts/seed.mjs` (TTS into the content folder), `scripts/build-index.mjs` (validate + index). **Claude is less reliable in Khmer/Vietnamese/Thai: always recommend validating new dialogues on another LLM before generating audio.**
 Conversations carry a `difficulty` (easy/medium/hard) and per-line `known` flags (lines taken from the phrasebook).
 
 ## Gotchas
