@@ -16,7 +16,7 @@
     },
     {
       "speaker": "B",
-      "text": "Ừ, mình mới dọn đến hôm qua.",
+      "text": "Dạ, tôi mới dọn đến hôm qua.",
       "translation": "Yes, I moved in yesterday.",
       "known": false
     },
@@ -28,13 +28,13 @@
     },
     {
       "speaker": "B",
-      "text": "Mình tên là Mitchell.",
+      "text": "Tôi tên là Mitchell.",
       "translation": "My name is Mitchell.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Mình tên là Lan. Nhà mình ở ngay bên cạnh.",
+      "text": "Tôi tên là Lan. Nhà tôi ở ngay bên cạnh.",
       "translation": "I'm Lan. I live right next door.",
       "known": false
     },
@@ -46,8 +46,8 @@
     },
     {
       "speaker": "A",
-      "text": "Cần gì thì cứ gọi mình nhé.",
-      "translation": "If you need anything, just give me a shout.",
+      "text": "Nếu cần gì thì cứ nói với tôi nhé.",
+      "translation": "If you need anything, just let me know.",
       "known": false
     },
     {

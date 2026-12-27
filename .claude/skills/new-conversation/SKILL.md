@@ -30,10 +30,24 @@ validate first. It's the user's choice to skip, never skip it silently. You can'
 - Check what already exists so you don't duplicate: `node scripts/build-index.mjs` then read `frontend/public/content/index.json`
   (titles, languages, difficulties), and skim `scripts/dialogues/*.json` to see what actually happens in them: titles hide repeats. **There is no limit of one conversation per language and difficulty**: users add many.
 
-## 1. Load the user's phrasebook (the "known" material)
-`node scripts/fetch-phrasebook.mjs` reads `../language-learning-tts-phrasebook/frontend/.env` (never print its secrets), writes
-`data/phrasebook.json` and lists phrases per language. Ignore entries with no translation (drills). Pass a different `.env` path
-as arg 1 and a namespace as arg 2 if needed. The phrasebook is small and verified correct. Build on it, don't contradict it.
+## 1. Load the user's phrasebook and study it
+The phrasebook is what the user is actually learning. Build the conversations **from** it: what they talk about, how they refer to themselves, what they want to be able to say.
+
+`node scripts/fetch-phrasebook.mjs ../language-learning-tts-phrasebook/frontend/.env <namespace>`
+
+**Always pass the user's namespace** (the `#k=` word in their phrasebook link; check memory, otherwise ask). Without it you get a tiny shared default, not their phrasebook. Don't write the word into committed files, and never print the `.env` secrets. The script writes `data/phrasebook.json` (git-ignored) and lists phrases with their tags.
+
+Before drafting, **read the whole list** for the language:
+- **Several lists can cover one language.** Vietnamese is under both `Vietnamese` and `Viet`; read both. Ignore `Vietnamese (Northern)` unless asked.
+- **Tags** show topics and priorities (`_focus*`, `_prioritise`, `must`): favour those. Skip joke entries (e.g. tag `north`) and drills (no translation) unless asked.
+- The phrasebook is mostly correct, but say so if an entry looks like a typo instead of copying it.
+
+### Related repos (siblings of this one, read for context, don't edit)
+| Repo | What to look at |
+|---|---|
+| `../language-learning-tts-phrasebook` | Owns the phrase API (`CLAUDE.md`, `openapi.yaml`). `frontend/src/defaultSettings.json`: the TTS prompt per language the user already hears |
+| `../language-learning-desktop-phrasebook` | `src/api/tts.ts`: the same per-language accent prompts |
+| `../language-learning-mobile-phrasebook` | Drive-mode listening app on the same phrases (`AGENTS.md`); source of this app's colours |
 
 ## 2. Plan for variety, then draft the dialogue files
 The user has complained that conversations were the same thing under a different theme (e.g. asking where the toilet is, again and again). Before writing any lines, list one row per conversation: **situation, what the speakers are trying to do, how it opens, how it ends**. Compare the rows with each other (across all languages in the batch) and with what already exists, and replace any that overlap.
@@ -61,14 +75,14 @@ becomes its folder and URL id.** Use a 2-letter language prefix (`ko`, `km`, `vi
 `knownLines` is computed by the seed script from the `known` flags; don't write it.
 
 **Rules**
-- **Length 8-12 lines.** Two speakers: A = a woman (voice Kore), B = a man named Mitchell (voice Charon). Keep gender and politeness consistent (polite register: Korean `-요`, Thai particles, Vietnamese `bạn` between peers, `anh`/`chị` with strangers and in shops).
+- **Length 8-12 lines.** Two speakers: A = a woman (voice Kore), B = a man named Mitchell (voice Charon). Keep gender and politeness consistent (polite register: Korean `-요`, Thai particles, Vietnamese: see below).
 - **Difficulty is about the language, not the known-line count**: *easy* = very short sentences, everyday words. *medium* = longer exchanges, a few connected ideas. *hard* = more vocabulary, longer sentences, follow-up questions. Use phrasebook phrases where they fit (see the variety rules above); never repeat lines to reach a ratio.
 - **`known: true` only when `text` exactly equals a phrasebook phrase** in that language. Variants (gender swaps etc.) are `false`; mention them to the user.
 - Use common, simple sentences. Never invent exotic vocabulary; a wrong sentence is worse than a boring one.
 - Romanization: Korean (Revised), Thai (tone-marked like the phrasebook), Khmer; Vietnamese/Spanish none. It is the least reliable part, flag it.
 - **Self-check before showing anything**: translate every new line back to English and check grammar, naturalness, gender and register. Fix what you find. This does not replace step 3.
 - **Khmer**: keep vocabulary minimal, say the audio and romanization are unverified, and don't generate new Khmer beyond what the user explicitly asks for.
-- Vietnamese: **write standard Vietnamese** (`không`, `tôi`/`mình`, `nhé`), no dialect spellings or slang (`tui`, `hông`, `nè`, `dữ`). The Southern accent comes only from the TTS `prompt` (see the TTS notes). The review prompt says this too.
+- Vietnamese: **write standard Vietnamese** (`không`, `nhé`), no dialect spellings or slang (`tui`, `hông`, `nè`, `dữ`). The Southern accent comes only from the TTS `prompt`: use the Vietnamese one from the phrasebook repo (`defaultSettings.json`), and see the TTS notes. Pick pronouns by who is being spoken to, as the user's own phrases do: between peers `tôi` / `bạn`; with a `chị` or `cô` (market, food stall, shop) Mitchell calls himself `em` (`cháu` may suit a much older `cô`) and she calls him `em`. Never `mình` (the user's choice). Keep each pair consistent through a conversation. The review prompt says this too.
 
 ## 3. Validate on another LLM (recommended)
 Ask once, and say why (your lower confidence in the language): "Want to validate these with another LLM before I generate audio? I'd recommend it for <language>."

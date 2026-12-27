@@ -34,13 +34,13 @@
     },
     {
       "speaker": "A",
-      "text": "Không, mình để quên ở nhà rồi.",
+      "text": "Không, tôi để quên ở nhà rồi.",
       "translation": "No, I left it at home.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Vậy mình vào quán kia ngồi đợi đi.",
+      "text": "Vậy chúng ta vào quán kia ngồi đợi đi.",
       "translation": "Then let's go and wait in that café.",
       "known": false
     },

@@ -28,7 +28,7 @@ const by = {};
 for (const p of phrases) (by[p.languageName] ??= []).push(p);
 for (const [lang, list] of Object.entries(by)) {
   console.log(`\n## ${lang} (${list[0].languageCode}) - ${list.length} phrases`);
-  for (const p of list) if (p.translation) console.log(`- ${p.text} | ${p.romanization} | ${p.translation}`);
+  for (const p of list) if (p.translation) console.log(`- ${p.text} | ${p.romanization} | ${p.translation}${p.tags.length ? ` [${p.tags.join(", ")}]` : ""}`);
   const noTr = list.filter((p) => !p.translation).length;
   if (noTr) console.log(`(${noTr} more with no translation, e.g. practice drills, ignore for dialogues)`);
 }

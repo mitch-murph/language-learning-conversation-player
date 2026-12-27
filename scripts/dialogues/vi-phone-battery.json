@@ -40,14 +40,14 @@
     },
     {
       "speaker": "A",
-      "text": "Để tôi cho anh mượn. Điện thoại anh loại nào?",
-      "translation": "I'll lend you one. What kind of phone do you have?",
+      "text": "Để tôi cho anh mượn. Anh dùng điện thoại loại nào?",
+      "translation": "I'll lend you one. What kind of phone do you use?",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Cái này đây, chị xem thử.",
-      "translation": "This one, have a look.",
+      "text": "Điện thoại của tôi đây, chị xem thử.",
+      "translation": "Here's my phone, have a look.",
       "known": false
     },
     {
@@ -59,7 +59,7 @@
     {
       "speaker": "B",
       "text": "May quá! Tôi đang đợi bạn gọi.",
-      "translation": "What luck! I'm waiting for a friend to call.",
+      "translation": "What luck! I'm waiting for a friend to call me.",
       "known": false
     },
     {

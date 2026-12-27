@@ -10,8 +10,8 @@
   "lines": [
     {
       "speaker": "A",
-      "text": "Anh mua gì ạ?",
-      "translation": "What would you like?",
+      "text": "Anh muốn mua gì ạ?",
+      "translation": "What would you like to buy?",
       "known": false
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "speaker": "B",
-      "text": "Ngon quá! Lấy cho mình hai ký.",
+      "text": "Ngon quá! Lấy cho tôi hai ký.",
       "translation": "Delicious! Give me two kilos.",
       "known": false
     },
@@ -58,8 +58,8 @@
     },
     {
       "speaker": "A",
-      "text": "Cảm ơn anh, lần sau lại ghé nhé.",
-      "translation": "Thank you, come again.",
+      "text": "Cảm ơn anh, lần sau ghé lại nhé.",
+      "translation": "Thank you, please come again.",
       "known": false
     }
   ]
