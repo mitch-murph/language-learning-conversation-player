@@ -39,8 +39,9 @@ textarea { background: var(--sf); border: 1px solid var(--ln); border-radius: 16
 .main-inner { width: 100%; max-width: 600px; height: 100%; display: flex; flex-direction: column; }
 .scroll { flex: 1; min-height: 0; overflow: auto; }
 
-.conv-row { width: 100%; display: flex; flex-direction: column; align-items: stretch; gap: 4px; text-align: left; padding: 18px 4px; border-radius: 0; border: 0; border-bottom: 1px solid var(--ln); background: transparent; }
-.conv-row.active { background: var(--tint); }
+.conv-item { display: flex; align-items: center; gap: 4px; border-bottom: 1px solid var(--ln); }
+.conv-item.active { background: var(--tint); }
+.conv-row { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 4px; text-align: left; padding: 18px 4px; border-radius: 0; border: 0; background: transparent; }
 .sheet-back { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55); display: flex; align-items: flex-end; justify-content: center; z-index: 10; }
 .sheet { width: 100%; max-width: 420px; background: var(--sf); border-radius: 28px 28px 0 0; padding: 20px 16px 28px; display: flex; flex-direction: column; gap: 10px; }
 
@@ -84,7 +85,7 @@ kbd { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; bo
   button.bare:not(.on):hover { background: var(--s2); }
   button.main:hover { filter: brightness(1.08); }
   .conv-row:hover { background: var(--s2); }
-  .conv-row.active:hover { background: var(--tint); }
+  .conv-item.active .conv-row:hover { background: var(--tint); }
   .bubble:not(.active):hover { border-color: var(--mu); }
 }
 

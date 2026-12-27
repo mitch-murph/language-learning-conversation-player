@@ -78,6 +78,8 @@ export default function App() {
           onToggleTheme={() => patchPrefs({ theme: prefs.theme === "dark" ? "light" : "dark" })}
           onOpen={open}
           onRefresh={refresh}
+          onReveal={(id) => setProgress((all) => ({ ...all, [id]: { ...(all[id] ?? emptyProgress()), revealed: true } }))}
+          onHideAll={() => setProgress((all) => Object.fromEntries(Object.entries(all).map(([id, p]) => [id, { ...p, revealed: false }])))}
         />
       )}
       {showMain && (

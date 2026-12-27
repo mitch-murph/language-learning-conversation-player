@@ -15,9 +15,12 @@ interface Props {
   onToggleTheme: () => void;
   onOpen: (id: string) => void;
   onRefresh: () => void;
+  /** Show one conversation's name without opening its script. */
+  onReveal: (id: string) => void;
+  onHideAll: () => void;
 }
 
-export function Library({ list, error, progress, selectedId, lastId, theme, onToggleTheme, onOpen, onRefresh }: Props) {
+export function Library({ list, error, progress, selectedId, lastId, theme, onToggleTheme, onOpen, onRefresh, onReveal, onHideAll }: Props) {
   const [lang, setLang] = useState("All");
 
   const languages = useMemo(() => [...new Set((list ?? []).map((c) => c.languageName))].sort(), [list]);
@@ -25,6 +28,7 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
       .filter((c) => lang === "All" || c.languageName === lang)
       .sort((a, b) => a.languageName.localeCompare(b.languageName) || a.number - b.number), [list, lang]);
   const last = (list ?? []).find((c) => c.id === lastId);
+  const anyRevealed = (list ?? []).some((c) => progress[c.id]?.revealed);
 
   return (
     <nav className="lib" aria-label="Library">
@@ -33,11 +37,12 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
         <button className="bare" onClick={onToggleTheme}>{theme === "dark" ? "Light" : "Dark"}</button>
       </div>
 
-      <div style={{ padding: "0 16px 8px" }}>
-        <select className="pick" aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value)} style={{ width: "100%" }}>
+      <div style={{ display: "flex", gap: 8, padding: "0 16px 8px" }}>
+        <select className="pick" aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value)} style={{ flex: 1, minWidth: 0 }}>
           <option value="All">All languages</option>
           {languages.map((l) => <option key={l}>{l}</option>)}
         </select>
+        <button onClick={onHideAll} disabled={!anyRevealed}>Hide all</button>
       </div>
 
       <div className="scroll" style={{ padding: "0 16px 12px" }}>
@@ -74,7 +79,8 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
         )}
 
         {shown.map((c) => (
-          <button key={c.id} className={`conv-row${c.id === selectedId ? " active" : ""}`} onClick={() => onOpen(c.id)}>
+          <div key={c.id} className={`conv-item${c.id === selectedId ? " active" : ""}`}>
+          <button className="conv-row" onClick={() => onOpen(c.id)}>
             <span style={{ display: "flex", alignItems: "center", gap: 14 }}>
               <span aria-hidden="true" className="mono" style={{ fontSize: 24, color: "var(--mu)", fontWeight: 400 }}>{pad(c.number)}</span>
               <span style={{ display: "flex", flexDirection: "column", gap: 4, minWidth: 0 }}>
@@ -89,6 +95,10 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
               </span>
             </span>
           </button>
+          {!progress[c.id]?.revealed && (
+            <button className="bare" onClick={() => onReveal(c.id)} aria-label={`Reveal the name of conversation ${pad(c.number)}, ${c.languageName}`}>Reveal</button>
+          )}
+          </div>
         ))}
       </div>
 
