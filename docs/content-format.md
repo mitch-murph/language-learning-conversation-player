@@ -21,7 +21,7 @@ folder (delete the old one).
 | Field | Notes |
 |---|---|
 | `title` | Shown in the library. No difficulty word. |
-| `difficulty` | `easy` / `medium` / `hard` (share of lines from the user's phrasebook, see the skill). |
+| `difficulty` | `easy` / `medium` / `hard` (how demanding the language is, see the skill). |
 | `languageCode`, `languageName` | e.g. `ko-KR` / `Korean`; Vietnamese is `vi-VN` / `Vietnamese (Southern)`. |
 | `ttsLanguageCode` | Optional. Language code sent to TTS when Gemini has no voice (Khmer: `en-US`). |
 | `prompt` | Optional TTS style prompt (e.g. an accent hint). Part of the audio hash. |

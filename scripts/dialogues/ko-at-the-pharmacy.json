@@ -1,0 +1,88 @@
+{
+  "title": "At the pharmacy",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "health"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "어디가 아프세요?",
+      "translation": "What's bothering you?",
+      "romanization": "eodiga apeuseyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "목이 아프고 기침이 나요.",
+      "translation": "My throat hurts and I have a cough.",
+      "romanization": "mogi apeugo gichimi nayo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "언제부터 그랬어요?",
+      "translation": "Since when?",
+      "romanization": "eonjebuteo geuraesseoyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "어젯밤부터요.",
+      "translation": "Since last night.",
+      "romanization": "eojetbambuteoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "열도 있어요?",
+      "translation": "Do you have a fever too?",
+      "romanization": "yeoldo isseoyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "조금 있는 것 같아요.",
+      "translation": "I think I have a slight one.",
+      "romanization": "jogeum inneun geot gatayo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "이 약을 하루에 세 번 드세요.",
+      "translation": "Take this medicine three times a day.",
+      "romanization": "i yageul harue se beon deuseyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "밥을 먹고 나서 먹어야 해요?",
+      "translation": "Do I need to take it after eating?",
+      "romanization": "babeul meokgo naseo meogeoya haeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네, 식후에 드세요.",
+      "translation": "Yes, take it after meals.",
+      "romanization": "ne, sikhue deuseyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그리고 따뜻한 물을 많이 마시세요.",
+      "translation": "And drink lots of warm water.",
+      "romanization": "geurigo ttatteutan mureul mani masiseyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "알겠습니다. 고맙습니다.",
+      "translation": "I will. Thank you.",
+      "romanization": "algesseumnida. gomapseumnida",
+      "known": false
+    }
+  ]
+}

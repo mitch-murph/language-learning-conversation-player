@@ -1,0 +1,60 @@
+{
+  "title": "The new neighbour",
+  "difficulty": "easy",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "tags": [
+    "greetings"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Chào bạn! Bạn mới dọn tới hả?",
+      "translation": "Hi! Did you just move in?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Ừ, tui mới dọn tới hôm qua.",
+      "translation": "Yes, I moved in yesterday.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn tên là gì?",
+      "translation": "What is your name?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Tui tên là Mitchell.",
+      "translation": "My name is Mitchell.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Tui tên là Lan. Nhà tui ở kế bên nè.",
+      "translation": "I'm Lan. I live right next door.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Rất vui được gặp bạn.",
+      "translation": "Nice to meet you.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Cần gì thì cứ kêu tui nha.",
+      "translation": "If you need anything, just give me a shout.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cảm ơn bạn nhiều.",
+      "translation": "Thanks a lot.",
+      "known": false
+    }
+  ]
+}

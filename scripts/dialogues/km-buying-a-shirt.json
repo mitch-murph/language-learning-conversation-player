@@ -1,0 +1,75 @@
+{
+  "title": "Buying a shirt",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "shopping"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "បងចង់រកអ្វី?",
+      "translation": "What are you looking for?",
+      "romanization": "bong chong rok avei?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំចង់ទិញអាវ។",
+      "translation": "I want to buy a shirt.",
+      "romanization": "khnhom chong tinh av",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "បងចូលចិត្តពណ៌អ្វី?",
+      "translation": "What colour do you like?",
+      "romanization": "bong chol chet poa avei?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ពណ៌ខៀវ។",
+      "translation": "Blue.",
+      "romanization": "poa khiev",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "អាវនេះយ៉ាងម៉េច?",
+      "translation": "How about this one?",
+      "romanization": "av nih yang mech?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តូចពេក។ មានធំជាងនេះទេ?",
+      "translation": "It's too small. Do you have a bigger one?",
+      "romanization": "toch pek. mean thom cheang nih te?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស មាន។ សាកអាវនេះមើល។",
+      "translation": "Yes, we do. Try this one on.",
+      "romanization": "chas, mean. sak av nih meul",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អាវនេះល្មមណាស់។",
+      "translation": "This one fits really well.",
+      "romanization": "av nih lmom nas",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំយកអាវនេះ។",
+      "translation": "I'll take it.",
+      "romanization": "khnhom yok av nih",
+      "known": false
+    }
+  ]
+}

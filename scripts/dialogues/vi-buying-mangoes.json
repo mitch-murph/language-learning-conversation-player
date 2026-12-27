@@ -1,0 +1,66 @@
+{
+  "title": "Buying mangoes",
+  "difficulty": "easy",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "tags": [
+    "shopping"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Anh mua gì nè?",
+      "translation": "What would you like?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Xoài này bao nhiêu một ký vậy chị?",
+      "translation": "How much is a kilo of these mangoes?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Ba chục ngàn một ký.",
+      "translation": "Thirty thousand a kilo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Ngọt hông chị?",
+      "translation": "Are they sweet?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Ngọt lắm, anh ăn thử đi.",
+      "translation": "Very sweet. Try some.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Ngon quá! Lấy cho tui hai ký.",
+      "translation": "Delicious! Give me two kilos.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Dạ, của anh sáu chục ngàn.",
+      "translation": "That's sixty thousand, please.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tiền nè chị.",
+      "translation": "Here's the money.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Cảm ơn anh, bữa sau ghé nữa nha.",
+      "translation": "Thank you, come again.",
+      "known": false
+    }
+  ]
+}

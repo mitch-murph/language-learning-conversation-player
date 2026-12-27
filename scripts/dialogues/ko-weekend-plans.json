@@ -1,0 +1,81 @@
+{
+  "title": "Weekend plans",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "plans"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "이번 주말에 뭐 해요?",
+      "translation": "What are you doing this weekend?",
+      "romanization": "ibeon jumare mwo haeyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "글쎄요. 왜요?",
+      "translation": "Hmm, I'm not sure. Why?",
+      "romanization": "geulsseyo. waeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "같이 영화 볼래요?",
+      "translation": "Do you want to see a movie together?",
+      "romanization": "gachi yeonghwa bollaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "좋아요. 무슨 영화예요?",
+      "translation": "Sounds good. What movie is it?",
+      "romanization": "joayo. museun yeonghwayeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "한국 코미디 영화예요.",
+      "translation": "It's a Korean comedy.",
+      "romanization": "hanguk komidi yeonghwayeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "재미있겠네요. 언제 볼까요?",
+      "translation": "That sounds fun. When shall we see it?",
+      "romanization": "jaemiitgenneyo. eonje bolkkayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "토요일 저녁 어때요?",
+      "translation": "How about Saturday evening?",
+      "romanization": "toyoil jeonyeok eottaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "토요일은 좀 바빠요. 일요일은 괜찮아요?",
+      "translation": "Saturday's a bit busy. Is Sunday okay?",
+      "romanization": "toyoireun jom bappayo. iryoireun gwaenchanayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네, 일요일 두 시에 만나요.",
+      "translation": "Yes, let's meet on Sunday at two.",
+      "romanization": "ne, iryoil du sie mannayo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "그래요, 그때 봐요.",
+      "translation": "Okay, see you then.",
+      "romanization": "geuraeyo, geuttae bwayo",
+      "known": false
+    }
+  ]
+}

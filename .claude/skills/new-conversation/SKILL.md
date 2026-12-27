@@ -28,14 +28,20 @@ validate first. It's the user's choice to skip, never skip it silently. You can'
 - **Language(s)**: Vietnamese is the *Southern* variety (`languageName: "Vietnamese (Southern)"`, `vi-VN`).
 - **Difficulty** (easy/medium/hard, can be several per topic) and **topic**, or "a few".
 - Check what already exists so you don't duplicate: `node scripts/build-index.mjs` then read `frontend/public/content/index.json`
-  (titles, languages, difficulties). **There is no limit of one conversation per language and difficulty**: users add many.
+  (titles, languages, difficulties), and skim `scripts/dialogues/*.json` to see what actually happens in them: titles hide repeats. **There is no limit of one conversation per language and difficulty**: users add many.
 
 ## 1. Load the user's phrasebook (the "known" material)
 `node scripts/fetch-phrasebook.mjs` reads `../language-learning-tts-phrasebook/frontend/.env` (never print its secrets), writes
 `data/phrasebook.json` and lists phrases per language. Ignore entries with no translation (drills). Pass a different `.env` path
 as arg 1 and a namespace as arg 2 if needed. The phrasebook is small and verified correct. Build on it, don't contradict it.
 
-## 2. Draft the dialogue files
+## 2. Plan for variety, then draft the dialogue files
+The user has complained that conversations were the same thing under a different theme (e.g. asking where the toilet is, again and again). Before writing any lines, list one row per conversation: **situation, what the speakers are trying to do, how it opens, how it ends**. Compare the rows with each other (across all languages in the batch) and with what already exists, and replace any that overlap.
+- Every conversation has its own goal and its own core question-and-answer pattern. A new setting around the same exchange is a repeat.
+- No situation is reused across languages in one batch either.
+- A phrasebook phrase appears **at most once per language** across the whole library, and only where it fits naturally. Never add it as filler to raise the known count; zero known lines is fine.
+- Don't pad with stock exchanges (hello/hello, nice to meet you, where's the toilet, thank you). Vary who speaks first, how it opens and how it closes; don't repeat "how much is it?" or "I'll take it" across a batch.
+
 Write `scripts/dialogues/<lang>-<topic>.json`, e.g. `ko-at-the-cafe.json`. **The file name is the conversation's slug and
 becomes its folder and URL id.** Use a 2-letter language prefix (`ko`, `km`, `vi`, `th`, `es`) plus a kebab-case topic.
 **Never put the difficulty in the name** (it's a field, and one topic may exist at several difficulties: add a suffix like
@@ -55,8 +61,8 @@ becomes its folder and URL id.** Use a 2-letter language prefix (`ko`, `km`, `vi
 `knownLines` is computed by the seed script from the `known` flags; don't write it.
 
 **Rules**
-- **Length 8-12 lines.** Two speakers: A = a woman (voice Kore), B = a man named Mitchell (voice Charon). Keep gender and politeness consistent (polite register: Korean `-요`, Thai particles, Vietnamese `bạn`).
-- **Tiers by how much comes from the phrasebook**: *easy* = about half or more of the lines are known phrases (repeating them is fine, e.g. "asks again"), the rest only tiny words (hello, excuse me, thanks). *medium* = about a quarter to a third known. *hard* = almost all new, one or two known phrases. As the phrasebook grows, make easy tighter (all known) and hard newer.
+- **Length 8-12 lines.** Two speakers: A = a woman (voice Kore), B = a man named Mitchell (voice Charon). Keep gender and politeness consistent (polite register: Korean `-요`, Thai particles, Vietnamese `bạn` between peers, `anh`/`chị` with strangers and in shops).
+- **Difficulty is about the language, not the known-line count**: *easy* = very short sentences, everyday words. *medium* = longer exchanges, a few connected ideas. *hard* = more vocabulary, longer sentences, follow-up questions. Use phrasebook phrases where they fit (see the variety rules above); never repeat lines to reach a ratio.
 - **`known: true` only when `text` exactly equals a phrasebook phrase** in that language. Variants (gender swaps etc.) are `false`; mention them to the user.
 - Use common, simple sentences. Never invent exotic vocabulary; a wrong sentence is worse than a boring one.
 - Romanization: Korean (Revised), Thai (tone-marked like the phrasebook), Khmer; Vietnamese/Spanish none. It is the least reliable part, flag it.
@@ -66,7 +72,8 @@ becomes its folder and URL id.** Use a 2-letter language prefix (`ko`, `km`, `vi
 
 ## 3. Validate on another LLM (recommended)
 Ask once, and say why (your lower confidence in the language): "Want to validate these with another LLM before I generate audio? I'd recommend it for <language>."
-- Yes: `node scripts/review.mjs --copy scripts/dialogues/<f1>.json <f2>.json ...` puts the verifier prompt plus all dialogues on the clipboard (also prints them). The user pastes the reply back.
+- Yes: `node scripts/review.mjs --copy scripts/dialogues/<f1>.json <f2>.json ...` puts the verifier prompt plus all dialogues on the clipboard (also prints them). The prompt asks for a plain-text reply and also asks the reviewer to flag repetitive conversations. Pass all dialogues of a batch in one call so it can compare them. The user pastes the reply back.
+- Replace any conversation the reviewer (or you) finds repetitive, and have the replacement checked too.
 - Apply each correction to the JSON files (edit `text`, `romanization`, `translation`; keep `known` accurate). If you disagree with a correction, say so rather than silently ignoring it (e.g. check that a romanization matches the script).
 - No: continue, but say in your final report which lines are new and unverified.
 

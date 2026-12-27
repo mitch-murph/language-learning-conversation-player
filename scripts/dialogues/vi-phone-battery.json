@@ -1,0 +1,72 @@
+{
+  "title": "My phone is dying",
+  "difficulty": "hard",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "tags": [
+    "problems"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "Chị ơi, điện thoại tui sắp hết pin rồi.",
+      "translation": "Excuse me, my phone's about to die.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Anh cần sạc hả?",
+      "translation": "Do you need to charge it?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, ở đây có chỗ cắm điện hông chị?",
+      "translation": "Yes. Is there a power socket here?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Có, ngay dưới cái bàn sát cửa sổ đó.",
+      "translation": "Yes, right under the table by the window.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Mà tui quên đem cục sạc rồi.",
+      "translation": "But I forgot to bring my charger.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Để tui cho anh mượn nè. Điện thoại anh loại nào?",
+      "translation": "I'll lend you one. What kind of phone do you have?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cái này nè, chị coi thử.",
+      "translation": "This one, have a look.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Được, sạc này xài vừa đó.",
+      "translation": "Good, this charger will fit.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "May quá! Tui đang đợi bạn gọi.",
+      "translation": "What luck! I'm waiting for a friend to call.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Anh cứ ngồi sạc thoải mái, khi nào về thì trả tui.",
+      "translation": "Charge it as long as you like, and give it back when you leave.",
+      "known": false
+    }
+  ]
+}

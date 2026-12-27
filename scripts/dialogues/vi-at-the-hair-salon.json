@@ -1,0 +1,72 @@
+{
+  "title": "At the hair salon",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak in a natural Southern Vietnamese (Saigon) accent, as in Ho Chi Minh City, not the Hanoi accent. Warm, relaxed, friendly pace, clear enough for a learner.",
+  "tags": [
+    "services"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Anh muốn cắt kiểu nào?",
+      "translation": "What style would you like?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cắt ngắn một chút thôi nha chị.",
+      "translation": "Just a bit shorter, please.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Hai bên có cắt sát hông anh?",
+      "translation": "Do you want the sides cut close?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Đừng sát quá nha chị.",
+      "translation": "Not too close.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Còn phía trên thì sao?",
+      "translation": "And what about the top?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Phía trên để dài giùm tui.",
+      "translation": "Please leave the top long.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Anh có muốn gội đầu luôn hông?",
+      "translation": "Would you like a hair wash too?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Có chị, trời nóng quá.",
+      "translation": "Yes please, it's so hot.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Xong rồi nè, anh coi được chưa?",
+      "translation": "All done. Take a look, is it okay?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Đẹp lắm, tui thích lắm.",
+      "translation": "It looks great, I really like it.",
+      "known": false
+    }
+  ]
+}

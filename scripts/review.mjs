@@ -15,13 +15,15 @@ const dialogues = files.map((f) => JSON.parse(fs.readFileSync(f, "utf8")));
 const langs = [...new Set(dialogues.map((d) => d.languageName))];
 const southern = langs.some((l) => /vietnamese \(southern\)/i.test(l));
 
-let out = `Check these language-learning dialogues (${langs.join(", ")}). Lines marked [known] come from my own verified phrasebook, so treat those as correct. For every other line, check: (1) grammar and spelling, (2) whether a native speaker would actually say it, (3) politeness and gender fit (A is a woman, B is a man), (4) the romanization, if shown, and (5) the English translation.${southern ? " Vietnamese should sound Southern (Saigon)." : ""} Some lines repeat on purpose (B asks again).
+let out = `Check these language-learning dialogues (${langs.join(", ")}). Lines marked [known] come from my own verified phrasebook, so treat those as correct. For every other line, check: (1) grammar and spelling, (2) whether a native speaker would actually say it, (3) politeness and gender fit (A is a woman, B is a man), (4) the romanization, if shown, and (5) the English translation.${southern ? " Vietnamese should sound Southern (Saigon)." : ""} Also check that each conversation makes sense as a whole.
 
-Reply per conversation with either "OK" or a list of line numbers with the problem and a corrected version. Skip anything you think is fine. Be strict. I'd rather have a false alarm than a wrong sentence.
+Then check variety. Conversations in this set should not be repetitive: flag any two that are really the same conversation in a different setting (same goal, same question-and-answer pattern, or the same stock lines such as asking where the toilet is or saying nice to meet you), including across languages. For each one you flag, say which to change and suggest a different situation.
+
+Reply in plain text, directly in the chat (no file, document, canvas or table), so I can copy and paste the whole reply. For each conversation write its file name, then either "OK" or the line numbers with the problem and a corrected version (with romanization if shown, and English). Skip lines that are fine. Put the variety check at the end. Be strict. I'd rather have a false alarm than a wrong sentence.
 
 `;
-for (const d of dialogues) {
-  out += `## ${d.languageName} (${d.languageCode}) - ${d.difficulty ?? "unlabelled"}${d.knownLines ? ` (${d.knownLines} from phrasebook)` : ""}\n`;
+for (const [i, d] of dialogues.entries()) {
+  out += `## ${path.basename(files[i], ".json")}: "${d.title}" - ${d.languageName} (${d.languageCode}) - ${d.difficulty ?? "unlabelled"}${d.knownLines ? ` (${d.knownLines} from phrasebook)` : ""}\n`;
   d.lines.forEach((l, i) => { out += `${i + 1}. ${l.speaker}${l.known ? " [known]" : ""}: ${l.text}${l.romanization ? " | " + l.romanization : ""} | ${l.translation}\n`; });
   out += "\n";
 }

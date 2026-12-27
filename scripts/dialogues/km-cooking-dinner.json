@@ -1,0 +1,82 @@
+{
+  "title": "Cooking dinner",
+  "difficulty": "hard",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "home"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "ល្ងាចនេះយើងធ្វើម្ហូបអ្វី?",
+      "translation": "What shall we cook this evening?",
+      "romanization": "lngeach nih yeung thveu mhob avei?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំចង់ញ៉ាំសម្លម្ជូរ។",
+      "translation": "I feel like sour soup.",
+      "romanization": "khnhom chong nham samlor machu",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "បាន ប៉ុន្តែយើងអត់មានត្រីទេ។",
+      "translation": "Okay, but we don't have any fish.",
+      "romanization": "ban, pontae yeung ot mean trei te",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំទៅទិញនៅផ្សារ។",
+      "translation": "I'll go and buy some at the market.",
+      "romanization": "khnhom tov tinh now phsar",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ទិញបន្លែផងណា។",
+      "translation": "Get some vegetables too.",
+      "romanization": "tinh bonlae phong na",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ត្រូវការអ្វីទៀតទេ?",
+      "translation": "Do we need anything else?",
+      "romanization": "trov kar avei tiet te?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "យកប៉េងប៉ោះ និងម្ទេស។",
+      "translation": "Get tomatoes and chillies.",
+      "romanization": "yok pengpaoh ning mtes",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "កុំដាក់ម្ទេសច្រើនពេក ខ្ញុំហិរណាស់។",
+      "translation": "Don't add too much chilli, it's too hot for me.",
+      "romanization": "kom dak mtes chraen pek, khnhom hel nas",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស ខ្ញុំដាក់តិចតួច។",
+      "translation": "Okay, I'll only add a little.",
+      "romanization": "chas, khnhom dak tech tuoch",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ខ្ញុំដាំបាយចាំ។",
+      "translation": "I'll get the rice cooking while I wait.",
+      "romanization": "khnhom dam bay cham",
+      "known": false
+    }
+  ]
+}
