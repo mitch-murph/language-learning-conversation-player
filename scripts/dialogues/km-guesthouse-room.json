@@ -59,16 +59,16 @@
     },
     {
       "speaker": "B",
-      "text": "តើបន្ទប់ទឹកនៅទីណា?",
-      "translation": "Where is the toilet?",
-      "romanization": "tae bantobtuk now tinea?",
-      "known": true
+      "text": "តើមានទឹកក្តៅទេ?",
+      "translation": "Is there hot water?",
+      "romanization": "tae mean tuk kdav te?",
+      "known": false
     },
     {
       "speaker": "A",
-      "text": "នៅក្នុងបន្ទប់។",
-      "translation": "It's inside the room.",
-      "romanization": "now knong bantob",
+      "text": "ចាស មាន នៅក្នុងបន្ទប់ទឹក។",
+      "translation": "Yes, there is, in the bathroom.",
+      "romanization": "chas, mean now knong bantobtuk",
       "known": false
     },
     {

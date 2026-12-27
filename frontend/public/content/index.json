@@ -1,1 +1,93 @@
-[]
+[
+  {
+    "id": "km-birthday",
+    "title": "A birthday",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "easy",
+    "knownLines": 0,
+    "tags": [
+      "celebrations"
+    ],
+    "lineCount": 9,
+    "createdAt": "2026-12-27T00:05:32.703Z"
+  },
+  {
+    "id": "ko-at-the-pharmacy",
+    "title": "At the pharmacy",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 0,
+    "tags": [
+      "health"
+    ],
+    "lineCount": 11,
+    "createdAt": "2026-12-27T00:03:33.377Z"
+  },
+  {
+    "id": "ko-lost-bag",
+    "title": "A lost bag",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 0,
+    "tags": [
+      "problems"
+    ],
+    "lineCount": 11,
+    "createdAt": "2026-12-27T00:03:46.385Z"
+  },
+  {
+    "id": "ko-ordering-dinner",
+    "title": "Ordering dinner",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "easy",
+    "knownLines": 1,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-27T00:01:37.072Z"
+  },
+  {
+    "id": "ko-taking-a-taxi",
+    "title": "Taking a taxi",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 0,
+    "tags": [
+      "transport"
+    ],
+    "lineCount": 11,
+    "createdAt": "2026-12-27T00:04:22.799Z"
+  },
+  {
+    "id": "ko-todays-weather",
+    "title": "Today's weather",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "easy",
+    "knownLines": 0,
+    "tags": [
+      "weather"
+    ],
+    "lineCount": 9,
+    "createdAt": "2026-12-27T00:04:34.410Z"
+  },
+  {
+    "id": "ko-weekend-plans",
+    "title": "Weekend plans",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 0,
+    "tags": [
+      "plans"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-27T00:05:19.233Z"
+  }
+]

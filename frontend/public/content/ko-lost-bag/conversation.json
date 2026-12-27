@@ -1,0 +1,102 @@
+{
+  "id": "ko-lost-bag",
+  "title": "A lost bag",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "hard",
+  "knownLines": 0,
+  "tags": [
+    "problems"
+  ],
+  "createdAt": "2026-12-27T00:03:46.385Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "저기요, 가방을 잃어버렸어요.",
+      "translation": "Excuse me, I've lost my bag.",
+      "romanization": "jeogiyo, gabangeul ireobeoryeosseoyo",
+      "audioHash": "41bfc81e8b76"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "어디에서 잃어버리셨어요?",
+      "translation": "Where did you lose it?",
+      "romanization": "eodieseo ireobeorisyeosseoyo?",
+      "audioHash": "02e355660a62"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "지하철에 놓고 내린 것 같아요.",
+      "translation": "I think I left it on the subway.",
+      "romanization": "jihacheore noko naerin geot gatayo",
+      "audioHash": "782152658361"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "어떤 가방이에요?",
+      "translation": "What kind of bag is it?",
+      "romanization": "eotteon gabang-ieyo?",
+      "audioHash": "88040c0475bf"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "검은색 배낭이에요.",
+      "translation": "It's a black backpack.",
+      "romanization": "geomeunsaek baenang-ieyo",
+      "audioHash": "fd936cf86f25"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "안에 뭐가 들어 있어요?",
+      "translation": "What's inside?",
+      "romanization": "ane mwoga deureo isseoyo?",
+      "audioHash": "a989204f9392"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "노트북하고 책이 있어요.",
+      "translation": "A laptop and a book.",
+      "romanization": "noteubukago chaegi isseoyo",
+      "audioHash": "0ca11d201363"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "잠깐만 기다리세요. 확인해 볼게요.",
+      "translation": "Just a moment, please. I'll check.",
+      "romanization": "jamkkanman gidariseyo. hwaginhae bolgeyo",
+      "audioHash": "05ea11944801"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "비슷한 가방이 하나 들어왔어요.",
+      "translation": "A bag like that has been handed in.",
+      "romanization": "biseutan gabang-i hana deureowasseoyo",
+      "audioHash": "c7af4950df63"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "정말 다행이에요!",
+      "translation": "What a relief!",
+      "romanization": "jeongmal dahaeng-ieyo!",
+      "audioHash": "beb50c90c6e3"
+    },
+    {
+      "n": 10,
+      "speaker": "A",
+      "text": "신분증을 보여 주시겠어요?",
+      "translation": "Could you show me some ID?",
+      "romanization": "sinbunjeung-eul boyeo jusigesseoyo?",
+      "audioHash": "d400a6a8db2c"
+    }
+  ]
+}

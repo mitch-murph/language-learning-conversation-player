@@ -10,25 +10,25 @@
   "lines": [
     {
       "speaker": "A",
-      "text": "Anh mua gì nè?",
+      "text": "Anh mua gì ạ?",
       "translation": "What would you like?",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Xoài này bao nhiêu một ký vậy chị?",
+      "text": "Xoài này bao nhiêu tiền một ký vậy chị?",
       "translation": "How much is a kilo of these mangoes?",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Ba chục ngàn một ký.",
+      "text": "Ba mươi ngàn một ký.",
       "translation": "Thirty thousand a kilo.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Ngọt hông chị?",
+      "text": "Có ngọt không chị?",
       "translation": "Are they sweet?",
       "known": false
     },
@@ -40,25 +40,25 @@
     },
     {
       "speaker": "B",
-      "text": "Ngon quá! Lấy cho tui hai ký.",
+      "text": "Ngon quá! Lấy cho mình hai ký.",
       "translation": "Delicious! Give me two kilos.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Dạ, của anh sáu chục ngàn.",
+      "text": "Dạ, của anh sáu mươi ngàn.",
       "translation": "That's sixty thousand, please.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Tiền nè chị.",
+      "text": "Tiền đây chị.",
       "translation": "Here's the money.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Cảm ơn anh, bữa sau ghé nữa nha.",
+      "text": "Cảm ơn anh, lần sau lại ghé nhé.",
       "translation": "Thank you, come again.",
       "known": false
     }

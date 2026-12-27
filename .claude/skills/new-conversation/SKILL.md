@@ -15,7 +15,7 @@ incorrect material to learn from:
 | Language | Text | Romanization | Audio |
 |---|---|---|---|
 | Korean | high | medium-high | Gemini voice, good |
-| Vietnamese (Southern forms) | medium-high | n/a | accent is a prompt hint only, can't be verified by you |
+| Vietnamese (Southern accent) | medium-high | n/a | accent is a prompt hint only, can't be verified by you |
 | Thai | medium-high | medium (tones) | Gemini voice |
 | **Khmer** | **lowest** | **unverified** | **no Khmer voice: goes through `en-US`, likely mispronounced** |
 | Spanish | very high | n/a | good |
@@ -25,7 +25,7 @@ less confident in <language>; I'd like another model to check these." Audio cost
 validate first. It's the user's choice to skip, never skip it silently. You can't hear audio, so never claim it sounds right.
 
 ## 0. Pin down the request (ask only what's missing)
-- **Language(s)**: Vietnamese is the *Southern* variety (`languageName: "Vietnamese (Southern)"`, `vi-VN`).
+- **Language(s)**: Vietnamese is *Southern* in audio only: standard written text, Southern accent from TTS (`languageName: "Vietnamese (Southern)"`, `vi-VN`).
 - **Difficulty** (easy/medium/hard, can be several per topic) and **topic**, or "a few".
 - Check what already exists so you don't duplicate: `node scripts/build-index.mjs` then read `frontend/public/content/index.json`
   (titles, languages, difficulties), and skim `scripts/dialogues/*.json` to see what actually happens in them: titles hide repeats. **There is no limit of one conversation per language and difficulty**: users add many.
@@ -68,7 +68,7 @@ becomes its folder and URL id.** Use a 2-letter language prefix (`ko`, `km`, `vi
 - Romanization: Korean (Revised), Thai (tone-marked like the phrasebook), Khmer; Vietnamese/Spanish none. It is the least reliable part, flag it.
 - **Self-check before showing anything**: translate every new line back to English and check grammar, naturalness, gender and register. Fix what you find. This does not replace step 3.
 - **Khmer**: keep vocabulary minimal, say the audio and romanization are unverified, and don't generate new Khmer beyond what the user explicitly asks for.
-- Vietnamese: Southern forms (`tui`, `hông`, `nè`, `dữ`). Add the accent `prompt`, but see the TTS notes.
+- Vietnamese: **write standard Vietnamese** (`không`, `tôi`/`mình`, `nhé`), no dialect spellings or slang (`tui`, `hông`, `nè`, `dữ`). The Southern accent comes only from the TTS `prompt` (see the TTS notes). The review prompt says this too.
 
 ## 3. Validate on another LLM (recommended)
 Ask once, and say why (your lower confidence in the language): "Want to validate these with another LLM before I generate audio? I'd recommend it for <language>."

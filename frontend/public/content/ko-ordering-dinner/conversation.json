@@ -1,0 +1,95 @@
+{
+  "id": "ko-ordering-dinner",
+  "title": "Ordering dinner",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "easy",
+  "knownLines": 1,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-27T00:01:37.072Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "어서 오세요. 몇 분이세요?",
+      "translation": "Welcome. How many people?",
+      "romanization": "eoseo oseyo. myeot buniseyo?",
+      "audioHash": "380ab43fb0c7"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "한 명이에요.",
+      "translation": "Just one.",
+      "romanization": "han myeong-ieyo",
+      "audioHash": "fdfdf0b916be"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "뭐 드릴까요?",
+      "translation": "What can I get you?",
+      "romanization": "mwo deurilkkayo?",
+      "audioHash": "5da43a9b99d3"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "비빔밥 하나 주세요.",
+      "translation": "One bibimbap, please.",
+      "romanization": "bibimbap hana juseyo",
+      "audioHash": "a4639945c830"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "맵게 해 드릴까요?",
+      "translation": "Would you like it spicy?",
+      "romanization": "maepge hae deurilkkayo?",
+      "audioHash": "1da495bb227b"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "아니요, 안 맵게 해 주세요.",
+      "translation": "No, not spicy, please.",
+      "romanization": "aniyo, an maepge hae juseyo",
+      "audioHash": "0ae299eabfb9"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "네, 알겠어요.",
+      "translation": "Okay, got it.",
+      "romanization": "ne, algesseoyo",
+      "audioHash": "3fd24fca6735"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "화장실은 어디에 있나요?",
+      "translation": "Where is the toilet?",
+      "romanization": "hwajangsil-eun eodie issnayo?",
+      "known": true,
+      "audioHash": "5d55c867b53a"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "저쪽에 있어요.",
+      "translation": "It's over that way.",
+      "romanization": "jeojjoge isseoyo",
+      "audioHash": "e691d0597b6b"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "감사합니다.",
+      "translation": "Thank you.",
+      "romanization": "gamsahamnida",
+      "audioHash": "7db8111d7eb7"
+    }
+  ]
+}

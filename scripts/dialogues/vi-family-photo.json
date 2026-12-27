@@ -10,19 +10,19 @@
   "lines": [
     {
       "speaker": "A",
-      "text": "Đây là hình gia đình tui nè.",
+      "text": "Đây là ảnh gia đình mình.",
       "translation": "This is a photo of my family.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Nhà bạn đông người quá ha!",
+      "text": "Nhà bạn đông người quá!",
       "translation": "You've got a big family!",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Ừ, tui có hai anh trai với một em gái.",
+      "text": "Ừ, mình có hai anh trai và một em gái.",
       "translation": "Yeah, I have two older brothers and a younger sister.",
       "known": false
     },
@@ -34,7 +34,7 @@
     },
     {
       "speaker": "A",
-      "text": "Đó là má tui. Má tui nấu ăn ngon lắm.",
+      "text": "Đó là mẹ mình. Mẹ mình nấu ăn ngon lắm.",
       "translation": "That's my mum. She's a really good cook.",
       "known": false
     },
@@ -46,25 +46,25 @@
     },
     {
       "speaker": "A",
-      "text": "Hồi trước ba tui dạy học, giờ nghỉ hưu rồi.",
+      "text": "Trước đây ba mình dạy học, bây giờ nghỉ hưu rồi.",
       "translation": "Dad used to be a teacher, but he's retired now.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Còn bạn, có anh chị em gì hông?",
+      "text": "Còn bạn, có anh chị em gì không?",
       "translation": "How about you? Any brothers or sisters?",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Tui có một đứa em trai, nó đang ở Úc.",
+      "text": "Mình có một em trai, nó đang ở Úc.",
       "translation": "I have a younger brother. He lives in Australia.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Lâu rồi tui chưa gặp nó, cũng nhớ lắm.",
+      "text": "Lâu rồi mình chưa gặp nó, cũng nhớ lắm.",
       "translation": "I haven't seen him for ages. I really miss him.",
       "known": false
     }

@@ -1,0 +1,102 @@
+{
+  "id": "ko-taking-a-taxi",
+  "title": "Taking a taxi",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 0,
+  "tags": [
+    "transport"
+  ],
+  "createdAt": "2026-12-27T00:04:22.799Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "어디로 가세요?",
+      "translation": "Where are you going?",
+      "romanization": "eodiro gaseyo?",
+      "audioHash": "88e32a644f8b"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "서울역으로 가 주세요.",
+      "translation": "To Seoul Station, please.",
+      "romanization": "seoullyeogeuro ga juseyo",
+      "audioHash": "0dc383d87efb"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "네. 안전벨트를 매 주세요.",
+      "translation": "Sure. Please fasten your seatbelt.",
+      "romanization": "ne. anjeonbelteureul mae juseyo",
+      "audioHash": "b9ccd20b75a8"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "시간이 얼마나 걸려요?",
+      "translation": "How long will it take?",
+      "romanization": "sigani eolmana geollyeoyo?",
+      "audioHash": "f14e91a9538c"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "이십 분쯤 걸려요.",
+      "translation": "About twenty minutes.",
+      "romanization": "isip bunjjeum geollyeoyo",
+      "audioHash": "92cc11b89069"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "기차가 세 시에 출발해요.",
+      "translation": "My train leaves at three.",
+      "romanization": "gichaga se sie chulbalhaeyo",
+      "audioHash": "56389b5deaf8"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "걱정하지 마세요. 안 늦을 거예요.",
+      "translation": "Don't worry. You won't be late.",
+      "romanization": "geokjeonghaji maseyo. an neujeul geoyeyo",
+      "audioHash": "9248a8fc7da9"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "여기에서 세워 주세요.",
+      "translation": "Please stop here.",
+      "romanization": "yeogieseo sewo juseyo",
+      "audioHash": "b34ba5fe0f78"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "다 왔어요. 카드로 하실 거예요?",
+      "translation": "Here we are. Will you pay by card?",
+      "romanization": "da wasseoyo. kadeuro hasil geoyeyo?",
+      "audioHash": "7602280413ce"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "네, 카드로 할게요.",
+      "translation": "Yes, I'll pay by card.",
+      "romanization": "ne, kadeuro halgeyo",
+      "audioHash": "089c256aad8a"
+    },
+    {
+      "n": 10,
+      "speaker": "A",
+      "text": "짐을 잊지 마세요.",
+      "translation": "Don't forget your luggage.",
+      "romanization": "jimeul itji maseyo",
+      "audioHash": "0f65ca87dc9e"
+    }
+  ]
+}

@@ -10,55 +10,55 @@
   "lines": [
     {
       "speaker": "A",
-      "text": "Trời ơi, mưa lớn quá!",
+      "text": "Trời ơi, mưa to quá!",
       "translation": "Oh my, it's pouring!",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Hồi nãy trời còn nắng mà.",
+      "text": "Lúc nãy trời còn nắng mà.",
       "translation": "It was sunny just a moment ago.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Sài Gòn mùa này vậy đó.",
+      "text": "Sài Gòn mùa này là vậy đó.",
       "translation": "That's Saigon at this time of year.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Bạn có mang áo mưa hông?",
+      "text": "Bạn có mang áo mưa không?",
       "translation": "Did you bring a raincoat?",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Hông, tui quên ở nhà rồi.",
+      "text": "Không, mình để quên ở nhà rồi.",
       "translation": "No, I left it at home.",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Vậy mình vô quán kia ngồi đợi đi.",
+      "text": "Vậy mình vào quán kia ngồi đợi đi.",
       "translation": "Then let's go and wait in that café.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Ừ, chạy lẹ lên!",
+      "text": "Ừ, chạy nhanh lên!",
       "translation": "Yeah, run, quick!",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Ướt hết trơn rồi.",
+      "text": "Ướt hết cả rồi.",
       "translation": "I'm completely soaked.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Hông sao, chút xíu là tạnh à.",
+      "text": "Không sao, một lát nữa là tạnh thôi.",
       "translation": "It's okay, it'll stop in a little while.",
       "known": false
     }

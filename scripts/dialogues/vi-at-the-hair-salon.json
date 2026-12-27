@@ -16,19 +16,19 @@
     },
     {
       "speaker": "B",
-      "text": "Cắt ngắn một chút thôi nha chị.",
+      "text": "Chị cắt ngắn một chút thôi nhé.",
       "translation": "Just a bit shorter, please.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Hai bên có cắt sát hông anh?",
+      "text": "Anh có muốn cắt sát hai bên không?",
       "translation": "Do you want the sides cut close?",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Đừng sát quá nha chị.",
+      "text": "Đừng sát quá chị nhé.",
       "translation": "Not too close.",
       "known": false
     },
@@ -40,13 +40,13 @@
     },
     {
       "speaker": "B",
-      "text": "Phía trên để dài giùm tui.",
+      "text": "Phía trên chị để dài giúp tôi.",
       "translation": "Please leave the top long.",
       "known": false
     },
     {
       "speaker": "A",
-      "text": "Anh có muốn gội đầu luôn hông?",
+      "text": "Anh có muốn gội đầu luôn không?",
       "translation": "Would you like a hair wash too?",
       "known": false
     },
@@ -58,13 +58,13 @@
     },
     {
       "speaker": "A",
-      "text": "Xong rồi nè, anh coi được chưa?",
+      "text": "Xong rồi, anh xem được chưa?",
       "translation": "All done. Take a look, is it okay?",
       "known": false
     },
     {
       "speaker": "B",
-      "text": "Đẹp lắm, tui thích lắm.",
+      "text": "Đẹp lắm, tôi thích lắm.",
       "translation": "It looks great, I really like it.",
       "known": false
     }
