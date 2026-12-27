@@ -1,0 +1,78 @@
+{
+  "title": "New Year wishes",
+  "difficulty": "easy",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "holidays"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "Con chào cô ạ.",
+      "translation": "Hello, auntie.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Chúc mừng năm mới",
+      "translation": "Happy New Year.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Chào con. Chúc con năm mới vui vẻ.",
+      "translation": "Hello. I wish you a happy new year too.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Sức khỏe dồi dào",
+      "translation": "Wishing you good health.",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Vạn sự như ý",
+      "translation": "May everything go as you wish.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Cảm ơn con. Con vào nhà chơi đi.",
+      "translation": "Thank you. Come in and visit.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, con cảm ơn cô.",
+      "translation": "Thank you, auntie.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Con ăn bánh tét chưa?",
+      "translation": "Have you had any bánh tét yet?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ chưa ạ.",
+      "translation": "Not yet.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Ngồi xuống đây, cô lấy cho con ăn.",
+      "translation": "Sit down here and I'll get you some.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Ngon quá cô ơi!",
+      "translation": "It's so good, auntie!",
+      "known": false
+    }
+  ]
+}

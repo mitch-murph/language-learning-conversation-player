@@ -1,0 +1,82 @@
+{
+  "title": "Giving a tuk-tuk driver directions",
+  "difficulty": "easy",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "transport"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "បងទៅណា?",
+      "translation": "Where are you going?",
+      "romanization": "bong tov na?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ទៅផ្សារ។",
+      "translation": "To the market.",
+      "romanization": "tov phsar",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ទៅត្រង់",
+      "translation": "Go straight ahead.",
+      "romanization": "Tov trong",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "បត់ឆ្វេង",
+      "translation": "Turn left.",
+      "romanization": "Bot chhweang",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ឆ្វេងនៅទីនេះ?",
+      "translation": "Left here?",
+      "romanization": "chhweang now ti nih?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បាទ។",
+      "translation": "Yes.",
+      "romanization": "baat",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បត់ស្តាំ",
+      "translation": "Turn right.",
+      "romanization": "Bot sdam",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "ឈប់ត្រង់នេះបានហើយ",
+      "translation": "You can stop right here.",
+      "romanization": "Chhob trong nih ban haey",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស ដល់ហើយ។",
+      "translation": "Okay, here we are.",
+      "romanization": "chas, dol haey",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អរគុណច្រើនណាស់",
+      "translation": "Thank you very much.",
+      "romanization": "orkun chraeun nas",
+      "known": true
+    }
+  ]
+}

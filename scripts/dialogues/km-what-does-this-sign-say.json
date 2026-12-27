@@ -1,0 +1,82 @@
+{
+  "title": "Asking what a sign says",
+  "difficulty": "easy",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "signs"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "សូមទោស",
+      "translation": "Excuse me.",
+      "romanization": "som toh",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "នេះមានន័យថាម៉េច?",
+      "translation": "What does this mean?",
+      "romanization": "Nih mean ney tha mech?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "មានន័យថា ហាមចូល។",
+      "translation": "It means no entry.",
+      "romanization": "mean ney tha ham chol",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អាចអានវាឱ្យខ្ញុំស្តាប់បានទេ?",
+      "translation": "Can you read it aloud for me, please?",
+      "romanization": "Ach aan vea aoy khnhom sdap ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស ហាមចូល។",
+      "translation": "Sure: \"ham chol\".",
+      "romanization": "chas, ham chol",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "សូមនិយាយម្តងទៀតយឺតៗ",
+      "translation": "Can you say it one more time, slowly?",
+      "romanization": "som niyeay mdong tiet yuet yuet",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ហាម... ចូល។",
+      "translation": "Ham... chol.",
+      "romanization": "ham... chol",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំយល់ហើយ។",
+      "translation": "I understand now.",
+      "romanization": "khnhom yol haey",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អរគុណ",
+      "translation": "Thanks.",
+      "romanization": "orkun",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "មិនអីទេ",
+      "translation": "You're welcome.",
+      "romanization": "men ey teh",
+      "known": true
+    }
+  ]
+}

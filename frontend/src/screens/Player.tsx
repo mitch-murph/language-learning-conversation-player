@@ -10,6 +10,8 @@ import { DifficultyChip } from "../components/DifficultyChip";
 
 interface Props {
   conv: Conversation;
+  /** What to call it: the title only once revealed (also used on the lock screen). */
+  name: string;
   startLine: number;
   prefs: Prefs;
   onPrefs: (p: Partial<Prefs>) => void;
@@ -19,13 +21,13 @@ interface Props {
   onLine: (line: number) => void;
 }
 
-export function Player({ conv, startLine, prefs, onPrefs, onBack, onReveal, onPlayed, onLine }: Props) {
+export function Player({ conv, name, startLine, prefs, onPrefs, onBack, onReveal, onPlayed, onLine }: Props) {
   const [loop, setLoop] = useState(false);
   const [more, setMore] = useState(false);
   const [confirm, setConfirm] = useState(false);
   const [shown, setShown] = useState<Set<number>>(new Set());
   const thread = useRef<HTMLDivElement>(null);
-  const p = usePlayer({ lines: conv.lines, gapMs: GAP_MS[prefs.gap], loop, title: conv.title, onFinished: onPlayed });
+  const p = usePlayer({ lines: conv.lines, gapMs: GAP_MS[prefs.gap], loop, title: name, onFinished: onPlayed });
   const { setIndex } = p;
 
   useEffect(() => setIndex(startLine), [conv.id, startLine, setIndex]);
@@ -79,7 +81,7 @@ export function Player({ conv, startLine, prefs, onPrefs, onBack, onReveal, onPl
         <button className="bare" onClick={onBack} aria-label="Back" style={{ padding: 0 }}><BackIcon /></button>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <span style={{ fontSize: 17, fontWeight: 600 }}>{conv.title}</span>
+            <span style={{ fontSize: 17, fontWeight: 600 }}>{name}</span>
             <DifficultyChip difficulty={conv.difficulty} />
           </div>
           <div style={{ fontSize: 12, color: "var(--mu)" }}>Line {p.index + 1} of {conv.lines.length}</div>
@@ -163,7 +165,7 @@ export function Player({ conv, startLine, prefs, onPrefs, onBack, onReveal, onPl
         <Sheet label="Reveal the whole script?" onClose={() => setConfirm(false)}>
           <div style={{ fontSize: 22, fontWeight: 600 }}>Reveal the whole script?</div>
           <div style={{ color: "var(--mu)", lineHeight: 1.5, paddingBottom: 8 }}>
-            All {conv.lines.length} lines, with translation. This conversation will be marked as seen.
+            All {conv.lines.length} lines, with translation. This also shows the conversation's name in your library.
           </div>
           <button className="main" style={{ minHeight: 60 }} onClick={() => setConfirm(false)}>Keep listening</button>
           <button style={{ minHeight: 56 }} onClick={() => { setConfirm(false); onReveal(); }}>Reveal all</button>

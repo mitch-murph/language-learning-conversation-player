@@ -1,0 +1,97 @@
+{
+  "id": "vi-ordering-banh-mi",
+  "number": 1,
+  "title": "Ordering bánh mì",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "easy",
+  "knownLines": 5,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-27T00:34:29.870Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Em mua gì?",
+      "translation": "What would you like?",
+      "audioHash": "7ffb9336cfb9"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Cho em một bánh mì heo quay",
+      "translation": "One crispy pork belly bánh mì, please.",
+      "known": true,
+      "audioHash": "e6602a97cb14"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Em ăn đầy đủ không?",
+      "translation": "Do you want everything in it?",
+      "audioHash": "4f7c399776e9"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Cho em đầy đủ.",
+      "translation": "With everything, please.",
+      "known": true,
+      "audioHash": "a39cad2f44d9"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Em ăn cay được không?",
+      "translation": "Can you eat spicy food?",
+      "audioHash": "8fe1dae6ff5f"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Một chút thôi",
+      "translation": "Just a little.",
+      "known": true,
+      "audioHash": "5bbb2c63f136"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "Bao nhiêu tiền vậy chị?",
+      "translation": "How much is it?",
+      "known": true,
+      "audioHash": "197c51b2ff7d"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "Hai mươi lăm ngàn em.",
+      "translation": "Twenty-five thousand.",
+      "audioHash": "0b39c781fbb1"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "Dạ, em gửi chị.",
+      "translation": "Here you are.",
+      "audioHash": "bf55530c3860"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "Cảm ơn em.",
+      "translation": "Thank you.",
+      "audioHash": "0452abe10dcd"
+    },
+    {
+      "n": 10,
+      "speaker": "B",
+      "text": "Hẹn gặp lại chị nha!",
+      "translation": "See you again!",
+      "known": true,
+      "audioHash": "5fd5b20ba188"
+    }
+  ]
+}

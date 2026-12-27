@@ -1,0 +1,108 @@
+{
+  "id": "ko-meeting-a-dog",
+  "number": 2,
+  "title": "Meeting someone's dog",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "easy",
+  "knownLines": 5,
+  "tags": [
+    "pets"
+  ],
+  "createdAt": "2026-12-27T00:31:48.663Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "우리 강아지예요. 이름은 콩이에요.",
+      "translation": "This is my puppy. His name is Kong.",
+      "romanization": "uri gangajiyeyo. ireumeun kong-ieyo",
+      "audioHash": "4503b5f4fd50"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "정말 귀여워요!",
+      "translation": "He's so cute!",
+      "romanization": "jeongmal gwiyeowoyo!",
+      "audioHash": "7d72760272d4"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "몇 살이에요?",
+      "translation": "How old is he?",
+      "romanization": "Myeot sal-ieyo?",
+      "known": true,
+      "audioHash": "5b80781c1436"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "두 살이에요.",
+      "translation": "He's two.",
+      "romanization": "du sarieyo",
+      "audioHash": "c68096ba7983"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "개 있어요?",
+      "translation": "Do you have a dog?",
+      "romanization": "Gae isseoyo?",
+      "known": true,
+      "audioHash": "d9f54ae9149b"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "개 두 마리 있어요",
+      "translation": "I have two dogs.",
+      "romanization": "Gae du mari isseoyo",
+      "known": true,
+      "audioHash": "e9f949636ff2"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "진짜요?",
+      "translation": "Really?",
+      "romanization": "jinjjayo?",
+      "known": true,
+      "audioHash": "4862bf4cc5a6"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "이름이 뭐예요?",
+      "translation": "What are their names?",
+      "romanization": "Ireumi mwoyeyo?",
+      "known": true,
+      "audioHash": "ddd7c690e2fe"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "맥스하고 루나예요.",
+      "translation": "Max and Luna.",
+      "romanization": "maekseuhago runayeyo",
+      "audioHash": "5501bc49fd3a"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "다음에 같이 산책해요.",
+      "translation": "Let's walk them together next time.",
+      "romanization": "daeume gachi sanchaekhaeyo",
+      "audioHash": "a8eb36069259"
+    },
+    {
+      "n": 10,
+      "speaker": "B",
+      "text": "좋아요!",
+      "translation": "Sounds good!",
+      "romanization": "joayo!",
+      "audioHash": "43f96ab3b20c"
+    }
+  ]
+}

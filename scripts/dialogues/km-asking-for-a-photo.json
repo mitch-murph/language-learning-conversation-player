@@ -1,0 +1,82 @@
+{
+  "title": "Asking to take photos",
+  "difficulty": "hard",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "photos"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំអង្គុយនៅទីនេះបានទេ?",
+      "translation": "Can I sit here?",
+      "romanization": "khnhom angkouy now tinih ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស បាន អញ្ជើញ។",
+      "translation": "Yes, please do.",
+      "romanization": "chas, ban, anhchoeunh",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ទីនេះស្អាតណាស់។",
+      "translation": "It's beautiful here.",
+      "romanization": "ti nih sa-at nas",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស ជាពិសេសពេលថ្ងៃលិច។",
+      "translation": "Yes, especially at sunset.",
+      "romanization": "chas, chea pises pel thngai lich",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អ្នកអាចថតរូបឱ្យខ្ញុំបានទេ?",
+      "translation": "Can you take my picture?",
+      "romanization": "neak aach thot roub aoy khnhom baan te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "បាន។ ឈរជិតដើមឈើនោះ។",
+      "translation": "Sure. Stand near that tree.",
+      "romanization": "ban. chhor chit daem chheu nuh",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "មួយ ពីរ បី! ញញឹម!",
+      "translation": "One, two, three! Smile!",
+      "romanization": "muoy, pir, bei! nhonhim!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំអាចថតរូបអ្នកបានទេ?",
+      "translation": "May I take your picture?",
+      "romanization": "khnhom aach thot roub neak baan te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "អត់ទេ ខ្ញុំខ្មាស់គេ។ តែថតរូបឆ្មារបស់ខ្ញុំបាន។",
+      "translation": "No, I'm shy. But you can photograph my cat.",
+      "romanization": "ot te, khnhom khmas ke. tae thot roub chhma robos khnhom ban",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "វាគួរឱ្យស្រឡាញ់ណាស់!",
+      "translation": "It's so cute!",
+      "romanization": "vea kuor aoy sralanh nas!",
+      "known": false
+    }
+  ]
+}

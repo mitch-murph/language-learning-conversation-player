@@ -1,0 +1,72 @@
+{
+  "title": "Your job and life in Sydney",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "work"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Bạn làm gì?",
+      "translation": "What do you do?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi làm việc ở công ty công nghệ",
+      "translation": "I work at a tech company.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Công việc của bạn có bận không?",
+      "translation": "Is your job busy?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cũng hơi bận, nhưng tôi thích lắm.",
+      "translation": "A bit busy, but I really like it.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn làm ở nhà hay đến công ty?",
+      "translation": "Do you work from home or go into the office?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi đến công ty hai ngày một tuần.",
+      "translation": "I go in two days a week.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Bạn thấy Sydney thế nào?",
+      "translation": "What do you think of Sydney?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Thành phố đẹp, nhưng tiền thuê nhà mắc quá.",
+      "translation": "It's a beautiful city, but rent is so expensive.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Đúng vậy. Bạn ở khu nào?",
+      "translation": "That's true. Which area do you live in?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Tôi ở gần trường đại học, đi xe buýt mất mười phút.",
+      "translation": "I live near the university, ten minutes by bus.",
+      "known": false
+    }
+  ]
+}

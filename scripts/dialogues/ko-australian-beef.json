@@ -1,0 +1,81 @@
+{
+  "title": "Australian beef versus hanwoo",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "호주산 소고기 먹어 봤어요?",
+      "translation": "Have you tried Australian beef?",
+      "romanization": "Hoju-san sogogi meogeo bwasseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "아니요, 아직 안 먹어 봤어요.",
+      "translation": "No, not yet.",
+      "romanization": "aniyo, ajik an meogeo bwasseoyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "호주산 소고기가 한우보다 더 맛있어요",
+      "translation": "Australian beef is tastier than Korean premium beef.",
+      "romanization": "Hoju-san sogogiga hanu-boda deo masisseoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "에이, 한우가 최고예요.",
+      "translation": "Oh, come on. Hanwoo is the best.",
+      "romanization": "ei, hanuga choegoyeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "그럼 둘 다 먹어 봐요.",
+      "translation": "Then try both.",
+      "romanization": "geureom dul da meogeo bwayo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "먹어 보고 싶어요.",
+      "translation": "I want to try it.",
+      "romanization": "meog-eo bogo sip-eoyo",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "금요일 저녁 어때요?",
+      "translation": "How about Friday evening?",
+      "romanization": "geumyoil jeonyeok eottaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "금요일에는 일해야 해요. 토요일은요?",
+      "translation": "I have to work on Friday. What about Saturday?",
+      "romanization": "geumyoireneun ilhaeya haeyo. toyoireunyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "좋아요. 제가 고기를 살게요.",
+      "translation": "Great. I'll buy the meat.",
+      "romanization": "joayo. jega gogireul salgeyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그럼 저는 김치를 가져갈게요.",
+      "translation": "Then I'll bring the kimchi.",
+      "romanization": "geureom jeoneun gimchireul gajyeogalgeyo",
+      "known": false
+    }
+  ]
+}

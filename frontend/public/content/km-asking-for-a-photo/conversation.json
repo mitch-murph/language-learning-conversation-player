@@ -1,0 +1,98 @@
+{
+  "id": "km-asking-for-a-photo",
+  "number": 5,
+  "title": "Asking to take photos",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "hard",
+  "knownLines": 3,
+  "tags": [
+    "photos"
+  ],
+  "createdAt": "2026-12-27T00:39:52.366Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "ខ្ញុំអង្គុយនៅទីនេះបានទេ?",
+      "translation": "Can I sit here?",
+      "romanization": "khnhom angkouy now tinih ban te?",
+      "known": true,
+      "audioHash": "5df552c07d63"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "ចាស បាន អញ្ជើញ។",
+      "translation": "Yes, please do.",
+      "romanization": "chas, ban, anhchoeunh",
+      "audioHash": "cecba6b6d420"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "ទីនេះស្អាតណាស់។",
+      "translation": "It's beautiful here.",
+      "romanization": "ti nih sa-at nas",
+      "audioHash": "e3c0b991dea6"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "ចាស ជាពិសេសពេលថ្ងៃលិច។",
+      "translation": "Yes, especially at sunset.",
+      "romanization": "chas, chea pises pel thngai lich",
+      "audioHash": "31deec600d3b"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "អ្នកអាចថតរូបឱ្យខ្ញុំបានទេ?",
+      "translation": "Can you take my picture?",
+      "romanization": "neak aach thot roub aoy khnhom baan te?",
+      "known": true,
+      "audioHash": "cacf46483d30"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "បាន។ ឈរជិតដើមឈើនោះ។",
+      "translation": "Sure. Stand near that tree.",
+      "romanization": "ban. chhor chit daem chheu nuh",
+      "audioHash": "fdd583b8fb65"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "មួយ ពីរ បី! ញញឹម!",
+      "translation": "One, two, three! Smile!",
+      "romanization": "muoy, pir, bei! nhonhim!",
+      "audioHash": "e0d2d312fa2d"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "ខ្ញុំអាចថតរូបអ្នកបានទេ?",
+      "translation": "May I take your picture?",
+      "romanization": "khnhom aach thot roub neak baan te?",
+      "known": true,
+      "audioHash": "befbd857f78c"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "អត់ទេ ខ្ញុំខ្មាស់គេ។ តែថតរូបឆ្មារបស់ខ្ញុំបាន។",
+      "translation": "No, I'm shy. But you can photograph my cat.",
+      "romanization": "ot te, khnhom khmas ke. tae thot roub chhma robos khnhom ban",
+      "audioHash": "ea0ce2aa12ad"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "វាគួរឱ្យស្រឡាញ់ណាស់!",
+      "translation": "It's so cute!",
+      "romanization": "vea kuor aoy sralanh nas!",
+      "audioHash": "d2b7da61daaa"
+    }
+  ]
+}

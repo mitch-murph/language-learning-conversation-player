@@ -1,0 +1,99 @@
+{
+  "id": "ko-weekend-hobbies",
+  "number": 3,
+  "title": "Running, gym and camping",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 4,
+  "tags": [
+    "hobbies"
+  ],
+  "createdAt": "2026-12-27T00:32:20.884Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "주말에 뭐 해요?",
+      "translation": "What do you do on weekends?",
+      "romanization": "jumare mwo haeyo?",
+      "known": true,
+      "audioHash": "bf12535bf2ee"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "달리기하고 헬스하는 거 좋아해요",
+      "translation": "I like running and going to the gym.",
+      "romanization": "dalligihago helseuhaneun geo joahaeyo",
+      "known": true,
+      "audioHash": "de6475ecbbdd"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "저는 달리기는 별로예요. 너무 힘들어요.",
+      "translation": "I'm not keen on running. It's too tiring.",
+      "romanization": "jeoneun dalligineun byeolloyeyo. neomu himdeureoyo",
+      "audioHash": "b44c053140c8"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "캠핑 가 봤어요?",
+      "translation": "Have you been camping before?",
+      "romanization": "Kaemping ga bwasseoyo?",
+      "known": true,
+      "audioHash": "5e9423721ca6"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "그럼요.",
+      "translation": "Of course.",
+      "romanization": "geureomyo",
+      "audioHash": "75db54f16982"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "캠핑하고 등산하는 거 좋아해요",
+      "translation": "I like camping and hiking.",
+      "romanization": "Kaempinghago deungsanhaneun geo joahaeyo",
+      "known": true,
+      "audioHash": "bae561bf5b08"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "저는 캠핑은 한 번도 안 가 봤어요.",
+      "translation": "I've never been camping.",
+      "romanization": "jeoneun kaempingeun han beondo an ga bwasseoyo",
+      "audioHash": "6159920d9fc8"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "정말요? 생각보다 재미있어요.",
+      "translation": "Really? It's more fun than you'd think.",
+      "romanization": "jeongmallyo? saenggakboda jaemiisseoyo",
+      "audioHash": "f4e539cf3346"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "밤에 춥지 않아요?",
+      "translation": "Isn't it cold at night?",
+      "romanization": "bame chupji anayo?",
+      "audioHash": "c7a41e894a7c"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "조금 추워요. 그래서 따뜻한 옷이 필요해요.",
+      "translation": "A bit, so you need warm clothes.",
+      "romanization": "jogeum chuwoyo. geuraeseo ttatteutan osi piryohaeyo",
+      "audioHash": "54971e314cca"
+    }
+  ]
+}

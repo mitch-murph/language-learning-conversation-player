@@ -1,0 +1,72 @@
+{
+  "title": "Planning next year's Vietnam trip",
+  "difficulty": "hard",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "travel"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "Tôi định đi Việt Nam năm sau",
+      "translation": "I'm planning to go to Vietnam next year.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Hay quá! Bạn tính đi tháng mấy?",
+      "translation": "Great! Which month are you thinking of going?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi định đi vào tháng ba, khoảng ba tuần.",
+      "translation": "I'm planning on March, for about three weeks.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Tháng ba trời nóng nhưng ít mưa.",
+      "translation": "March is hot, but there isn't much rain.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Bạn nghĩ tôi nên đi đâu trước?",
+      "translation": "Where do you think I should go first?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Nên bắt đầu ở Sài Gòn, rồi đi dần ra miền Trung.",
+      "translation": "Start in Saigon, then work your way up to the central region.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Đi bằng xe lửa có lâu không?",
+      "translation": "Does it take long by train?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Hơi lâu, nhưng cảnh đẹp lắm. Nếu gấp thì đi máy bay.",
+      "translation": "A while, but the scenery is lovely. If you're in a hurry, fly.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi không vội, nên tôi sẽ đi xe lửa.",
+      "translation": "I'm not in a hurry, so I'll take the train.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Nhớ đặt vé sớm nhé, nhất là dịp lễ.",
+      "translation": "Remember to book early, especially around holidays.",
+      "known": false
+    }
+  ]
+}

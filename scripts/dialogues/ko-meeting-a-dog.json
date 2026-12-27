@@ -1,0 +1,88 @@
+{
+  "title": "Meeting someone's dog",
+  "difficulty": "easy",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "pets"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "우리 강아지예요. 이름은 콩이에요.",
+      "translation": "This is my puppy. His name is Kong.",
+      "romanization": "uri gangajiyeyo. ireumeun kong-ieyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "정말 귀여워요!",
+      "translation": "He's so cute!",
+      "romanization": "jeongmal gwiyeowoyo!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "몇 살이에요?",
+      "translation": "How old is he?",
+      "romanization": "Myeot sal-ieyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "두 살이에요.",
+      "translation": "He's two.",
+      "romanization": "du sarieyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "개 있어요?",
+      "translation": "Do you have a dog?",
+      "romanization": "Gae isseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "개 두 마리 있어요",
+      "translation": "I have two dogs.",
+      "romanization": "Gae du mari isseoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "진짜요?",
+      "translation": "Really?",
+      "romanization": "jinjjayo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "이름이 뭐예요?",
+      "translation": "What are their names?",
+      "romanization": "Ireumi mwoyeyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "맥스하고 루나예요.",
+      "translation": "Max and Luna.",
+      "romanization": "maekseuhago runayeyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "다음에 같이 산책해요.",
+      "translation": "Let's walk them together next time.",
+      "romanization": "daeume gachi sanchaekhaeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "좋아요!",
+      "translation": "Sounds good!",
+      "romanization": "joayo!",
+      "known": false
+    }
+  ]
+}

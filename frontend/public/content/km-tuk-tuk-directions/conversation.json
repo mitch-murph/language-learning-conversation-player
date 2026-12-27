@@ -1,0 +1,100 @@
+{
+  "id": "km-tuk-tuk-directions",
+  "number": 1,
+  "title": "Giving a tuk-tuk driver directions",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "easy",
+  "knownLines": 5,
+  "tags": [
+    "transport"
+  ],
+  "createdAt": "2026-12-27T00:37:43.549Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "បងទៅណា?",
+      "translation": "Where are you going?",
+      "romanization": "bong tov na?",
+      "audioHash": "37845e3744ca"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "ទៅផ្សារ។",
+      "translation": "To the market.",
+      "romanization": "tov phsar",
+      "audioHash": "db0473c625bb"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "ទៅត្រង់",
+      "translation": "Go straight ahead.",
+      "romanization": "Tov trong",
+      "known": true,
+      "audioHash": "7703d4766b73"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "បត់ឆ្វេង",
+      "translation": "Turn left.",
+      "romanization": "Bot chhweang",
+      "known": true,
+      "audioHash": "ad75270862e5"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "ឆ្វេងនៅទីនេះ?",
+      "translation": "Left here?",
+      "romanization": "chhweang now ti nih?",
+      "audioHash": "ce819e140dd5"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "បាទ។",
+      "translation": "Yes.",
+      "romanization": "baat",
+      "audioHash": "1a5e5997996f"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "បត់ស្តាំ",
+      "translation": "Turn right.",
+      "romanization": "Bot sdam",
+      "known": true,
+      "audioHash": "4cf8b3a67c25"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "ឈប់ត្រង់នេះបានហើយ",
+      "translation": "You can stop right here.",
+      "romanization": "Chhob trong nih ban haey",
+      "known": true,
+      "audioHash": "376c04f920eb"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "ចាស ដល់ហើយ។",
+      "translation": "Okay, here we are.",
+      "romanization": "chas, dol haey",
+      "audioHash": "0791952ac8fd"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "អរគុណច្រើនណាស់",
+      "translation": "Thank you very much.",
+      "romanization": "orkun chraeun nas",
+      "known": true,
+      "audioHash": "cb38e30718e4"
+    }
+  ]
+}

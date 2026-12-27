@@ -1,0 +1,97 @@
+{
+  "id": "vi-her-job-and-hometown",
+  "number": 3,
+  "title": "Asking about her job and hometown",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 5,
+  "tags": [
+    "small talk"
+  ],
+  "createdAt": "2026-12-27T00:35:34.126Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "Chị làm ở đây lâu chưa?",
+      "translation": "Have you worked here long?",
+      "known": true,
+      "audioHash": "38174f9064ea"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "Cũng được năm năm rồi em.",
+      "translation": "About five years now.",
+      "audioHash": "a61b9ca84803"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "Chị quê ở đâu?",
+      "translation": "Where are you originally from?",
+      "known": true,
+      "audioHash": "c2f4ebdc20e5"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "Chị quê ở Đà Lạt. Em biết Đà Lạt không?",
+      "translation": "I'm from Đà Lạt. Do you know it?",
+      "audioHash": "8fa2df65cf13"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "Em không biết",
+      "translation": "I don't know it.",
+      "known": true,
+      "audioHash": "4260c0218d1a"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "Đà Lạt trời mát lắm, có nhiều hoa và nhiều đồi.",
+      "translation": "It's very cool there, with lots of flowers and hills.",
+      "audioHash": "91fb74929034"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "Chậm một chút được không?",
+      "translation": "Could you speak a little more slowly?",
+      "known": true,
+      "audioHash": "558041e02432"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "Được chứ. Đà Lạt trời mát, có nhiều hoa.",
+      "translation": "Sure. Đà Lạt is cool and has lots of flowers.",
+      "audioHash": "cd3fee22fae0"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "Em hiểu rồi",
+      "translation": "I understand now.",
+      "known": true,
+      "audioHash": "3c16ff8511d9"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "Em nói tiếng Việt giỏi quá.",
+      "translation": "Your Vietnamese is really good.",
+      "audioHash": "d49572678f78"
+    },
+    {
+      "n": 10,
+      "speaker": "B",
+      "text": "Dạ chưa đâu chị. Em đang tập thôi ạ.",
+      "translation": "Not yet. I'm still practising.",
+      "audioHash": "14edaef130ee"
+    }
+  ]
+}

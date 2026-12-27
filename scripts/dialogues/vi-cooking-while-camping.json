@@ -1,0 +1,78 @@
+{
+  "title": "Cooking cơm sườn while camping",
+  "difficulty": "hard",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "cooking"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Thơm quá! Bạn đang nấu gì vậy?",
+      "translation": "That smells great! What are you cooking?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Hôm nay tôi nấu cơm sườn khi đi camping ở một cái national park của Úc.",
+      "translation": "Today I'm cooking pork-rib rice while camping in an Australian national park.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn ướp sườn bằng gì?",
+      "translation": "What did you marinate the ribs with?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi ướp với nước mắm, tỏi, hạt nêm, bột gà, đường với sả.",
+      "translation": "I marinated them with fish sauce, garlic, seasoning powder, chicken bouillon, sugar and lemongrass.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Phải ướp bao lâu?",
+      "translation": "How long do they need to marinate?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi ướp từ tối hôm qua cho thấm.",
+      "translation": "I've had them marinating since last night so the flavour soaks in.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Coi chừng, lửa lớn quá kìa!",
+      "translation": "Watch out, the fire's too high!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Đừng cháy nha!",
+      "translation": "Don't burn!",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Ăn được rồi đó.",
+      "translation": "It's ready to eat.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Ngon thật! Bạn nấu khéo quá.",
+      "translation": "That's really good! You're a great cook.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cảm ơn bạn. Ăn nhiều vào nhé.",
+      "translation": "Thank you. Eat plenty.",
+      "known": false
+    }
+  ]
+}

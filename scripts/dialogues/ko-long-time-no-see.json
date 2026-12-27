@@ -1,0 +1,88 @@
+{
+  "title": "Catching up after a long time",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "catching up"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "오랜만이에요!",
+      "translation": "Long time no see!",
+      "romanization": "Oraenmanieyo",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "그동안 어떻게 지냈어요?",
+      "translation": "How have you been all this time?",
+      "romanization": "Geudongan eotteoke jinaesseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "새 회사에 다니기 시작해서 좀 바빴어요.",
+      "translation": "I started at a new company, so I've been a bit busy.",
+      "romanization": "sae hoesa-e danigi sijakhaeseo jom bappasseoyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "일은 할 만해요?",
+      "translation": "Is the work manageable?",
+      "romanization": "ireun hal manhaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "처음에는 힘들었는데 이제 괜찮아요.",
+      "translation": "It was hard at first, but it's fine now.",
+      "romanization": "cheoeumeneun himdeureonneunde ije gwaenchanayo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "요즘 뭐 봐요?",
+      "translation": "What are you watching these days?",
+      "romanization": "Yojeum mwo bwayo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "한국 드라마를 보면서 한국어를 공부하고 있어요.",
+      "translation": "I've been studying Korean by watching Korean dramas.",
+      "romanization": "hanguk deuramareul bomyeonseo hangugeoreul gongbuhago isseoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그래서 한국어가 많이 늘었군요!",
+      "translation": "So that's why your Korean has improved so much!",
+      "romanization": "geuraeseo hangugeoga mani neureotgunyo!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "아직 멀었어요. 말이 너무 빠르면 못 알아들어요.",
+      "translation": "I've still got a long way to go. If people talk too fast, I can't follow.",
+      "romanization": "ajik meoreosseoyo. mari neomu ppareumyeon mot aradeureoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "자막을 켜고 여러 번 들어 보세요.",
+      "translation": "Turn on subtitles and listen a few times.",
+      "romanization": "jamageul kyeogo yeoreo beon deureo boseyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "좋은 생각이네요. 그렇게 해 볼게요.",
+      "translation": "Good idea. I'll try that.",
+      "romanization": "joeun saenggagineyo. geureoke hae bolgeyo",
+      "known": false
+    }
+  ]
+}

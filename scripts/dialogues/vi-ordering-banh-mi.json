@@ -1,0 +1,78 @@
+{
+  "title": "Ordering bánh mì",
+  "difficulty": "easy",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Em mua gì?",
+      "translation": "What would you like?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cho em một bánh mì heo quay",
+      "translation": "One crispy pork belly bánh mì, please.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Em ăn đầy đủ không?",
+      "translation": "Do you want everything in it?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cho em đầy đủ.",
+      "translation": "With everything, please.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Em ăn cay được không?",
+      "translation": "Can you eat spicy food?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Một chút thôi",
+      "translation": "Just a little.",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Bao nhiêu tiền vậy chị?",
+      "translation": "How much is it?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Hai mươi lăm ngàn em.",
+      "translation": "Twenty-five thousand.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, em gửi chị.",
+      "translation": "Here you are.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Cảm ơn em.",
+      "translation": "Thank you.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Hẹn gặp lại chị nha!",
+      "translation": "See you again!",
+      "known": true
+    }
+  ]
+}

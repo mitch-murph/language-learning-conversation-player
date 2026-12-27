@@ -1,0 +1,95 @@
+{
+  "id": "vi-new-year-wishes",
+  "number": 2,
+  "title": "New Year wishes",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "easy",
+  "knownLines": 3,
+  "tags": [
+    "holidays"
+  ],
+  "createdAt": "2026-12-27T00:35:01.983Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "Con chào cô ạ.",
+      "translation": "Hello, auntie.",
+      "audioHash": "8df47c8b87a1"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Chúc mừng năm mới",
+      "translation": "Happy New Year.",
+      "known": true,
+      "audioHash": "e27e3309ba53"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Chào con. Chúc con năm mới vui vẻ.",
+      "translation": "Hello. I wish you a happy new year too.",
+      "audioHash": "55588a8f5bda"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Sức khỏe dồi dào",
+      "translation": "Wishing you good health.",
+      "known": true,
+      "audioHash": "19b9da615787"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "Vạn sự như ý",
+      "translation": "May everything go as you wish.",
+      "known": true,
+      "audioHash": "0dbe683ad9b7"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "Cảm ơn con. Con vào nhà chơi đi.",
+      "translation": "Thank you. Come in and visit.",
+      "audioHash": "69941399d195"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "Dạ, con cảm ơn cô.",
+      "translation": "Thank you, auntie.",
+      "audioHash": "55eb5feb4c9a"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "Con ăn bánh tét chưa?",
+      "translation": "Have you had any bánh tét yet?",
+      "audioHash": "0b92a44b6154"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "Dạ chưa ạ.",
+      "translation": "Not yet.",
+      "audioHash": "c007504615a3"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "Ngồi xuống đây, cô lấy cho con ăn.",
+      "translation": "Sit down here and I'll get you some.",
+      "audioHash": "30dad2c0f21a"
+    },
+    {
+      "n": 10,
+      "speaker": "B",
+      "text": "Ngon quá cô ơi!",
+      "translation": "It's so good, auntie!",
+      "audioHash": "cac299f4dd2d"
+    }
+  ]
+}

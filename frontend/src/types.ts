@@ -13,6 +13,8 @@ export interface LineDto {
 
 export interface ConversationSummary {
   id: string;
+  /** Stable per-language number; shown in place of the title until the script is revealed. */
+  number: number;
   title: string;
   languageCode: string;
   languageName: string;

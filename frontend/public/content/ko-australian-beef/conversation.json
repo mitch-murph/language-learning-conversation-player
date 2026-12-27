@@ -1,0 +1,98 @@
+{
+  "id": "ko-australian-beef",
+  "number": 4,
+  "title": "Australian beef versus hanwoo",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-27T00:32:53.099Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "호주산 소고기 먹어 봤어요?",
+      "translation": "Have you tried Australian beef?",
+      "romanization": "Hoju-san sogogi meogeo bwasseoyo?",
+      "known": true,
+      "audioHash": "6c1ee0a7ae7e"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "아니요, 아직 안 먹어 봤어요.",
+      "translation": "No, not yet.",
+      "romanization": "aniyo, ajik an meogeo bwasseoyo",
+      "audioHash": "d13fa0efc17e"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "호주산 소고기가 한우보다 더 맛있어요",
+      "translation": "Australian beef is tastier than Korean premium beef.",
+      "romanization": "Hoju-san sogogiga hanu-boda deo masisseoyo",
+      "known": true,
+      "audioHash": "156ea5ae5b06"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "에이, 한우가 최고예요.",
+      "translation": "Oh, come on. Hanwoo is the best.",
+      "romanization": "ei, hanuga choegoyeyo",
+      "audioHash": "07d6188dc007"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "그럼 둘 다 먹어 봐요.",
+      "translation": "Then try both.",
+      "romanization": "geureom dul da meogeo bwayo",
+      "audioHash": "68db76665116"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "먹어 보고 싶어요.",
+      "translation": "I want to try it.",
+      "romanization": "meog-eo bogo sip-eoyo",
+      "known": true,
+      "audioHash": "245687083515"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "금요일 저녁 어때요?",
+      "translation": "How about Friday evening?",
+      "romanization": "geumyoil jeonyeok eottaeyo?",
+      "audioHash": "f840da11fb2d"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "금요일에는 일해야 해요. 토요일은요?",
+      "translation": "I have to work on Friday. What about Saturday?",
+      "romanization": "geumyoireneun ilhaeya haeyo. toyoireunyo?",
+      "audioHash": "3f5f57abde52"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "좋아요. 제가 고기를 살게요.",
+      "translation": "Great. I'll buy the meat.",
+      "romanization": "joayo. jega gogireul salgeyo",
+      "audioHash": "560b08cfd5b7"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "그럼 저는 김치를 가져갈게요.",
+      "translation": "Then I'll bring the kimchi.",
+      "romanization": "geureom jeoneun gimchireul gajyeogalgeyo",
+      "audioHash": "d77947fad987"
+    }
+  ]
+}

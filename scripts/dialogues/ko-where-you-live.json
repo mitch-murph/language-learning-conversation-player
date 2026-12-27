@@ -1,0 +1,81 @@
+{
+  "title": "Where you're from and where you live",
+  "difficulty": "easy",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "about me"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "어디에서 왔어요?",
+      "translation": "Where are you from?",
+      "romanization": "Eodieseo wasseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "호주에서 왔어요",
+      "translation": "I'm from Australia.",
+      "romanization": "Hoju-eseo wasseoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "호주 어디요?",
+      "translation": "Where in Australia?",
+      "romanization": "hoju eodiyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "저는 시드니에 살아요",
+      "translation": "I live in Sydney.",
+      "romanization": "jeoneun sideunie sarayo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "시드니 어디에 살아요?",
+      "translation": "Where in Sydney do you live?",
+      "romanization": "sideuni eodie sal-ayo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "저는 리버풀에 살아요. 리버풀 알아요?",
+      "translation": "I live in Liverpool. Do you know Liverpool?",
+      "romanization": "jeoneun libeopul-e sal-ayo. libeopul al-ayo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "아니요, 몰라요",
+      "translation": "No, I don't know it.",
+      "romanization": "Aniyo, mollayo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "거기는 뭐가 좋아요?",
+      "translation": "What's good about it?",
+      "romanization": "geogineun mwoga joayo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "맛있는 베트남 음식이 많아요.",
+      "translation": "There's lots of good Vietnamese food.",
+      "romanization": "masinneun beteunam eumsigi manayo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "좋네요!",
+      "translation": "That's nice!",
+      "romanization": "jonneyo!",
+      "known": true
+    }
+  ]
+}

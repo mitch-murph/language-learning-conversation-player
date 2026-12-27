@@ -20,8 +20,8 @@ folder (delete the old one).
 ## Dialogue file (`scripts/dialogues/<slug>.json`)
 | Field | Notes |
 |---|---|
-| `title` | Shown in the library. No difficulty word. |
-| `difficulty` | `easy` / `medium` / `hard` (how demanding the language is, see the skill). |
+| `title` | Shown only after the script is revealed, so make it easy to find again. No difficulty word. |
+| `difficulty` | `easy` / `medium` / `hard` (share of phrasebook material and how demanding the language is, see the skill). |
 | `languageCode`, `languageName` | e.g. `ko-KR` / `Korean`; Vietnamese is `vi-VN` / `Vietnamese (Southern)`. |
 | `ttsLanguageCode` | Optional. Language code sent to TTS when Gemini has no voice (Khmer: `en-US`). |
 | `prompt` | Optional TTS style prompt (e.g. an accent hint). Part of the audio hash. |
@@ -29,7 +29,8 @@ folder (delete the old one).
 | `lines[]` | 8-12 lines: `speaker` (`A` woman / Kore, `B` man / Charon), `text`, `translation`, optional `romanization`, `known` (true only if `text` is exactly a phrasebook phrase). |
 
 ## Generated files
-`conversation.json` = the dialogue plus `id`, `createdAt`, `knownLines`, and per line `n` and `audioHash`
+`conversation.json` = the dialogue plus `id`, `number` (per language, kept once given; the app shows it instead of
+the title until the script is revealed), `createdAt`, `knownLines`, and per line `n` and `audioHash`
 (hash of text + voice + TTS language + prompt + model). `seed.mjs` only calls TTS for lines whose mp3 is missing
 or whose hash changed, so editing one line regenerates one clip.
 `index.json` = summary of every conversation (id, title, language, difficulty, knownLines, tags, lineCount, createdAt).

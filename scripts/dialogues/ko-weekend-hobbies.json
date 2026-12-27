@@ -1,0 +1,81 @@
+{
+  "title": "Running, gym and camping",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "hobbies"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "주말에 뭐 해요?",
+      "translation": "What do you do on weekends?",
+      "romanization": "jumare mwo haeyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "달리기하고 헬스하는 거 좋아해요",
+      "translation": "I like running and going to the gym.",
+      "romanization": "dalligihago helseuhaneun geo joahaeyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "저는 달리기는 별로예요. 너무 힘들어요.",
+      "translation": "I'm not keen on running. It's too tiring.",
+      "romanization": "jeoneun dalligineun byeolloyeyo. neomu himdeureoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "캠핑 가 봤어요?",
+      "translation": "Have you been camping before?",
+      "romanization": "Kaemping ga bwasseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "그럼요.",
+      "translation": "Of course.",
+      "romanization": "geureomyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "캠핑하고 등산하는 거 좋아해요",
+      "translation": "I like camping and hiking.",
+      "romanization": "Kaempinghago deungsanhaneun geo joahaeyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "저는 캠핑은 한 번도 안 가 봤어요.",
+      "translation": "I've never been camping.",
+      "romanization": "jeoneun kaempingeun han beondo an ga bwasseoyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "정말요? 생각보다 재미있어요.",
+      "translation": "Really? It's more fun than you'd think.",
+      "romanization": "jeongmallyo? saenggakboda jaemiisseoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "밤에 춥지 않아요?",
+      "translation": "Isn't it cold at night?",
+      "romanization": "bame chupji anayo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "조금 추워요. 그래서 따뜻한 옷이 필요해요.",
+      "translation": "A bit, so you need warm clothes.",
+      "romanization": "jogeum chuwoyo. geuraeseo ttatteutan osi piryohaeyo",
+      "known": false
+    }
+  ]
+}

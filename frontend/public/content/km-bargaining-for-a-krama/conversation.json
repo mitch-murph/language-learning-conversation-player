@@ -1,0 +1,99 @@
+{
+  "id": "km-bargaining-for-a-krama",
+  "number": 3,
+  "title": "Bargaining for a krama",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "medium",
+  "knownLines": 4,
+  "tags": [
+    "shopping"
+  ],
+  "createdAt": "2026-12-27T00:38:48.026Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "តម្លៃប៉ុន្មាន?",
+      "translation": "How much does it cost?",
+      "romanization": "Tlay pon-maan?",
+      "known": true,
+      "audioHash": "a20df7b9bb12"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "ក្រមានេះ ប្រាំដុល្លារ។",
+      "translation": "This krama is five dollars.",
+      "romanization": "krama nih pram dollar",
+      "audioHash": "869203c76c20"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "ថ្លៃណាស់!",
+      "translation": "Very expensive!",
+      "romanization": "Tlay nas!",
+      "known": true,
+      "audioHash": "4b949787835a"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "អត់ថ្លៃទេ បង។ ក្រណាត់ល្អណាស់។",
+      "translation": "It's not expensive. The cloth is very good.",
+      "romanization": "ot thlai te bong. kranat laor nas",
+      "audioHash": "0ba17ca707c0"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "បញ្ចុះតម្លៃបានទេ?",
+      "translation": "Can you make it cheaper?",
+      "romanization": "Banh-choh tlay ban te?",
+      "known": true,
+      "audioHash": "eb65699b21ad"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "បើយកពីរ ខ្ញុំលក់ប្រាំបីដុល្លារ។",
+      "translation": "If you take two, I'll sell them for eight dollars.",
+      "romanization": "baeu yok pir, khnhom lok prambei dollar",
+      "audioHash": "2930eccce85a"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "តម្លៃចុងក្រោយប៉ុន្មាន?",
+      "translation": "What's your best price?",
+      "romanization": "Tlay chong kraoy pon-maan?",
+      "known": true,
+      "audioHash": "c6dae57a343a"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "ប្រាំពីរដុល្លារ បានទេ?",
+      "translation": "Seven dollars, okay?",
+      "romanization": "prampir dollar, ban te?",
+      "audioHash": "aa121605a5f4"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "បាទ បាន។ ខ្ញុំយកពណ៌ក្រហមមួយ និងពណ៌ខៀវមួយ។",
+      "translation": "Yes, okay. I'll take a red one and a blue one.",
+      "romanization": "baat, ban. khnhom yok poa krahom muoy ning poa khiev muoy",
+      "audioHash": "745eef356357"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "ចាស អរគុណបង។",
+      "translation": "Thank you.",
+      "romanization": "chas, orkun bong",
+      "audioHash": "43211b435284"
+    }
+  ]
+}

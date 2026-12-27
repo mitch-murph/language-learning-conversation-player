@@ -1,0 +1,78 @@
+{
+  "title": "Asking about her job and hometown",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "small talk"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "Chị làm ở đây lâu chưa?",
+      "translation": "Have you worked here long?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Cũng được năm năm rồi em.",
+      "translation": "About five years now.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Chị quê ở đâu?",
+      "translation": "Where are you originally from?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Chị quê ở Đà Lạt. Em biết Đà Lạt không?",
+      "translation": "I'm from Đà Lạt. Do you know it?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Em không biết",
+      "translation": "I don't know it.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Đà Lạt trời mát lắm, có nhiều hoa và nhiều đồi.",
+      "translation": "It's very cool there, with lots of flowers and hills.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Chậm một chút được không?",
+      "translation": "Could you speak a little more slowly?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Được chứ. Đà Lạt trời mát, có nhiều hoa.",
+      "translation": "Sure. Đà Lạt is cool and has lots of flowers.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Em hiểu rồi",
+      "translation": "I understand now.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Em nói tiếng Việt giỏi quá.",
+      "translation": "Your Vietnamese is really good.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ chưa đâu chị. Em đang tập thôi ạ.",
+      "translation": "Not yet. I'm still practising.",
+      "known": false
+    }
+  ]
+}

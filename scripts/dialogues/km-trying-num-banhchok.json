@@ -1,0 +1,82 @@
+{
+  "title": "Trying num banhchok",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "បងធ្លាប់ញ៉ាំនំបញ្ចុកទេ?",
+      "translation": "Have you had num banhchok before?",
+      "romanization": "bong thloap nham num banhchok te?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អត់ទេ មិនធ្លាប់ទេ។",
+      "translation": "No, never.",
+      "romanization": "ot te, min thloap te",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តើញ៉ាំវាយ៉ាងម៉េច?",
+      "translation": "How do you eat this?",
+      "romanization": "Tae nyam vea yang mech?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ដាក់បន្លែ ហើយចាក់សម្លពីលើ។",
+      "translation": "Add the vegetables, then pour the soup over.",
+      "romanization": "dak bonlae haey chak samlor pi leu",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ហឹរទេ?",
+      "translation": "Is it spicy?",
+      "romanization": "hoer te?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "អត់ហឹរទេ តែបើចង់ហឹរ ដាក់ម្ទេសបាន។",
+      "translation": "No, but you can add chilli if you want it hot.",
+      "romanization": "ot hoer te, tae baeu chong hoer, dak mtes ban",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ឆ្ងាញ់ណាស់! ធ្វើពីអ្វី?",
+      "translation": "It's delicious! What's it made from?",
+      "romanization": "chhnganh nas! thveu pi avei?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ធ្វើពីនំ ត្រី និងគ្រឿង។",
+      "translation": "Noodles, fish and a spice paste.",
+      "romanization": "thveu pi num, trei ning kroeung",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំចង់ញ៉ាំមួយចានទៀត។",
+      "translation": "I'd like another bowl.",
+      "romanization": "khnhom chong nham muoy chan tiet",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស ញ៉ាំឱ្យឆ្អែតណា។",
+      "translation": "Sure, eat until you're full.",
+      "romanization": "chas, nham aoy chha-aet na",
+      "known": false
+    }
+  ]
+}

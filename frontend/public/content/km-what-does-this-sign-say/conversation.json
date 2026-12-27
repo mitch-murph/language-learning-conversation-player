@@ -1,0 +1,101 @@
+{
+  "id": "km-what-does-this-sign-say",
+  "number": 2,
+  "title": "Asking what a sign says",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "easy",
+  "knownLines": 6,
+  "tags": [
+    "signs"
+  ],
+  "createdAt": "2026-12-27T00:38:15.925Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "សូមទោស",
+      "translation": "Excuse me.",
+      "romanization": "som toh",
+      "known": true,
+      "audioHash": "569fcbdf4eed"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "នេះមានន័យថាម៉េច?",
+      "translation": "What does this mean?",
+      "romanization": "Nih mean ney tha mech?",
+      "known": true,
+      "audioHash": "513c537ceb9f"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "មានន័យថា ហាមចូល។",
+      "translation": "It means no entry.",
+      "romanization": "mean ney tha ham chol",
+      "audioHash": "bc7bebfee5a9"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "អាចអានវាឱ្យខ្ញុំស្តាប់បានទេ?",
+      "translation": "Can you read it aloud for me, please?",
+      "romanization": "Ach aan vea aoy khnhom sdap ban te?",
+      "known": true,
+      "audioHash": "378d36f07a1f"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "ចាស ហាមចូល។",
+      "translation": "Sure: \"ham chol\".",
+      "romanization": "chas, ham chol",
+      "audioHash": "83212088cf30"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "សូមនិយាយម្តងទៀតយឺតៗ",
+      "translation": "Can you say it one more time, slowly?",
+      "romanization": "som niyeay mdong tiet yuet yuet",
+      "known": true,
+      "audioHash": "69b9370e6ca3"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "ហាម... ចូល។",
+      "translation": "Ham... chol.",
+      "romanization": "ham... chol",
+      "audioHash": "1a97e18596c7"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "ខ្ញុំយល់ហើយ។",
+      "translation": "I understand now.",
+      "romanization": "khnhom yol haey",
+      "audioHash": "62b15eb32585"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "អរគុណ",
+      "translation": "Thanks.",
+      "romanization": "orkun",
+      "known": true,
+      "audioHash": "83f24e3fdfcc"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "មិនអីទេ",
+      "translation": "You're welcome.",
+      "romanization": "men ey teh",
+      "known": true,
+      "audioHash": "692934670f79"
+    }
+  ]
+}

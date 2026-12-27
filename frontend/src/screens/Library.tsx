@@ -2,7 +2,8 @@ import { useMemo, useState } from "react";
 import type { ConversationSummary, Progress } from "../types";
 import type { Theme } from "../storage";
 import { PlayIcon } from "../components/Icons";
-import { DifficultyChip, difficultyRank } from "../components/DifficultyChip";
+import { DifficultyChip } from "../components/DifficultyChip";
+import { displayName, pad } from "../label";
 
 interface Props {
   list: ConversationSummary[] | null;
@@ -22,7 +23,7 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
   const languages = useMemo(() => [...new Set((list ?? []).map((c) => c.languageName))].sort(), [list]);
   const shown = useMemo(() => (list ?? [])
       .filter((c) => lang === "All" || c.languageName === lang)
-      .sort((a, b) => a.languageName.localeCompare(b.languageName) || difficultyRank(a.difficulty) - difficultyRank(b.difficulty) || a.createdAt.localeCompare(b.createdAt)), [list, lang]);
+      .sort((a, b) => a.languageName.localeCompare(b.languageName) || a.number - b.number), [list, lang]);
   const last = (list ?? []).find((c) => c.id === lastId);
 
   return (
@@ -74,13 +75,18 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
 
         {shown.map((c) => (
           <button key={c.id} className={`conv-row${c.id === selectedId ? " active" : ""}`} onClick={() => onOpen(c.id)}>
-            <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <span style={{ fontSize: 17, fontWeight: 600 }}>{c.title}</span>
-              <DifficultyChip difficulty={c.difficulty} />
-            </span>
-            <span style={{ fontSize: 13, color: "var(--mu)", fontWeight: 400 }}>
-              {c.languageName} · {c.lineCount} lines
-              {c.difficulty && c.knownLines !== undefined ? ` · ${c.knownLines}/${c.lineCount} from your phrasebook` : ""}
+            <span style={{ display: "flex", alignItems: "center", gap: 14 }}>
+              <span aria-hidden="true" className="mono" style={{ fontSize: 24, color: "var(--mu)", fontWeight: 400 }}>{pad(c.number)}</span>
+              <span style={{ display: "flex", flexDirection: "column", gap: 4, minWidth: 0 }}>
+                <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                  <span style={{ fontSize: 17, fontWeight: 600 }}>{displayName(c, progress[c.id]?.revealed)}</span>
+                  <DifficultyChip difficulty={c.difficulty} />
+                </span>
+                <span style={{ fontSize: 13, color: "var(--mu)", fontWeight: 400 }}>
+                  {c.languageName} · {c.lineCount} lines
+                  {c.difficulty && c.knownLines !== undefined ? ` · ${c.knownLines}/${c.lineCount} from your phrasebook` : ""}
+                </span>
+              </span>
             </span>
           </button>
         ))}
@@ -91,12 +97,12 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
           <div style={{ display: "flex", alignItems: "center", gap: 12, background: "var(--sf)", border: "1px solid var(--ln)", borderRadius: 20, padding: "10px 10px 10px 16px" }}>
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontSize: 12, color: "var(--mu)" }}>Continue</div>
-              <div style={{ fontWeight: 600 }}>{last.title}</div>
+              <div style={{ fontWeight: 600 }}>{displayName(last, progress[last.id]?.revealed)}</div>
               <div className="mono" style={{ fontSize: 12, color: "var(--mu)" }}>
                 line {String((progress[last.id]?.lastLine ?? 0) + 1).padStart(2, "0")} / {last.lineCount}
               </div>
             </div>
-            <button className="main" onClick={() => onOpen(last.id)} aria-label={`Continue ${last.title}`} style={{ width: 56, height: 56, borderRadius: 28, padding: 0 }}>
+            <button className="main" onClick={() => onOpen(last.id)} aria-label={`Continue ${displayName(last, progress[last.id]?.revealed)}`} style={{ width: 56, height: 56, borderRadius: 28, padding: 0 }}>
               <PlayIcon />
             </button>
           </div>

@@ -1,0 +1,89 @@
+{
+  "title": "Which languages you each speak",
+  "difficulty": "hard",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "languages"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "បងនិយាយខ្មែរបានល្អណាស់!",
+      "translation": "You speak Khmer really well!",
+      "romanization": "bong niyeay khmer ban laor nas!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អត់ទេ ខ្ញុំទើបតែចាប់ផ្ដើមរៀនប៉ុណ្ណោះ។",
+      "translation": "Not really, I've only just started learning.",
+      "romanization": "ot te, khnhom toeup tae chab phdaeum rien ponnoh",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តើអ្នកនិយាយភាសាអង់គ្លេសបានទេ?",
+      "translation": "Can you speak English?",
+      "romanization": "tae neak niyeay phiesa angkles ban teh?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "បានតិចតួច ប៉ុន្តែខ្ញុំចេះភាសាបារាំងច្រើនជាង។",
+      "translation": "A little, but I know more French.",
+      "romanization": "ban tech tuoch, pontae khnhom cheh pheasa barang chraen cheang",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ហេតុអ្វីបានជាអ្នករៀនភាសាបារាំង?",
+      "translation": "Why did you learn French?",
+      "romanization": "haet avei ban chea neak rien pheasa barang?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ព្រោះខ្ញុំធ្វើការនៅសណ្ឋាគារ មានភ្ញៀវបារាំងច្រើន។",
+      "translation": "Because I work at a hotel with a lot of French guests.",
+      "romanization": "pruoh khnhom thveu kar now santhakea, mean phnhiev barang chraen",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តើអ្នកចេះនិយាយភាសាថៃទេ?",
+      "translation": "Do you know how to speak Thai?",
+      "romanization": "Tae neak cheh niyeay pheasa Thai te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "អត់ចេះទេ។ ចុះបងវិញ?",
+      "translation": "No, I don't. How about you?",
+      "romanization": "ot cheh te. choh bong vinh?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំក៏អត់ចេះដែរ ប៉ុន្តែខ្ញុំកំពុងរៀនភាសាវៀតណាម។",
+      "translation": "Me neither, but I'm learning Vietnamese.",
+      "romanization": "khnhom kor ot cheh dae, pontae khnhom kampung rien pheasa vietnam",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តើខ្ញុំអាចហាត់និយាយភាសាខ្មែរជាមួយអ្នកបានទេ?",
+      "translation": "Can I practise speaking Khmer with you?",
+      "romanization": "Tae khnhom ach hat niyeay pheasa Khmer cheamuoy neak ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស បាន។ មកញ៉ាំកាហ្វេនៅទីនេះម្តងទៀតណា។",
+      "translation": "Yes. Come and have coffee here again.",
+      "romanization": "chas, ban. mok nham kafe now ti nih mdong tiet na",
+      "known": false
+    }
+  ]
+}

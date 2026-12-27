@@ -1,0 +1,88 @@
+{
+  "title": "Places you've been and want to go",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "travel"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "여행 좋아하세요?",
+      "translation": "Do you like travelling?",
+      "romanization": "yeohaeng joahaseyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "남미 가봤어요",
+      "translation": "I've been to South America.",
+      "romanization": "Nammi gabwasseoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "우와, 거기에서 뭐가 제일 기억에 남아요?",
+      "translation": "Wow, what do you remember most from there?",
+      "romanization": "uwa, geogieseo mwoga jeil gieoge namayo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "페루에서 산에 올라간 게 제일 좋았어요.",
+      "translation": "Climbing a mountain in Peru was the best part.",
+      "romanization": "perueseo sane ollagan ge jeil joasseoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "유럽에 가 본 적 있어요?",
+      "translation": "Have you ever been to Europe?",
+      "romanization": "Yureob-e ga bon jeok isseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "아직 없어요. 하지만 언젠가 꼭 가고 싶어요.",
+      "translation": "Not yet, but I really want to go someday.",
+      "romanization": "ajik eopseoyo. hajiman eonjenga kkok gago sipeoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "부산에 가 본 적 있어요?",
+      "translation": "Have you ever been to Busan?",
+      "romanization": "busan-e ga bon jeok isseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "아니요, 이번에 처음 가려고 해요. 부산은 어때요?",
+      "translation": "No, I'm planning my first visit this time. What's Busan like?",
+      "romanization": "aniyo, ibeone cheoeum garyeogo haeyo. busaneun eottaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "바다가 예쁘고 해산물이 정말 신선해요.",
+      "translation": "The sea is pretty and the seafood is really fresh.",
+      "romanization": "badaga yeppeugo haesanmuri jeongmal sinseonhaeyo",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "며칠 정도 있으면 좋을까요?",
+      "translation": "How many days should I stay?",
+      "romanization": "myeochil jeongdo isseumyeon joeulkkayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "적어도 이틀은 있어야 해요.",
+      "translation": "At least two days.",
+      "romanization": "jeogeodo iteureun isseoya haeyo",
+      "known": false
+    }
+  ]
+}

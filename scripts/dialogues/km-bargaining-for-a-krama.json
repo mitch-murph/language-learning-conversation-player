@@ -1,0 +1,82 @@
+{
+  "title": "Bargaining for a krama",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "shopping"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "តម្លៃប៉ុន្មាន?",
+      "translation": "How much does it cost?",
+      "romanization": "Tlay pon-maan?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ក្រមានេះ ប្រាំដុល្លារ។",
+      "translation": "This krama is five dollars.",
+      "romanization": "krama nih pram dollar",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ថ្លៃណាស់!",
+      "translation": "Very expensive!",
+      "romanization": "Tlay nas!",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "អត់ថ្លៃទេ បង។ ក្រណាត់ល្អណាស់។",
+      "translation": "It's not expensive. The cloth is very good.",
+      "romanization": "ot thlai te bong. kranat laor nas",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បញ្ចុះតម្លៃបានទេ?",
+      "translation": "Can you make it cheaper?",
+      "romanization": "Banh-choh tlay ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "បើយកពីរ ខ្ញុំលក់ប្រាំបីដុល្លារ។",
+      "translation": "If you take two, I'll sell them for eight dollars.",
+      "romanization": "baeu yok pir, khnhom lok prambei dollar",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តម្លៃចុងក្រោយប៉ុន្មាន?",
+      "translation": "What's your best price?",
+      "romanization": "Tlay chong kraoy pon-maan?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ប្រាំពីរដុល្លារ បានទេ?",
+      "translation": "Seven dollars, okay?",
+      "romanization": "prampir dollar, ban te?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បាទ បាន។ ខ្ញុំយកពណ៌ក្រហមមួយ និងពណ៌ខៀវមួយ។",
+      "translation": "Yes, okay. I'll take a red one and a blue one.",
+      "romanization": "baat, ban. khnhom yok poa krahom muoy ning poa khiev muoy",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស អរគុណបង។",
+      "translation": "Thank you.",
+      "romanization": "chas, orkun bong",
+      "known": false
+    }
+  ]
+}

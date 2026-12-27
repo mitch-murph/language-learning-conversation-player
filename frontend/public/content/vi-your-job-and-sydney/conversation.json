@@ -1,0 +1,88 @@
+{
+  "id": "vi-your-job-and-sydney",
+  "number": 4,
+  "title": "Your job and life in Sydney",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "work"
+  ],
+  "createdAt": "2026-12-27T00:36:06.780Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Bạn làm gì?",
+      "translation": "What do you do?",
+      "known": true,
+      "audioHash": "849fa06d5a61"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Tôi làm việc ở công ty công nghệ",
+      "translation": "I work at a tech company.",
+      "known": true,
+      "audioHash": "450602d6c240"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Công việc của bạn có bận không?",
+      "translation": "Is your job busy?",
+      "audioHash": "e2494f510012"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Cũng hơi bận, nhưng tôi thích lắm.",
+      "translation": "A bit busy, but I really like it.",
+      "audioHash": "b72083db65c0"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Bạn làm ở nhà hay đến công ty?",
+      "translation": "Do you work from home or go into the office?",
+      "audioHash": "57b93b46ca83"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Tôi đến công ty hai ngày một tuần.",
+      "translation": "I go in two days a week.",
+      "audioHash": "857dd7aa04a4"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "Bạn thấy Sydney thế nào?",
+      "translation": "What do you think of Sydney?",
+      "known": true,
+      "audioHash": "9b6fc4650618"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "Thành phố đẹp, nhưng tiền thuê nhà mắc quá.",
+      "translation": "It's a beautiful city, but rent is so expensive.",
+      "audioHash": "fd0afb3ecc2c"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "Đúng vậy. Bạn ở khu nào?",
+      "translation": "That's true. Which area do you live in?",
+      "audioHash": "52dd57e81c0d"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "Tôi ở gần trường đại học, đi xe buýt mất mười phút.",
+      "translation": "I live near the university, ten minutes by bus.",
+      "audioHash": "3ddf57f975ba"
+    }
+  ]
+}

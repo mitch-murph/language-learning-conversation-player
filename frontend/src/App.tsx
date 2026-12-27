@@ -5,6 +5,7 @@ import { emptyProgress, loadPrefs, loadProgress, savePrefs, saveProgress, type P
 import { Library } from "./screens/Library";
 import { Player } from "./screens/Player";
 import { Reveal } from "./screens/Reveal";
+import { displayName } from "./label";
 
 function useMedia(query: string) {
   const [m, setM] = useState(() => window.matchMedia(query).matches);
@@ -90,6 +91,7 @@ export default function App() {
             ) : view === "player" ? (
               <Player
                 conv={conv}
+                name={displayName(conv, progress[conv.id]?.revealed)}
                 startLine={startLine}
                 prefs={prefs}
                 onPrefs={patchPrefs}

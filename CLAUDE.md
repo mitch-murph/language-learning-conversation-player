@@ -7,6 +7,8 @@ Listening player for generated two-speaker dialogues. See README.md for running 
   writes dialogues and calls TTS (one call per line, fixed voice per speaker: A = Kore, B = Charon, Gemini TTS via the
   cxl proxy) into static files under `frontend/public/content/`, committed to git and deployed to GitHub Pages
   (format: `docs/content-format.md`). The app is a player + reveal UI (no quiz, no status/progress badges — both removed on request).
+- **Titles are hidden until the script is revealed**, so the first listen is a guess: the app shows a per-language
+  number (`number`, assigned by `seed.mjs`) instead. Don't surface titles, tags or slugs anywhere before reveal.
 - **Per-line audio**, so the app controls timing (gap between lines, replay, slow, loop, jump).
 - **"Hidden until reveal" is UI-level only.** The API returns the full script; the player simply doesn't
   render text until the user peeks/reveals.
@@ -15,6 +17,13 @@ Listening player for generated two-speaker dialogues. See README.md for running 
   `../language-learning-mobile-phrasebook/src/theme.js` (blue accent, white / `#0f1115`). Fonts: IBM Plex
   (Sans, Sans KR, Thai Looped, Mono) + Noto Sans Khmer. Don't reintroduce the comic/ink themes.
 - Dev UI port 5180 (strict — 5173 is used by other projects). Deployed to GitHub Pages by `.github/workflows/deploy-pages.yml` at `/<repo-name>/` (`BASE_PATH`).
+
+## What the user wants from conversations
+- Built from **their own phrasebook**. Fetch it with their namespace (the `#k=` word): the default is a tiny shared list, not theirs.
+- **Not repetitive**: the same exchange in a different setting is a repeat. Agree the situations before writing lines.
+- **Checked on another LLM before audio**, with plain-text replies. Judge the reviewer's suggestions; it makes mistakes.
+- Vietnamese is **standard written form**, Southern accent from TTS only, never `mình`; pronouns follow who is spoken to (e.g. `chị`/`cô` at a market).
+- Related repos for context: `../language-learning-{tts,desktop,mobile}-phrasebook`.
 
 ## Generating conversations
 Use the `new-conversation` skill (`.claude/skills/new-conversation/`). Helpers: `scripts/fetch-phrasebook.mjs`

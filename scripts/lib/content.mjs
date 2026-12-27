@@ -36,13 +36,17 @@ export function listSlugs() {
 
 /** Validates every conversation and builds the index. Returns { index, errors, warnings }. */
 export function buildIndex() {
-  const index = [], errors = [], warnings = [];
+  const index = [], errors = [], warnings = [], numbers = new Set();
   for (const slug of listSlugs()) {
     const c = readJson(path.join(CONTENT, slug, "conversation.json"));
     const err = (m) => errors.push(`${slug}: ${m}`);
     const warn = (m) => warnings.push(`${slug}: ${m}`);
     if (c.id !== slug) err(`id "${c.id}" must equal the folder name`);
     for (const k of ["title", "languageCode", "languageName", "createdAt"]) if (!c[k]) err(`missing "${k}"`);
+    const key = `${c.languageName} ${c.number}`;
+    if (!Number.isInteger(c.number)) err('missing "number" (rerun seed.mjs)');
+    else if (numbers.has(key)) err(`number ${c.number} is already used in ${c.languageName}`);
+    numbers.add(key);
     if (!DIFFICULTIES.includes(c.difficulty)) err(`difficulty must be one of ${DIFFICULTIES.join("/")}`);
     if (!Array.isArray(c.lines) || c.lines.length === 0) { err("no lines"); continue; }
     if (c.lines.length < 8 || c.lines.length > 12) warn(`${c.lines.length} lines (convention is 8-12)`);
@@ -59,7 +63,7 @@ export function buildIndex() {
     const extra = fs.readdirSync(path.join(CONTENT, slug)).filter((f) => f.endsWith(".mp3") && Number(f.slice(0, -4)) >= c.lines.length);
     if (extra.length) warn(`orphan audio: ${extra.join(", ")}`);
     index.push({
-      id: c.id, title: c.title, languageCode: c.languageCode, languageName: c.languageName, level: c.level,
+      id: c.id, number: c.number, title: c.title, languageCode: c.languageCode, languageName: c.languageName, level: c.level,
       difficulty: c.difficulty, knownLines: c.knownLines, tags: c.tags ?? [], lineCount: c.lines.length, createdAt: c.createdAt,
     });
   }

@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {
-  CONTENT, MODEL, VOICE, NEUTRAL_PROMPT, DEFAULT_PROMPT, ROOT, audioFile, buildIndex, lineHash, readJson, slugOf, writeIndex, writeJson,
+  CONTENT, MODEL, VOICE, NEUTRAL_PROMPT, DEFAULT_PROMPT, ROOT, audioFile, buildIndex, lineHash, listSlugs, readJson, slugOf, writeIndex, writeJson,
 } from "./lib/content.mjs";
 
 const args = process.argv.slice(2);
@@ -62,10 +62,15 @@ for (const file of files) {
   const todo = lines.filter((l) => !l.audioHash);
   console.log(`${slug}: ${lines.length - todo.length} cached, ${todo.length} to generate`);
 
+  // Numbered per language, and kept for good once given.
+  const number = prev?.number ?? 1 + Math.max(0, ...listSlugs()
+    .map((s) => readJson(path.join(CONTENT, s, "conversation.json")))
+    .filter((c) => c.languageName === d.languageName).map((c) => c.number ?? 0));
+
   const save = () => {
     const known = lines.filter((l) => l.known).length;
     writeJson(convFile, {
-      id: slug, title: d.title, languageCode: d.languageCode, languageName: d.languageName, level: d.level,
+      id: slug, number, title: d.title, languageCode: d.languageCode, languageName: d.languageName, level: d.level,
       difficulty: d.difficulty, knownLines: known, tags: d.tags ?? [], createdAt: prev?.createdAt ?? new Date().toISOString(),
       lines: lines.map(({ _hash, ...l }) => l),
     });

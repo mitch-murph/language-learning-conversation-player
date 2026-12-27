@@ -1,0 +1,96 @@
+{
+  "id": "km-trying-num-banhchok",
+  "number": 4,
+  "title": "Trying num banhchok",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "medium",
+  "knownLines": 1,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-27T00:39:20.211Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "បងធ្លាប់ញ៉ាំនំបញ្ចុកទេ?",
+      "translation": "Have you had num banhchok before?",
+      "romanization": "bong thloap nham num banhchok te?",
+      "audioHash": "86b36cb0af74"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "អត់ទេ មិនធ្លាប់ទេ។",
+      "translation": "No, never.",
+      "romanization": "ot te, min thloap te",
+      "audioHash": "94ab30c4df38"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "តើញ៉ាំវាយ៉ាងម៉េច?",
+      "translation": "How do you eat this?",
+      "romanization": "Tae nyam vea yang mech?",
+      "known": true,
+      "audioHash": "beb5a4cd84e1"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "ដាក់បន្លែ ហើយចាក់សម្លពីលើ។",
+      "translation": "Add the vegetables, then pour the soup over.",
+      "romanization": "dak bonlae haey chak samlor pi leu",
+      "audioHash": "97a247945a1d"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "ហឹរទេ?",
+      "translation": "Is it spicy?",
+      "romanization": "hoer te?",
+      "audioHash": "fd0f8569e340"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "អត់ហឹរទេ តែបើចង់ហឹរ ដាក់ម្ទេសបាន។",
+      "translation": "No, but you can add chilli if you want it hot.",
+      "romanization": "ot hoer te, tae baeu chong hoer, dak mtes ban",
+      "audioHash": "f47609d0767c"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "ឆ្ងាញ់ណាស់! ធ្វើពីអ្វី?",
+      "translation": "It's delicious! What's it made from?",
+      "romanization": "chhnganh nas! thveu pi avei?",
+      "audioHash": "6bf02f0ac564"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "ធ្វើពីនំ ត្រី និងគ្រឿង។",
+      "translation": "Noodles, fish and a spice paste.",
+      "romanization": "thveu pi num, trei ning kroeung",
+      "audioHash": "bc654f6ff68d"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "ខ្ញុំចង់ញ៉ាំមួយចានទៀត។",
+      "translation": "I'd like another bowl.",
+      "romanization": "khnhom chong nham muoy chan tiet",
+      "audioHash": "83aee5cb170e"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "ចាស ញ៉ាំឱ្យឆ្អែតណា។",
+      "translation": "Sure, eat until you're full.",
+      "romanization": "chas, nham aoy chha-aet na",
+      "audioHash": "ec53c0a3d1f5"
+    }
+  ]
+}
