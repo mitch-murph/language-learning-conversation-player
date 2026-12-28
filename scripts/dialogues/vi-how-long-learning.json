@@ -1,0 +1,72 @@
+{
+  "title": "How long you've been learning",
+  "difficulty": "easy",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "learning"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Bạn học tiếng gì?",
+      "translation": "What language are you learning?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi đang học tiếng Việt.",
+      "translation": "I'm learning Vietnamese.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn học tiếng Việt bao lâu rồi?",
+      "translation": "How long have you been learning Vietnamese?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi học tiếng Việt được hai năm rồi",
+      "translation": "I've been learning Vietnamese for two years",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Mới học hai năm mà nói hay vậy!",
+      "translation": "Only two years of learning and you speak this well!",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi nói được một chút tiếng Việt.",
+      "translation": "I can speak a little Vietnamese.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Phần nào khó nhất với bạn?",
+      "translation": "Which part is hardest for you?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Thanh điệu khó nhất. Tôi hay phát âm sai.",
+      "translation": "The tones are hardest. I often pronounce them wrong.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn đã đến Việt Nam bao giờ chưa?",
+      "translation": "Have you ever been to Vietnam?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Chưa, nhưng tôi muốn nói chuyện với người Việt ở đó.",
+      "translation": "Not yet, but I want to talk with people there.",
+      "known": false
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ko-choosing-chinese-delivery",
+  "number": 7,
+  "title": "Choosing Chinese delivery",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "hard",
+  "knownLines": 0,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-28T07:39:16.635Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "배고파요. 우리 뭐 시켜 먹을까요?",
+      "translation": "I'm hungry. Shall we order something in?",
+      "romanization": "baegopayo. uri mwo sikyeo meogeulkkayo?",
+      "audioHash": "3ac1b83bfe84"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "좋아요. 중국 음식 어때요?",
+      "translation": "Sure. How about Chinese food?",
+      "romanization": "joayo. jungguk eumsik eottaeyo?",
+      "audioHash": "d0c8e099a28a"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "짜장면하고 짬뽕 중에 뭐가 더 좋아요?",
+      "translation": "Which would you prefer, black bean noodles or spicy seafood noodle soup?",
+      "romanization": "jjajangmyeonhago jjamppong junge mwoga deo joayo?",
+      "audioHash": "b38e2658f6e8"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "잘 모르겠어요. 추천해 주세요.",
+      "translation": "I'm not sure. Please recommend something.",
+      "romanization": "jal moreugesseoyo. chucheonhae juseyo.",
+      "audioHash": "f439a148f871"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "그럼 하나씩 시켜서 나눠 먹어요.",
+      "translation": "Then let's order one of each and share.",
+      "romanization": "geureom hanassik sikyeoseo nanwo meogeoyo.",
+      "audioHash": "4eb052943811"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "탕수육도 시킬까요?",
+      "translation": "Shall we get sweet and sour pork too?",
+      "romanization": "tangsuyukdo sikilkkayo?",
+      "audioHash": "3b6777924f68"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "둘이서 다 먹을 수 있어요?",
+      "translation": "Can the two of us finish it all?",
+      "romanization": "duriseo da meogeul su isseoyo?",
+      "audioHash": "ef8ca6067fe5"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "남으면 내일 먹으면 돼요.",
+      "translation": "If there's any left, we can eat it tomorrow.",
+      "romanization": "nameumyeon naeil meogeumyeon dwaeyo.",
+      "audioHash": "374db633b548"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "좋아요. 그런데 소스는 부어 먹어요, 찍어 먹어요?",
+      "translation": "Okay. But do you pour the sauce over it or dip it?",
+      "romanization": "joayo. geureonde soseuneun bueo meogeoyo, jjigeo meogeoyo?",
+      "audioHash": "0f86c11c6cc2"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "당연히 찍어 먹어야죠.",
+      "translation": "You dip it, of course.",
+      "romanization": "dangyeonhi jjigeo meogeoyajyo.",
+      "audioHash": "3f94d1fabde2"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "vi-sharing-dinner",
+  "number": 10,
+  "title": "Choosing what to try at a shared dinner",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-28T07:44:11.898Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Ai đói chưa? Ăn nha!",
+      "translation": "Anyone hungry? Let's eat!",
+      "known": true,
+      "audioHash": "084d26302ae8"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Nhiều món quá! Cái này là gì?",
+      "translation": "So many dishes! What's this one?",
+      "audioHash": "48fa05f7d87b"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Đó là gỏi cuốn. Chấm với tương đậu phộng.",
+      "translation": "Those are fresh spring rolls. Dip them in the peanut sauce.",
+      "audioHash": "6595fe7374bb"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Còn cái màu vàng kia là chả giò hả?",
+      "translation": "And is that golden one a fried spring roll?",
+      "audioHash": "7b02828767f1"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Đúng rồi",
+      "translation": "That's right",
+      "known": true,
+      "audioHash": "5521bd81dd9e"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Trong tô lớn đó là gì vậy?",
+      "translation": "What's in that big bowl?",
+      "audioHash": "61131a094a28"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "Bún bò Huế. Hơi cay đó.",
+      "translation": "Spicy Huế beef noodle soup. It's a bit hot.",
+      "audioHash": "c9463dfe814e"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "Tôi muốn thử món đó.",
+      "translation": "I want to try it.",
+      "known": true,
+      "audioHash": "c95a857d223d"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "Vậy bạn ăn thêm rau đi cho đỡ cay.",
+      "translation": "Then eat more greens to make it less spicy.",
+      "audioHash": "52e5fec3c512"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "Trời ơi, cay quá! Cho tôi xin ly nước đá.",
+      "translation": "Oh wow, so spicy! Could I have a glass of iced water?",
+      "audioHash": "2abe4575f16c"
+    }
+  ]
+}

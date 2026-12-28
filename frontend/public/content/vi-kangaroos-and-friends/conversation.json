@@ -1,0 +1,88 @@
+{
+  "id": "vi-kangaroos-and-friends",
+  "number": 11,
+  "title": "Telling a new friend about Australian animals",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "friends"
+  ],
+  "createdAt": "2026-12-28T07:44:27.058Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Bạn tên là gì?",
+      "translation": "What is your name?",
+      "known": true,
+      "audioHash": "f2c5c2a1ca1e"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Tôi tên là Mitchell. Tôi đến từ Úc.",
+      "translation": "My name is Mitchell. I'm from Australia",
+      "audioHash": "529ec6b4e80d"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Úc hả? Ở đó có gì vui?",
+      "translation": "Australia? What's fun there?",
+      "audioHash": "cf5f8c0f0301"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Ở Úc có kangaroo và koala",
+      "translation": "Australia has kangaroos and koalas",
+      "known": true,
+      "audioHash": "282078633777"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Bạn có thường thấy kangaroo ngoài đường không?",
+      "translation": "Do you often see kangaroos out on the street?",
+      "audioHash": "df8bed31ca72"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Trong thành phố thì không. Phải ra ngoại ô hoặc vùng quê mới thấy.",
+      "translation": "Not in the city. You have to go to the outer suburbs or the country to see them.",
+      "audioHash": "bdc9cf7134ab"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "Còn koala thì có được ôm không?",
+      "translation": "And are you allowed to hug koalas?",
+      "audioHash": "05176d64b15a"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "Ở một số nơi thì được.",
+      "translation": "You can at some places.",
+      "audioHash": "cf6542a34755"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "Nếu qua Úc, tôi muốn đi xem.",
+      "translation": "If I go to Australia, I want to see them.",
+      "audioHash": "871b718a3b0b"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "Kết bạn được không?",
+      "translation": "Can we be friends?",
+      "known": true,
+      "audioHash": "f71c58621373"
+    }
+  ]
+}

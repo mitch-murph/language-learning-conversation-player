@@ -1,0 +1,72 @@
+{
+  "title": "Choosing what to try at a shared dinner",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Ai đói chưa? Ăn nha!",
+      "translation": "Anyone hungry? Let's eat!",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Nhiều món quá! Cái này là gì?",
+      "translation": "So many dishes! What's this one?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Đó là gỏi cuốn. Chấm với tương đậu phộng.",
+      "translation": "Those are fresh spring rolls. Dip them in the peanut sauce.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Còn cái màu vàng kia là chả giò hả?",
+      "translation": "And is that golden one a fried spring roll?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Đúng rồi",
+      "translation": "That's right",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Trong tô lớn đó là gì vậy?",
+      "translation": "What's in that big bowl?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Bún bò Huế. Hơi cay đó.",
+      "translation": "Spicy Huế beef noodle soup. It's a bit hot.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Tôi muốn thử món đó.",
+      "translation": "I want to try it.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Vậy bạn ăn thêm rau đi cho đỡ cay.",
+      "translation": "Then eat more greens to make it less spicy.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Trời ơi, cay quá! Cho tôi xin ly nước đá.",
+      "translation": "Oh wow, so spicy! Could I have a glass of iced water?",
+      "known": false
+    }
+  ]
+}

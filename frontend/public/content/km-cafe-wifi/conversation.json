@@ -1,0 +1,99 @@
+{
+  "id": "km-cafe-wifi",
+  "number": 9,
+  "title": "Getting the Wi-Fi password at a cafe",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "medium",
+  "knownLines": 4,
+  "tags": [
+    "cafe"
+  ],
+  "createdAt": "2026-12-28T09:17:22.160Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "ខ្ញុំអង្គុយនៅទីនោះបានទេ?",
+      "translation": "Can I sit there?",
+      "romanization": "khnhom angkouy now tinoh ban te?",
+      "known": true,
+      "audioHash": "59e40a363477"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "បាន អញ្ជើញ។",
+      "translation": "Yes, go ahead.",
+      "romanization": "ban, anhchoeunh",
+      "audioHash": "cfc8b5f66e15"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "តើអ្នកមានវ៉ាយហ្វាយទេ?",
+      "translation": "Do you have Wi-Fi?",
+      "romanization": "Tae neak mean Wi-Fi te?",
+      "known": true,
+      "audioHash": "85d9db016c26"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "មាន។ លេខសម្ងាត់គឺ ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី។",
+      "translation": "Yes. The password is eight, eight, eight, eight, eight, eight, eight, eight.",
+      "romanization": "mean. lek somngat keu prambei, prambei, prambei, prambei, prambei, prambei, prambei, prambei",
+      "audioHash": "f2cfe55d0a13"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "ខ្ញុំមិនយល់ទេ",
+      "translation": "I don't understand.",
+      "romanization": "khnhom men yul teh",
+      "known": true,
+      "audioHash": "1c69a9c6bb17"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "វាមានប្រាំបីខ្ទង់ ហើយសុទ្ធតែជាលេខប្រាំបី។",
+      "translation": "It has eight digits, and they're all eights.",
+      "romanization": "vea mean prambei khtong haey sot tae chea lek prambei",
+      "audioHash": "3b2ddb8e03a8"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "សូមនិយាយម្តងទៀត",
+      "translation": "Can you say it one more time?",
+      "romanization": "som niyeay mdong tiet",
+      "known": true,
+      "audioHash": "ad25d557a7dd"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី។",
+      "translation": "Eight, eight, eight, eight, eight, eight, eight, eight.",
+      "romanization": "prambei, prambei, prambei, prambei, prambei, prambei, prambei, prambei",
+      "audioHash": "c60ebc741a7d"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "អូ ខ្ញុំភ្ជាប់បានហើយ។",
+      "translation": "Oh, I've connected.",
+      "romanization": "ou, khnhom phchoap ban haey",
+      "audioHash": "caf92eed5f01"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "ល្អណាស់។",
+      "translation": "Great.",
+      "romanization": "l'or nas",
+      "audioHash": "e38542bfeddd"
+    }
+  ]
+}

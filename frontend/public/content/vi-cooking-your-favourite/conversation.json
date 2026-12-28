@@ -1,0 +1,86 @@
+{
+  "id": "vi-cooking-your-favourite",
+  "number": 9,
+  "title": "Offering to cook your favourite dish",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 1,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-28T07:43:57.329Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Cuối tuần này tôi nấu cho bạn ăn nhé. Món ăn yêu thích của bạn là gì?",
+      "translation": "I'll cook for you this weekend. What's your favourite food?",
+      "audioHash": "50daa8f5d978"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Món ăn yêu thích của tôi là cơm tấm",
+      "translation": "My favorite food is broken rice",
+      "known": true,
+      "audioHash": "ea831c32d65e"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Ôi, không có gạo tấm.",
+      "translation": "Oh, there's no broken rice.",
+      "audioHash": "84632abd5ae4"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Dùng gạo thường cũng được mà.",
+      "translation": "Normal rice is fine too.",
+      "audioHash": "065feb84346a"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Không được. Cơm tấm phải có gạo tấm.",
+      "translation": "No way. Broken rice has to be made with broken rice.",
+      "audioHash": "33cc1db3a103"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Vậy để tôi đi mua.",
+      "translation": "Then I'll go and buy some.",
+      "audioHash": "2f2bb760d314"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "Bạn biết mua ở đâu không?",
+      "translation": "Do you know where to buy it?",
+      "audioHash": "bbdc2e56d668"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "Ở chợ Việt Nam gần nhà tôi có bán.",
+      "translation": "The Vietnamese market near my place sells it.",
+      "audioHash": "be90167296b9"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "Vậy mua thêm trứng và dưa leo nữa nhé.",
+      "translation": "Then get some eggs and cucumber as well.",
+      "audioHash": "e36c4f18954c"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "Được. Tôi muốn nấu cho thật ngon.",
+      "translation": "Okay. I want to cook it really well.",
+      "audioHash": "857d1e8c7ac2"
+    }
+  ]
+}

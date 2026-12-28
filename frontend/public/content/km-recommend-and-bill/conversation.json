@@ -1,0 +1,96 @@
+{
+  "id": "km-recommend-and-bill",
+  "number": 8,
+  "title": "Getting a recommendation and paying",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "medium",
+  "knownLines": 1,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-28T07:45:56.634Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "សូមណែនាំម្ហូបឆ្ងាញ់មួយឱ្យខ្ញុំផង។",
+      "translation": "Please recommend a tasty dish for me",
+      "romanization": "Soum naenaam m'hob chnganh muoy aoy khnhom phong",
+      "known": true,
+      "audioHash": "53b68845705f"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "សាកការីខ្មែរទៅ។",
+      "translation": "Try the Khmer curry.",
+      "romanization": "sak kari khmer tov",
+      "audioHash": "6e97e6633c39"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "មានម្ទេសទេ?",
+      "translation": "Does it have chilli?",
+      "romanization": "mean mteh te?",
+      "audioHash": "2e4ad50d8948"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "អត់ហឹរទេ ផ្អែមបន្តិច។",
+      "translation": "It's not spicy, it's a little sweet.",
+      "romanization": "ot hoer te, ph'aem bontich",
+      "audioHash": "fd9be938640c"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "បាទ ខ្ញុំយកមួយ។",
+      "translation": "Okay, I'll have one.",
+      "romanization": "bat, khnhom yok muoy",
+      "audioHash": "208832610275"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "ចង់ផឹកអ្វីដែរ?",
+      "translation": "What would you like to drink?",
+      "romanization": "chong phoek avei dae?",
+      "audioHash": "81152e4df71b"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "ស្រាបៀរ មួយ។",
+      "translation": "One beer.",
+      "romanization": "sra beer muoy",
+      "audioHash": "949712d7e098"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "ម្ហូបឆ្ងាញ់ទេ?",
+      "translation": "Is the food good?",
+      "romanization": "mhoup chhnganh te?",
+      "audioHash": "00aca5d11fc3"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "ឆ្ងាញ់ណាស់។ សូមគិតលុយ។",
+      "translation": "Very good. The bill, please.",
+      "romanization": "chhnganh nas. saum kitlouy",
+      "audioHash": "97e1eb52703a"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "អស់ប្រាំមួយដុល្លារ។",
+      "translation": "That's six dollars altogether.",
+      "romanization": "os pram muoy dollar",
+      "audioHash": "799b50de88cc"
+    }
+  ]
+}

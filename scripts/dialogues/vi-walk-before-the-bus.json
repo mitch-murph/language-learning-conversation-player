@@ -1,0 +1,78 @@
+{
+  "title": "Deciding whether there's time for a walk",
+  "difficulty": "hard",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "outdoors"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Hôm nay thời tiết đẹp quá",
+      "translation": "The weather today is so nice",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Ừ, đi bộ quanh hồ đi.",
+      "translation": "Yes, let's walk around the lake.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Bây giờ mấy giờ rồi?",
+      "translation": "What time is it now?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "Bốn giờ rưỡi rồi.",
+      "translation": "It's half past four.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Chuyến xe buýt cuối cùng lúc sáu giờ đó.",
+      "translation": "The last bus is at six.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Đi một vòng mất bao lâu?",
+      "translation": "How long does one lap take?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Khoảng một tiếng.",
+      "translation": "About an hour.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Vậy vẫn còn kịp. Đi thôi!",
+      "translation": "Then we still have time. Let's go!",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Nhìn kìa, mặt trời sắp lặn.",
+      "translation": "Look, the sun's about to set.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Cảnh ở đây đẹp quá trời.",
+      "translation": "The scenery here is so beautiful.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Chụp vài tấm hình rồi về nhé.",
+      "translation": "Let's take a few photos and then head back.",
+      "known": false
+    }
+  ]
+}

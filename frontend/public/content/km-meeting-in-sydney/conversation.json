@@ -1,0 +1,98 @@
+{
+  "id": "km-meeting-in-sydney",
+  "number": 11,
+  "title": "Meeting a Cambodian in Sydney",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "small talk"
+  ],
+  "createdAt": "2026-12-28T09:17:59.724Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "អ្នកមកពីណា",
+      "translation": "Where are you from?",
+      "romanization": "Anak mok pi na",
+      "known": true,
+      "audioHash": "20260b18e903"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "ខ្ញុំមកពីអូស្ត្រាលី",
+      "translation": "I'm from Australia",
+      "romanization": "Khnyom mok pi Australia",
+      "known": true,
+      "audioHash": "98d059c6a867"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "ខ្ញុំមកពីភ្នំពេញ។",
+      "translation": "I'm from Phnom Penh.",
+      "romanization": "khnhom mok pi Phnom Penh",
+      "audioHash": "8db0facb0e3c"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "អ្នកធ្លាប់ទៅកម្ពុជាហើយឬនៅ?",
+      "translation": "Have you been to Cambodia yet?",
+      "romanization": "neak thloap tov kampuchea haey reu nov?",
+      "audioHash": "496c3789cfee"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "មិនទាន់ទេ តែខ្ញុំចង់ទៅ។",
+      "translation": "Not yet, but I want to go.",
+      "romanization": "min toan te, tae khnhom chong tov",
+      "audioHash": "55bcb167500c"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "អ្នកគួរតែទៅនៅខែធ្នូ ព្រោះអាកាសធាតុត្រជាក់។",
+      "translation": "You should go in December, because the weather is cool.",
+      "romanization": "neak kuor tae tov nov khae thnu, pruoh akas theat trocheak",
+      "audioHash": "8ca1866a72cf"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "អង្គរវត្តស្អាតទេ?",
+      "translation": "Is Angkor Wat beautiful?",
+      "romanization": "Angkor Wat s'at te?",
+      "audioHash": "98b556dd855b"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "ស្អាតណាស់។ អ្នកត្រូវតែទៅមើល។",
+      "translation": "Very beautiful. You have to see it.",
+      "romanization": "s'at nas. neak trov tae tov meul",
+      "audioHash": "4935ff902255"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "ខ្ញុំទៅហើយ លាហើយ",
+      "translation": "I'm going now. Good-bye.",
+      "romanization": "khnhom tov haey. lea haey",
+      "known": true,
+      "audioHash": "acb24633a3fa"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "លាហើយ ជួបគ្នាពេលក្រោយ។",
+      "translation": "Goodbye, see you next time.",
+      "romanization": "lea haey, chuob knea pel kraoy",
+      "audioHash": "f56af035cd08"
+    }
+  ]
+}

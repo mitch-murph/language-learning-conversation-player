@@ -1,0 +1,82 @@
+{
+  "title": "Getting a recommendation and paying",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "សូមណែនាំម្ហូបឆ្ងាញ់មួយឱ្យខ្ញុំផង។",
+      "translation": "Please recommend a tasty dish for me",
+      "romanization": "Soum naenaam m'hob chnganh muoy aoy khnhom phong",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "សាកការីខ្មែរទៅ។",
+      "translation": "Try the Khmer curry.",
+      "romanization": "sak kari khmer tov",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "មានម្ទេសទេ?",
+      "translation": "Does it have chilli?",
+      "romanization": "mean mteh te?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "អត់ហឹរទេ ផ្អែមបន្តិច។",
+      "translation": "It's not spicy, it's a little sweet.",
+      "romanization": "ot hoer te, ph'aem bontich",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បាទ ខ្ញុំយកមួយ។",
+      "translation": "Okay, I'll have one.",
+      "romanization": "bat, khnhom yok muoy",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ចង់ផឹកអ្វីដែរ?",
+      "translation": "What would you like to drink?",
+      "romanization": "chong phoek avei dae?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ស្រាបៀរ មួយ។",
+      "translation": "One beer.",
+      "romanization": "sra beer muoy",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ម្ហូបឆ្ងាញ់ទេ?",
+      "translation": "Is the food good?",
+      "romanization": "mhoup chhnganh te?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ឆ្ងាញ់ណាស់។ សូមគិតលុយ។",
+      "translation": "Very good. The bill, please.",
+      "romanization": "chhnganh nas. saum kitlouy",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "អស់ប្រាំមួយដុល្លារ។",
+      "translation": "That's six dollars altogether.",
+      "romanization": "os pram muoy dollar",
+      "known": false
+    }
+  ]
+}

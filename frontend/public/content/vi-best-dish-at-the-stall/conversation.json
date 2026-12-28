@@ -1,0 +1,88 @@
+{
+  "id": "vi-best-dish-at-the-stall",
+  "number": 7,
+  "title": "Asking a stallholder for the best dish",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "medium",
+  "knownLines": 3,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-28T07:43:11.726Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "Chị ơi, ở đây món gì ngon nhất vậy?",
+      "translation": "Excuse me, what's the best thing here?",
+      "audioHash": "d48b715f1902"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "Ngon nhất là hủ tiếu đó em.",
+      "translation": "The best is the hủ tiếu noodle soup.",
+      "audioHash": "8baa42e8bf8f"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "Em chưa hiểu",
+      "translation": "I don't understand yet.",
+      "known": true,
+      "audioHash": "02b2881e9047"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "Hủ tiếu. Là món nước, có thịt và tôm.",
+      "translation": "Hủ tiếu. It's a soup dish, with pork and prawns.",
+      "audioHash": "3f0048d2dcfc"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "Chị nói lại được không?",
+      "translation": "Could you say that again?",
+      "known": true,
+      "audioHash": "f1d70d671ef0"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "Hủ tiếu. Em ăn thử là biết liền.",
+      "translation": "Hủ tiếu. Try it and you'll know.",
+      "audioHash": "2555e3725b2a"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "Dạ, cho em một tô.",
+      "translation": "Okay, one bowl please.",
+      "audioHash": "b74392873eda"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "Em nói tiếng Việt được hả?",
+      "translation": "You can speak Vietnamese?",
+      "audioHash": "4afe506e81dd"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "Em đang học tiếng Việt, cho em tập nói với chị nha?",
+      "translation": "I'm learning Vietnamese, can I practise speaking with you?",
+      "known": true,
+      "audioHash": "b05a57c845aa"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "Được chứ. Em ngồi đây đi, chị đang rảnh.",
+      "translation": "Of course. Sit here, I'm free right now.",
+      "audioHash": "668c5eefc071"
+    }
+  ]
+}

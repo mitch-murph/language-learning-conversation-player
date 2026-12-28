@@ -1,0 +1,97 @@
+{
+  "id": "ko-bbq-dipping-sauces",
+  "number": 8,
+  "title": "Dipping sauces at the barbecue",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "hard",
+  "knownLines": 2,
+  "tags": [
+    "food"
+  ],
+  "createdAt": "2026-12-28T07:39:32.755Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "B",
+      "text": "이거 뭐예요?",
+      "translation": "What is this?",
+      "romanization": "igeo mwoyeyo?",
+      "known": true,
+      "audioHash": "2f662d3c4fdd"
+    },
+    {
+      "n": 1,
+      "speaker": "A",
+      "text": "쌈장이에요. 고기 먹을 때 찍어 먹어요.",
+      "translation": "It's ssamjang. You dip meat in it when you eat.",
+      "romanization": "ssamjangieyo. gogi meogeul ttae jjigeo meogeoyo.",
+      "audioHash": "96638b909c62"
+    },
+    {
+      "n": 2,
+      "speaker": "B",
+      "text": "이 빨간 건 고추장이에요?",
+      "translation": "Is this red one chilli paste?",
+      "romanization": "i ppalgan geon gochujangieyo?",
+      "audioHash": "23ebf56b4aa8"
+    },
+    {
+      "n": 3,
+      "speaker": "A",
+      "text": "네, 맞아요",
+      "translation": "Yes, that's right",
+      "romanization": "ne, majayo",
+      "known": true,
+      "audioHash": "db67047353a1"
+    },
+    {
+      "n": 4,
+      "speaker": "B",
+      "text": "그럼 이건 뭐에 써요?",
+      "translation": "Then what's this one for?",
+      "romanization": "geureom igeon mwoe sseoyo?",
+      "audioHash": "f2345f16b044"
+    },
+    {
+      "n": 5,
+      "speaker": "A",
+      "text": "기름소금장이에요. 삼겹살이랑 잘 어울려요.",
+      "translation": "That's the oil and salt dip. It goes well with pork belly.",
+      "romanization": "gireumsogeumjangieyo. samgyeopsarirang jal eoullyeoyo.",
+      "audioHash": "584b13c2b82c"
+    },
+    {
+      "n": 6,
+      "speaker": "B",
+      "text": "상추에 다 같이 싸 먹어요?",
+      "translation": "Do you wrap it all together in lettuce?",
+      "romanization": "sangchue da gachi ssa meogeoyo?",
+      "audioHash": "29a783769d4d"
+    },
+    {
+      "n": 7,
+      "speaker": "A",
+      "text": "네, 마늘도 하나 넣어 보세요.",
+      "translation": "Yes, try adding a piece of garlic too.",
+      "romanization": "ne, maneuldo hana neoeo boseyo.",
+      "audioHash": "bb7e6e68bfb6"
+    },
+    {
+      "n": 8,
+      "speaker": "B",
+      "text": "와, 진짜 맛있네요. 그런데 벌써 배불러요.",
+      "translation": "Wow, that's really good. But I'm already full.",
+      "romanization": "wa, jinjja masinneyo. geureonde beolsseo baebulleoyo.",
+      "audioHash": "145a23adaacd"
+    },
+    {
+      "n": 9,
+      "speaker": "A",
+      "text": "안 돼요. 아직 볶음밥도 먹어야죠.",
+      "translation": "No way. We've still got fried rice to eat.",
+      "romanization": "an dwaeyo. ajik bokkeumbapdo meogeoyajyo.",
+      "audioHash": "0e9afb777432"
+    }
+  ]
+}

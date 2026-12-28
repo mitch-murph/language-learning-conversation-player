@@ -1,0 +1,97 @@
+{
+  "id": "ko-music-in-the-car",
+  "number": 13,
+  "title": "Choosing music in the car",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 2,
+  "tags": [
+    "music"
+  ],
+  "createdAt": "2026-12-28T07:41:01.026Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "이 노래 알아요?",
+      "translation": "Do you know this song?",
+      "romanization": "i norae arayo?",
+      "known": true,
+      "audioHash": "e0cfece0a286"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "아니요. 저는 한국 음악 안 들어요",
+      "translation": "No. I don't listen to Korean music",
+      "romanization": "aniyo. jeoneun hanguk eumak an deureoyo",
+      "audioHash": "58d3c580dcba"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "정말요? 그럼 어떤 음악 좋아하세요?",
+      "translation": "Really? Then what music do you like?",
+      "romanization": "jeongmallyo? geureom eotteon eumak joahaseyo?",
+      "audioHash": "980dc84a493b"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "EDM 좋아해요",
+      "translation": "I like EDM",
+      "romanization": "idiem joahaeyo",
+      "known": true,
+      "audioHash": "6e8c0296cdca"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "운전할 때 듣기에는 너무 시끄러워요.",
+      "translation": "That's too loud to listen to while driving.",
+      "romanization": "unjeonhal ttae deutgieneun neomu sikkeureowoyo.",
+      "audioHash": "c70e70a0a86b"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "그럼 영어 음악 좋아하세요?",
+      "translation": "Then do you like English music?",
+      "romanization": "geureom yeongeo eumak joahaseyo?",
+      "audioHash": "bfb87ee7ab57"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "네, 조용한 팝송을 자주 들어요.",
+      "translation": "Yes, I often listen to quiet pop songs.",
+      "romanization": "ne, joyonghan papsongeul jaju deureoyo.",
+      "audioHash": "2650e5c0a452"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "저는 운전할 때 노래를 따라 불러요.",
+      "translation": "I sing along when I drive.",
+      "romanization": "jeoneun unjeonhal ttae noraereul ttara bulleoyo.",
+      "audioHash": "d42758fd82c9"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "그건 좀 참아 주세요.",
+      "translation": "Could you spare me that?",
+      "romanization": "geugeon jom chama juseyo.",
+      "audioHash": "d4a028f2a4f3"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "알겠어요. 한 곡만 부를게요.",
+      "translation": "Okay. I'll sing just one.",
+      "romanization": "algesseoyo. han gongman bureulgeyo.",
+      "audioHash": "56a1783beb23"
+    }
+  ]
+}

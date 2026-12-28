@@ -1,0 +1,81 @@
+{
+  "title": "Trying marinated crab",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "매운 음식 잘 드세요?",
+      "translation": "Can you eat spicy food?",
+      "romanization": "maeun eumsik jal deuseyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "조금은 먹을 수 있어요. 왜요?",
+      "translation": "I can handle a bit. Why?",
+      "romanization": "jogeumeun meogeul su isseoyo. waeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "이 집은 게장이 유명해요.",
+      "translation": "This place is famous for marinated crab.",
+      "romanization": "i jibeun gejangi yumyeonghaeyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "간장게장하고 양념게장은 뭐가 달라요?",
+      "translation": "What's the difference between soy crab and spicy crab?",
+      "romanization": "ganjanggejanghago yangnyeomgejangeun mwoga dallayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "간장게장은 짭짤하고 양념게장은 매워요.",
+      "translation": "Soy crab is salty, and the seasoned one is spicy.",
+      "romanization": "ganjanggejangeun jjapjjalhago yangnyeomgejangeun maewoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "게를 날로 먹어요?",
+      "translation": "Do you eat the crab raw?",
+      "romanization": "gereul nallo meogeoyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네. 처음이면 좀 이상할 수 있어요.",
+      "translation": "Yes. It might be a bit strange the first time.",
+      "romanization": "ne. cheoeumimyeon jom isanghal su isseoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "그럼 간장게장부터 먹어 볼게요.",
+      "translation": "Then I'll try the soy crab first.",
+      "romanization": "geureom ganjanggejangbuteo meogeo bolgeyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "게딱지에 밥을 비벼 먹으면 최고예요.",
+      "translation": "Mixing rice in the crab shell is the best.",
+      "romanization": "gettakjie babeul bibyeo meogeumyeon choegoyeyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "인정! 밥 한 공기 더 시켜요.",
+      "translation": "Agreed! Let's order another bowl of rice.",
+      "romanization": "injeong! bap han gonggi deo sikyeoyo.",
+      "known": false
+    }
+  ]
+}

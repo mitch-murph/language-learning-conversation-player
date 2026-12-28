@@ -1,0 +1,72 @@
+{
+  "title": "Asking a stallholder for the best dish",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "Chị ơi, ở đây món gì ngon nhất vậy?",
+      "translation": "Excuse me, what's the best thing here?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Ngon nhất là hủ tiếu đó em.",
+      "translation": "The best is the hủ tiếu noodle soup.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Em chưa hiểu",
+      "translation": "I don't understand yet.",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Hủ tiếu. Là món nước, có thịt và tôm.",
+      "translation": "Hủ tiếu. It's a soup dish, with pork and prawns.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Chị nói lại được không?",
+      "translation": "Could you say that again?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Hủ tiếu. Em ăn thử là biết liền.",
+      "translation": "Hủ tiếu. Try it and you'll know.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dạ, cho em một tô.",
+      "translation": "Okay, one bowl please.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Em nói tiếng Việt được hả?",
+      "translation": "You can speak Vietnamese?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Em đang học tiếng Việt, cho em tập nói với chị nha?",
+      "translation": "I'm learning Vietnamese, can I practise speaking with you?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Được chứ. Em ngồi đây đi, chị đang rảnh.",
+      "translation": "Of course. Sit here, I'm free right now.",
+      "known": false
+    }
+  ]
+}

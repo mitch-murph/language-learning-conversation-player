@@ -1,0 +1,72 @@
+{
+  "title": "Offering to cook your favourite dish",
+  "difficulty": "medium",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "prompt": "Speak like a calm language tutor. Read the phrase clearly. Use a Southern Vietnamese accent.",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Cuối tuần này tôi nấu cho bạn ăn nhé. Món ăn yêu thích của bạn là gì?",
+      "translation": "I'll cook for you this weekend. What's your favourite food?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Món ăn yêu thích của tôi là cơm tấm",
+      "translation": "My favorite food is broken rice",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "Ôi, không có gạo tấm.",
+      "translation": "Oh, there's no broken rice.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Dùng gạo thường cũng được mà.",
+      "translation": "Normal rice is fine too.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Không được. Cơm tấm phải có gạo tấm.",
+      "translation": "No way. Broken rice has to be made with broken rice.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Vậy để tôi đi mua.",
+      "translation": "Then I'll go and buy some.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Bạn biết mua ở đâu không?",
+      "translation": "Do you know where to buy it?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Ở chợ Việt Nam gần nhà tôi có bán.",
+      "translation": "The Vietnamese market near my place sells it.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "Vậy mua thêm trứng và dưa leo nữa nhé.",
+      "translation": "Then get some eggs and cucumber as well.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "Được. Tôi muốn nấu cho thật ngon.",
+      "translation": "Okay. I want to cook it really well.",
+      "known": false
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ko-age-and-instagram",
+  "number": 16,
+  "title": "Ages and swapping Instagram",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 1,
+  "tags": [
+    "friends"
+  ],
+  "createdAt": "2026-12-28T07:42:06.757Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "몇 년생이에요?",
+      "translation": "What year were you born?",
+      "romanization": "myeot nyeonsaengieyo?",
+      "known": true,
+      "audioHash": "578f5009868c"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "왜요? 제가 몇 살 같아요?",
+      "translation": "Why? How old do I look?",
+      "romanization": "waeyo? jega myeot sal gatayo?",
+      "audioHash": "db6558c9a5d5"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "음, 서른 살쯤이요?",
+      "translation": "Hmm, about thirty?",
+      "romanization": "eum, seoreun saljjeumiyo?",
+      "audioHash": "f04bec07fef8"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "너무해요. 스물일곱 살이에요",
+      "translation": "That's harsh. I'm 27 years old",
+      "romanization": "neomuhaeyo. seumurilgop sarieyo",
+      "audioHash": "c029a309bee8"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "미안해요! 저도 스물일곱 살이에요.",
+      "translation": "Sorry! I'm 27 too.",
+      "romanization": "mianhaeyo! jeodo seumurilgop sarieyo.",
+      "audioHash": "c8225b2de0df"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "그럼 우리 친구네요. 친구해도 될까요?",
+      "translation": "Then we're the same age. Can we be friends?",
+      "romanization": "geureom uri chinguneyo. chinguhaedo doelkkayo?",
+      "audioHash": "67260dbfe1b8"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "좋아요. 우리 이제 말 놓을까요?",
+      "translation": "Sure. Shall we speak casually from now on?",
+      "romanization": "joayo. uri ije mal noeulkkayo?",
+      "audioHash": "ede72c2de473"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "아직 반말하는 건 어색해요. 인스타그램 하세요?",
+      "translation": "I'm still not comfortable speaking casually. Do you use Instagram?",
+      "romanization": "ajik banmalhaneun geon eosaekaeyo. inseutageuraem haseyo?",
+      "audioHash": "f8536a1ed911"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "네, 제 아이디 알려 줄게요.",
+      "translation": "Yes, I'll give you my username.",
+      "romanization": "ne, je aidi allyeo julgeyo.",
+      "audioHash": "502655005be2"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "고양이 사진만 있네요.",
+      "translation": "It's all cat photos.",
+      "romanization": "goyangi sajinman inneyo.",
+      "audioHash": "fae86074b237"
+    }
+  ]
+}

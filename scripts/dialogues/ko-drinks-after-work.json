@@ -1,0 +1,81 @@
+{
+  "title": "Drinks after work",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "drinks"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "오늘 정말 피곤해요.",
+      "translation": "I'm really tired today.",
+      "romanization": "oneul jeongmal pigonhaeyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그럼 한잔할까요?",
+      "translation": "Then shall we have a drink?",
+      "romanization": "geureom hanjanhalkkayo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "좋아요. 맥주 좋아하세요?",
+      "translation": "Sure. Do you like beer?",
+      "romanization": "joayo. maekju joahaseyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "맥주보다 막걸리를 더 좋아해요.",
+      "translation": "I like cloudy rice wine more than beer.",
+      "romanization": "maekjuboda makgeollireul deo joahaeyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "저는 막걸리를 한 번도 안 마셔 봤어요.",
+      "translation": "I've never had it.",
+      "romanization": "jeoneun makgeollireul han beondo an masyeo bwasseoyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "달고 부드러워요. 그런데 많이 마시면 머리가 아파요.",
+      "translation": "It's sweet and smooth. But you get a headache if you drink a lot.",
+      "romanization": "dalgo budeureowoyo. geureonde mani masimyeon meoriga apayo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "소맥은 어때요?",
+      "translation": "What about soju mixed with beer?",
+      "romanization": "somaegeun eottaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그건 금요일에만 마셔요.",
+      "translation": "I only drink that on Fridays.",
+      "romanization": "geugeon geumyoireman masyeoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "날씨도 좋은데 밖에서 한잔하는 거 어때요?",
+      "translation": "The weather's nice, so how about having a drink outside?",
+      "romanization": "nalssido joeunde bakkeseo hanjanhaneun geo eottaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "좋아요. 편의점 앞에서 마셔요.",
+      "translation": "Sure. Let's drink out the front of the convenience store.",
+      "romanization": "joayo. pyeonuijeom apeseo masyeoyo.",
+      "known": false
+    }
+  ]
+}

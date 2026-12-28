@@ -1,0 +1,82 @@
+{
+  "title": "Getting the Wi-Fi password at a cafe",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "cafe"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំអង្គុយនៅទីនោះបានទេ?",
+      "translation": "Can I sit there?",
+      "romanization": "khnhom angkouy now tinoh ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "បាន អញ្ជើញ។",
+      "translation": "Yes, go ahead.",
+      "romanization": "ban, anhchoeunh",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "តើអ្នកមានវ៉ាយហ្វាយទេ?",
+      "translation": "Do you have Wi-Fi?",
+      "romanization": "Tae neak mean Wi-Fi te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "មាន។ លេខសម្ងាត់គឺ ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី។",
+      "translation": "Yes. The password is eight, eight, eight, eight, eight, eight, eight, eight.",
+      "romanization": "mean. lek somngat keu prambei, prambei, prambei, prambei, prambei, prambei, prambei, prambei",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំមិនយល់ទេ",
+      "translation": "I don't understand.",
+      "romanization": "khnhom men yul teh",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "វាមានប្រាំបីខ្ទង់ ហើយសុទ្ធតែជាលេខប្រាំបី។",
+      "translation": "It has eight digits, and they're all eights.",
+      "romanization": "vea mean prambei khtong haey sot tae chea lek prambei",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "សូមនិយាយម្តងទៀត",
+      "translation": "Can you say it one more time?",
+      "romanization": "som niyeay mdong tiet",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី ប្រាំបី។",
+      "translation": "Eight, eight, eight, eight, eight, eight, eight, eight.",
+      "romanization": "prambei, prambei, prambei, prambei, prambei, prambei, prambei, prambei",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អូ ខ្ញុំភ្ជាប់បានហើយ។",
+      "translation": "Oh, I've connected.",
+      "romanization": "ou, khnhom phchoap ban haey",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ល្អណាស់។",
+      "translation": "Great.",
+      "romanization": "l'or nas",
+      "known": false
+    }
+  ]
+}

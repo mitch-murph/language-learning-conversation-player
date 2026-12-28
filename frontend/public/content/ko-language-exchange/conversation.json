@@ -1,0 +1,96 @@
+{
+  "id": "ko-language-exchange",
+  "number": 18,
+  "title": "Setting up a language exchange",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "difficulty": "medium",
+  "knownLines": 1,
+  "tags": [
+    "learning"
+  ],
+  "createdAt": "2026-12-28T07:42:59.272Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "영어로 연습해도 될까요?",
+      "translation": "Can we practise English?",
+      "romanization": "yeongeoro yeonseuphaedo doelkkayo?",
+      "known": true,
+      "audioHash": "1ef150685936"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "그럼요. 그다음에 한국어로 연습해도 될까요?",
+      "translation": "Of course. Can we practise Korean after that?",
+      "romanization": "geureomyo. geudaeume hangugeoro yeonseuphaedo doelkkayo?",
+      "audioHash": "f705ac0ddcb3"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "좋아요. 삼십 분씩 해요.",
+      "translation": "Sure. Let's do thirty minutes each.",
+      "romanization": "joayo. samsip bunssik haeyo.",
+      "audioHash": "78f365718fe7"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "저는 아직 듣기가 약해요. 천천히 말해 주세요.",
+      "translation": "My listening is still weak. Please speak slowly",
+      "romanization": "jeoneun ajik deutgiga yakaeyo. cheoncheonhi malhae juseyo",
+      "audioHash": "c7937c471cc0"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "알겠어요. 이 정도 속도는 괜찮아요?",
+      "translation": "Got it. Is this speed okay?",
+      "romanization": "algesseoyo. i jeongdo sokdoneun gwaenchanayo?",
+      "audioHash": "bee5451cedf0"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "네. 그런데 방금 하신 말은 이해가 안 돼요.",
+      "translation": "Yes. But I don't understand what you just said",
+      "romanization": "ne. geureonde banggeum hasin mareun ihaega an dwaeyo",
+      "audioHash": "dc1c3869feeb"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "'속도'는 영어로 speed예요.",
+      "translation": "'속도' means 'speed' in English.",
+      "romanization": "sokdoneun yeongeoro seupideuyeyo.",
+      "audioHash": "bae8d14f14fd"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "아하. 제가 제대로 말했어요?",
+      "translation": "Aha. Did I say that correctly?",
+      "romanization": "aha. jega jedaero malhaesseoyo?",
+      "audioHash": "8653f92fa49d"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "거의 맞아요. 발음만 조금 고치면 돼요.",
+      "translation": "Almost. You just need to fix the pronunciation a little.",
+      "romanization": "geoui majayo. bareumman jogeum gochimyeon dwaeyo.",
+      "audioHash": "3c05161a8f7e"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "다음 주에도 같은 시간에 만나요.",
+      "translation": "Let's meet at the same time next week.",
+      "romanization": "daeum jueodo gateun sigane mannayo.",
+      "audioHash": "09e793f78c9b"
+    }
+  ]
+}

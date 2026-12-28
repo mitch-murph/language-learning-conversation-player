@@ -1,0 +1,82 @@
+{
+  "title": "Buying water at a shop",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "shopping"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "តើអ្នកលក់ទឹកទេ?",
+      "translation": "Do you sell water?",
+      "romanization": "Tae neak louk tuk te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "ចាស លក់។",
+      "translation": "Yes, we do.",
+      "romanization": "chas, louk",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំអាចទិញទឹកមួយដបបានទេ?",
+      "translation": "Can I buy one bottle of water?",
+      "romanization": "Khnhom ach tinh tuk muoy dop ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "បាន។ យកត្រជាក់ទេ?",
+      "translation": "Sure. Do you want a cold one?",
+      "romanization": "ban. yok trocheak te?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បាទ យកត្រជាក់។",
+      "translation": "Yes, a cold one.",
+      "romanization": "bat, yok trocheak",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "មួយពាន់រៀល។",
+      "translation": "One thousand riel.",
+      "romanization": "muoy poan riel",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បង់កាតបានទេ?",
+      "translation": "Can I pay by card?",
+      "romanization": "bng kat ban te?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "អត់បានទេ មានតែសាច់ប្រាក់។",
+      "translation": "No, cash only.",
+      "romanization": "ot ban te, mean tae sach prak",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "បាទ នេះលុយ។",
+      "translation": "Okay, here's the money.",
+      "romanization": "bat, nih luy",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "នេះលុយអាប់។",
+      "translation": "Here's your change.",
+      "romanization": "nih luy ab",
+      "known": false
+    }
+  ]
+}

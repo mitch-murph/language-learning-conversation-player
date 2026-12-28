@@ -1,0 +1,81 @@
+{
+  "title": "Brothers, sisters and hometowns",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "family"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "형제자매 있어요?",
+      "translation": "Do you have any siblings?",
+      "romanization": "hyeongjejamae isseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "동생이 두 명 있어요",
+      "translation": "I have two younger brothers",
+      "romanization": "dongsaengi du myeong isseoyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "동생들은 말을 잘 들어요?",
+      "translation": "Do your younger siblings listen to you?",
+      "romanization": "dongsaengdeureun mareul jal deureoyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "전혀 안 들어요. 언니나 오빠 있어요?",
+      "translation": "Not at all. Do you have an older sister or brother?",
+      "romanization": "jeonhyeo an deureoyo. eonnina oppa isseoyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "오빠가 한 명 있어요. 지금은 고향에 살아요.",
+      "translation": "I have one older brother. He lives in our hometown now.",
+      "romanization": "oppaga han myeong isseoyo. jigeumeun gohyange sarayo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "고향이 어디예요?",
+      "translation": "Where is your hometown?",
+      "romanization": "gohyangi eodiyeyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "전주예요. 음식으로 유명해요.",
+      "translation": "Jeonju. It's famous for its food.",
+      "romanization": "jeonjuyeyo. eumsigeuro yumyeonghaeyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "거기에 자주 가요?",
+      "translation": "Do you go there often?",
+      "romanization": "geogie jaju gayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "명절에만 가요. 가면 엄마가 비빔밥을 만들어 주세요.",
+      "translation": "Only for holidays. When I go, my mum makes bibimbap.",
+      "romanization": "myeongjeoreman gayo. gamyeon eommaga bibimppabeul mandeureo juseyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "저도 한번 먹어 보면 좋겠어요.",
+      "translation": "I'd love to try it sometime.",
+      "romanization": "jeodo hanbeon meogeo bomyeon jokesseoyo.",
+      "known": false
+    }
+  ]
+}

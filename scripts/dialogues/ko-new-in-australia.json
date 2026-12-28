@@ -1,0 +1,81 @@
+{
+  "title": "Settling into Australia",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "australia"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "호주에 온 지 얼마나 됐어요?",
+      "translation": "How long have you been in Australia?",
+      "romanization": "hojue on ji eolmana dwaesseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "세 달 됐어요.",
+      "translation": "Three months.",
+      "romanization": "se dal dwaesseoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "왜 호주에 왔어요?",
+      "translation": "What made you come to Australia?",
+      "romanization": "wae hojue wasseoyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "영어를 배우고 싶어서 왔어요.",
+      "translation": "I came because I want to learn English.",
+      "romanization": "yeongeoreul baeugo sipeoseo wasseoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "호주 어때요?",
+      "translation": "What do you think of Australia?",
+      "romanization": "hoju eottaeyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "날씨는 좋은데 가게가 너무 일찍 닫아요.",
+      "translation": "The weather's good, but the shops close too early.",
+      "romanization": "nalssineun joeunde gagega neomu iljjik dadayo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "어떤 호주 음식 좋아해요?",
+      "translation": "What Australian food do you like?",
+      "romanization": "eotteon hoju eumsik joahaeyo?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "미트 파이는 좋은데 베지마이트는 못 먹겠어요.",
+      "translation": "I like meat pies, but I can't eat Vegemite.",
+      "romanization": "miteu paineun joeunde bejimaiteuneun mot meokgesseoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "버터를 듬뿍 바르고 베지마이트는 조금만 발라 보세요.",
+      "translation": "Spread plenty of butter and just a little Vegemite.",
+      "romanization": "beoteoreul deumppuk bareugo bejimaiteuneun jogeumman balla boseyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "다시는 안 먹을 거예요.",
+      "translation": "I'm never eating it again.",
+      "romanization": "dasineun an meogeul geoyeyo.",
+      "known": false
+    }
+  ]
+}

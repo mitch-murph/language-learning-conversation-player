@@ -28,6 +28,90 @@
     "createdAt": "2026-12-27T00:38:48.026Z"
   },
   {
+    "id": "km-buying-water",
+    "number": 7,
+    "title": "Buying water at a shop",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "shopping"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:45:17.809Z"
+  },
+  {
+    "id": "km-cafe-wifi",
+    "number": 9,
+    "title": "Getting the Wi-Fi password at a cafe",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "medium",
+    "knownLines": 4,
+    "tags": [
+      "cafe"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T09:17:22.160Z"
+  },
+  {
+    "id": "km-favourite-lunch",
+    "number": 10,
+    "title": "Favourite foods over lunch",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "easy",
+    "knownLines": 3,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T09:17:39.019Z"
+  },
+  {
+    "id": "km-khmer-lesson",
+    "number": 12,
+    "title": "A short Khmer lesson",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "medium",
+    "knownLines": 2,
+    "tags": [
+      "learning"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T09:18:17.707Z"
+  },
+  {
+    "id": "km-meeting-in-sydney",
+    "number": 11,
+    "title": "Meeting a Cambodian in Sydney",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "small talk"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T09:17:59.724Z"
+  },
+  {
+    "id": "km-recommend-and-bill",
+    "number": 8,
+    "title": "Getting a recommendation and paying",
+    "languageCode": "km-KH",
+    "languageName": "Khmer",
+    "difficulty": "medium",
+    "knownLines": 1,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:45:56.634Z"
+  },
+  {
     "id": "km-trying-num-banhchok",
     "number": 4,
     "title": "Trying num banhchok",
@@ -84,6 +168,20 @@
     "createdAt": "2026-12-27T00:54:33.423Z"
   },
   {
+    "id": "ko-age-and-instagram",
+    "number": 16,
+    "title": "Ages and swapping Instagram",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 1,
+    "tags": [
+      "friends"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:42:06.757Z"
+  },
+  {
     "id": "ko-australian-beef",
     "number": 4,
     "title": "Australian beef versus hanwoo",
@@ -96,6 +194,104 @@
     ],
     "lineCount": 10,
     "createdAt": "2026-12-27T00:32:53.099Z"
+  },
+  {
+    "id": "ko-bbq-dipping-sauces",
+    "number": 8,
+    "title": "Dipping sauces at the barbecue",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 2,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:39:32.755Z"
+  },
+  {
+    "id": "ko-billiards-night",
+    "number": 12,
+    "title": "A game of pocket billiards",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 1,
+    "tags": [
+      "sport"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:40:47.656Z"
+  },
+  {
+    "id": "ko-brothers-and-sisters",
+    "number": 15,
+    "title": "Brothers, sisters and hometowns",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "family"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:41:52.596Z"
+  },
+  {
+    "id": "ko-choosing-chinese-delivery",
+    "number": 7,
+    "title": "Choosing Chinese delivery",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 0,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:39:16.635Z"
+  },
+  {
+    "id": "ko-drinks-after-work",
+    "number": 10,
+    "title": "Drinks after work",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 0,
+    "tags": [
+      "drinks"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:40:01.418Z"
+  },
+  {
+    "id": "ko-friend-seems-down",
+    "number": 14,
+    "title": "Checking on a friend who seems down",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 1,
+    "tags": [
+      "friends"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:41:36.219Z"
+  },
+  {
+    "id": "ko-language-exchange",
+    "number": 18,
+    "title": "Setting up a language exchange",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 1,
+    "tags": [
+      "learning"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:42:59.272Z"
   },
   {
     "id": "ko-long-time-no-see",
@@ -112,6 +308,20 @@
     "createdAt": "2026-12-27T00:33:57.712Z"
   },
   {
+    "id": "ko-marinated-crab",
+    "number": 9,
+    "title": "Trying marinated crab",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 1,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:39:47.151Z"
+  },
+  {
     "id": "ko-meeting-a-dog",
     "number": 2,
     "title": "Meeting someone's dog",
@@ -124,6 +334,34 @@
     ],
     "lineCount": 11,
     "createdAt": "2026-12-27T00:31:48.663Z"
+  },
+  {
+    "id": "ko-music-in-the-car",
+    "number": 13,
+    "title": "Choosing music in the car",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 2,
+    "tags": [
+      "music"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:41:01.026Z"
+  },
+  {
+    "id": "ko-new-in-australia",
+    "number": 17,
+    "title": "Settling into Australia",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "medium",
+    "knownLines": 4,
+    "tags": [
+      "australia"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:42:41.329Z"
   },
   {
     "id": "ko-places-ive-been",
@@ -168,6 +406,34 @@
     "createdAt": "2026-12-27T00:31:15.632Z"
   },
   {
+    "id": "ko-which-cold-noodles",
+    "number": 11,
+    "title": "Which city's cold noodles",
+    "languageCode": "ko-KR",
+    "languageName": "Korean",
+    "difficulty": "hard",
+    "knownLines": 0,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:40:31.751Z"
+  },
+  {
+    "id": "vi-best-dish-at-the-stall",
+    "number": 7,
+    "title": "Asking a stallholder for the best dish",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:43:11.726Z"
+  },
+  {
     "id": "vi-cooking-while-camping",
     "number": 5,
     "title": "Cooking cơm sườn while camping",
@@ -182,6 +448,20 @@
     "createdAt": "2026-12-27T00:36:38.939Z"
   },
   {
+    "id": "vi-cooking-your-favourite",
+    "number": 9,
+    "title": "Offering to cook your favourite dish",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "medium",
+    "knownLines": 1,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:43:57.329Z"
+  },
+  {
     "id": "vi-her-job-and-hometown",
     "number": 3,
     "title": "Asking about her job and hometown",
@@ -194,6 +474,34 @@
     ],
     "lineCount": 11,
     "createdAt": "2026-12-27T00:35:34.126Z"
+  },
+  {
+    "id": "vi-how-long-learning",
+    "number": 8,
+    "title": "How long you've been learning",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "easy",
+    "knownLines": 6,
+    "tags": [
+      "learning"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:43:23.019Z"
+  },
+  {
+    "id": "vi-kangaroos-and-friends",
+    "number": 11,
+    "title": "Telling a new friend about Australian animals",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "friends"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:44:27.058Z"
   },
   {
     "id": "vi-new-year-wishes",
@@ -236,6 +544,34 @@
     ],
     "lineCount": 10,
     "createdAt": "2026-12-27T00:37:11.403Z"
+  },
+  {
+    "id": "vi-sharing-dinner",
+    "number": 10,
+    "title": "Choosing what to try at a shared dinner",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "medium",
+    "knownLines": 3,
+    "tags": [
+      "food"
+    ],
+    "lineCount": 10,
+    "createdAt": "2026-12-28T07:44:11.898Z"
+  },
+  {
+    "id": "vi-walk-before-the-bus",
+    "number": 12,
+    "title": "Deciding whether there's time for a walk",
+    "languageCode": "vi-VN",
+    "languageName": "Vietnamese (Southern)",
+    "difficulty": "hard",
+    "knownLines": 3,
+    "tags": [
+      "outdoors"
+    ],
+    "lineCount": 11,
+    "createdAt": "2026-12-28T07:45:01.263Z"
   },
   {
     "id": "vi-your-job-and-sydney",

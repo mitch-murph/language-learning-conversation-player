@@ -1,0 +1,81 @@
+{
+  "title": "Which city's cold noodles",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "food"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "너무 덥네요. 점심에 냉면 어때요?",
+      "translation": "It's so hot. How about cold noodles for lunch?",
+      "romanization": "neomu deomneyo. jeomsime naengmyeon eottaeyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "좋아요. 그런데 냉면도 종류가 있어요?",
+      "translation": "Great. Are there different kinds of cold noodles?",
+      "romanization": "joayo. geureonde naengmyeondo jongnyuga isseoyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그럼요. 평양냉면, 함흥냉면, 진주냉면이 있어요.",
+      "translation": "Of course. There's Pyongyang, Hamheung and Jinju style.",
+      "romanization": "geureomyo. pyeongyangnaengmyeon, hamheungnaengmyeon, jinjunaengmyeoni isseoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "뭐가 달라요?",
+      "translation": "What's different about them?",
+      "romanization": "mwoga dallayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "평양냉면은 국물이 시원하고 맛이 순해요.",
+      "translation": "Pyongyang style has a refreshing broth and a mild taste.",
+      "romanization": "pyeongyangnaengmyeoneun gungmuri siwonhago masi sunhaeyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "함흥냉면은요?",
+      "translation": "And Hamheung style?",
+      "romanization": "hamheungnaengmyeoneunnyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "면발이 쫄깃하고 양념이 매워요.",
+      "translation": "The noodles are chewy and the sauce is spicy.",
+      "romanization": "myeonbari jjolgitago yangnyeomi maewoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "진주냉면에는 뭐가 들어가요?",
+      "translation": "What goes in Jinju style?",
+      "romanization": "jinjunaengmyeoneneun mwoga deureogayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "육전이 올라가요.",
+      "translation": "It's topped with slices of egg-battered fried beef.",
+      "romanization": "yukjeoni ollagayo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "그럼 저는 진주냉면으로 할게요.",
+      "translation": "Then I'll have the Jinju one.",
+      "romanization": "geureom jeoneun jinjunaengmyeoneuro halgeyo.",
+      "known": false
+    }
+  ]
+}

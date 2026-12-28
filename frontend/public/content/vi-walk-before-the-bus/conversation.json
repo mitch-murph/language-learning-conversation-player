@@ -1,0 +1,95 @@
+{
+  "id": "vi-walk-before-the-bus",
+  "number": 12,
+  "title": "Deciding whether there's time for a walk",
+  "languageCode": "vi-VN",
+  "languageName": "Vietnamese (Southern)",
+  "difficulty": "hard",
+  "knownLines": 3,
+  "tags": [
+    "outdoors"
+  ],
+  "createdAt": "2026-12-28T07:45:01.263Z",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "A",
+      "text": "Hôm nay thời tiết đẹp quá",
+      "translation": "The weather today is so nice",
+      "known": true,
+      "audioHash": "910a9be3d57e"
+    },
+    {
+      "n": 1,
+      "speaker": "B",
+      "text": "Ừ, đi bộ quanh hồ đi.",
+      "translation": "Yes, let's walk around the lake.",
+      "audioHash": "c64e89b3d0c5"
+    },
+    {
+      "n": 2,
+      "speaker": "A",
+      "text": "Bây giờ mấy giờ rồi?",
+      "translation": "What time is it now?",
+      "known": true,
+      "audioHash": "8e8756b9ad61"
+    },
+    {
+      "n": 3,
+      "speaker": "B",
+      "text": "Bốn giờ rưỡi rồi.",
+      "translation": "It's half past four.",
+      "audioHash": "7c5074a4005b"
+    },
+    {
+      "n": 4,
+      "speaker": "A",
+      "text": "Chuyến xe buýt cuối cùng lúc sáu giờ đó.",
+      "translation": "The last bus is at six.",
+      "audioHash": "ea6a134c95cc"
+    },
+    {
+      "n": 5,
+      "speaker": "B",
+      "text": "Đi một vòng mất bao lâu?",
+      "translation": "How long does one lap take?",
+      "audioHash": "31560f575da6"
+    },
+    {
+      "n": 6,
+      "speaker": "A",
+      "text": "Khoảng một tiếng.",
+      "translation": "About an hour.",
+      "audioHash": "1f6d59b28c53"
+    },
+    {
+      "n": 7,
+      "speaker": "B",
+      "text": "Vậy vẫn còn kịp. Đi thôi!",
+      "translation": "Then we still have time. Let's go!",
+      "audioHash": "496ed11b6e29"
+    },
+    {
+      "n": 8,
+      "speaker": "A",
+      "text": "Nhìn kìa, mặt trời sắp lặn.",
+      "translation": "Look, the sun's about to set.",
+      "audioHash": "f3d40b21302b"
+    },
+    {
+      "n": 9,
+      "speaker": "B",
+      "text": "Cảnh ở đây đẹp quá trời.",
+      "translation": "The scenery here is so beautiful.",
+      "known": true,
+      "audioHash": "7f0d64c9f573"
+    },
+    {
+      "n": 10,
+      "speaker": "A",
+      "text": "Chụp vài tấm hình rồi về nhé.",
+      "translation": "Let's take a few photos and then head back.",
+      "audioHash": "7dd5dca6e7d4"
+    }
+  ]
+}

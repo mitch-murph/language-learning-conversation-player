@@ -1,0 +1,81 @@
+{
+  "title": "Choosing music in the car",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "music"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "이 노래 알아요?",
+      "translation": "Do you know this song?",
+      "romanization": "i norae arayo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "아니요. 저는 한국 음악 안 들어요",
+      "translation": "No. I don't listen to Korean music",
+      "romanization": "aniyo. jeoneun hanguk eumak an deureoyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "정말요? 그럼 어떤 음악 좋아하세요?",
+      "translation": "Really? Then what music do you like?",
+      "romanization": "jeongmallyo? geureom eotteon eumak joahaseyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "EDM 좋아해요",
+      "translation": "I like EDM",
+      "romanization": "idiem joahaeyo",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "운전할 때 듣기에는 너무 시끄러워요.",
+      "translation": "That's too loud to listen to while driving.",
+      "romanization": "unjeonhal ttae deutgieneun neomu sikkeureowoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "그럼 영어 음악 좋아하세요?",
+      "translation": "Then do you like English music?",
+      "romanization": "geureom yeongeo eumak joahaseyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네, 조용한 팝송을 자주 들어요.",
+      "translation": "Yes, I often listen to quiet pop songs.",
+      "romanization": "ne, joyonghan papsongeul jaju deureoyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "저는 운전할 때 노래를 따라 불러요.",
+      "translation": "I sing along when I drive.",
+      "romanization": "jeoneun unjeonhal ttae noraereul ttara bulleoyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그건 좀 참아 주세요.",
+      "translation": "Could you spare me that?",
+      "romanization": "geugeon jom chama juseyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "알겠어요. 한 곡만 부를게요.",
+      "translation": "Okay. I'll sing just one.",
+      "romanization": "algesseoyo. han gongman bureulgeyo.",
+      "known": false
+    }
+  ]
+}

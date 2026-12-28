@@ -1,0 +1,81 @@
+{
+  "title": "A game of pocket billiards",
+  "difficulty": "hard",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "sport"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "운동 좋아하세요?",
+      "translation": "Do you like sport?",
+      "romanization": "undong joahaseyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "네, 그런데 오늘은 가볍게 놀고 싶어요.",
+      "translation": "Yes, but today I want something relaxed.",
+      "romanization": "ne, geureonde oneureun gabyeopge nolgo sipeoyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그럼 포켓볼 칠까요?",
+      "translation": "Then shall we play pool?",
+      "romanization": "geureom poketbol chilkkayo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "저는 잘 못 쳐요. 좀 가르쳐 주세요.",
+      "translation": "I'm not good at it. Please teach me a bit.",
+      "romanization": "jeoneun jal mot chyeoyo. jom gareuchyeo juseyo.",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "큐를 이렇게 잡으세요.",
+      "translation": "Hold the cue like this.",
+      "romanization": "kyureul ireoke jabeuseyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "이렇게요?",
+      "translation": "Like this?",
+      "romanization": "ireokeyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네, 힘을 빼고 천천히 치세요.",
+      "translation": "Yes, relax and hit it slowly.",
+      "romanization": "ne, himeul ppaego cheoncheonhi chiseyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "들어갔어요! 봤어요?",
+      "translation": "It went in! Did you see?",
+      "romanization": "deureogasseoyo! bwasseoyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "그건 흰 공이에요.",
+      "translation": "That's the cue ball.",
+      "romanization": "geugeon huin gongieyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "아, 그렇군요! 다시 할게요.",
+      "translation": "Oh, I see! I'll go again.",
+      "romanization": "a, geureokunyo! dasi halgeyo.",
+      "known": false
+    }
+  ]
+}

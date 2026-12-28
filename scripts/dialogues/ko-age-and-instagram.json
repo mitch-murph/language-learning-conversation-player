@@ -1,0 +1,81 @@
+{
+  "title": "Ages and swapping Instagram",
+  "difficulty": "medium",
+  "languageCode": "ko-KR",
+  "languageName": "Korean",
+  "tags": [
+    "friends"
+  ],
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "몇 년생이에요?",
+      "translation": "What year were you born?",
+      "romanization": "myeot nyeonsaengieyo?",
+      "known": true
+    },
+    {
+      "speaker": "B",
+      "text": "왜요? 제가 몇 살 같아요?",
+      "translation": "Why? How old do I look?",
+      "romanization": "waeyo? jega myeot sal gatayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "음, 서른 살쯤이요?",
+      "translation": "Hmm, about thirty?",
+      "romanization": "eum, seoreun saljjeumiyo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "너무해요. 스물일곱 살이에요",
+      "translation": "That's harsh. I'm 27 years old",
+      "romanization": "neomuhaeyo. seumurilgop sarieyo",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "미안해요! 저도 스물일곱 살이에요.",
+      "translation": "Sorry! I'm 27 too.",
+      "romanization": "mianhaeyo! jeodo seumurilgop sarieyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "그럼 우리 친구네요. 친구해도 될까요?",
+      "translation": "Then we're the same age. Can we be friends?",
+      "romanization": "geureom uri chinguneyo. chinguhaedo doelkkayo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "좋아요. 우리 이제 말 놓을까요?",
+      "translation": "Sure. Shall we speak casually from now on?",
+      "romanization": "joayo. uri ije mal noeulkkayo?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "아직 반말하는 건 어색해요. 인스타그램 하세요?",
+      "translation": "I'm still not comfortable speaking casually. Do you use Instagram?",
+      "romanization": "ajik banmalhaneun geon eosaekaeyo. inseutageuraem haseyo?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "네, 제 아이디 알려 줄게요.",
+      "translation": "Yes, I'll give you my username.",
+      "romanization": "ne, je aidi allyeo julgeyo.",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "고양이 사진만 있네요.",
+      "translation": "It's all cat photos.",
+      "romanization": "goyangi sajinman inneyo.",
+      "known": false
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "A short Khmer lesson",
+  "difficulty": "medium",
+  "languageCode": "km-KH",
+  "languageName": "Khmer",
+  "ttsLanguageCode": "en-US",
+  "tags": [
+    "learning"
+  ],
+  "lines": [
+    {
+      "speaker": "B",
+      "text": "សូមបង្រៀនខ្មែរឲ្យខ្ញុំ។",
+      "translation": "Please teach me Khmer",
+      "romanization": "Soum bong-rian khmer ay khnyom",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "បាន។ អ្នករៀនភាសាខ្មែរបានរយៈពេលប៉ុន្មានហើយ?",
+      "translation": "Sure. How long have you been learning Khmer?",
+      "known": false,
+      "romanization": "ban. neak rien pheasa khmer ban royeak pel ponman haey?"
+    },
+    {
+      "speaker": "B",
+      "text": "ប្រាំមួយខែហើយ។",
+      "translation": "Six months now.",
+      "romanization": "pram muoy khae haey",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ថ្ងៃនេះចង់រៀនអ្វី?",
+      "translation": "What do you want to learn today?",
+      "romanization": "thngai nih chong rien avei?",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ពាក្យ «hungry» ជាភាសាខ្មែរថាម៉េច?",
+      "translation": "What's the word for \"hungry\" in Khmer?",
+      "romanization": "Peak \"hungry\" chea pheasa Khmer tha mech?",
+      "known": true
+    },
+    {
+      "speaker": "A",
+      "text": "គឺ «ឃ្លាន»។",
+      "translation": "It's \"khlean\".",
+      "romanization": "keu \"khlean\"",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "ខ្ញុំឃ្លានហើយ។ ខ្ញុំនិយាយត្រូវទេ?",
+      "translation": "I'm hungry now. Did I say that right?",
+      "romanization": "khnhom khlean haey. khnhom niyiey trov te?",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ត្រូវហើយ។ ហើយពាក្យ «thirsty» គឺ «ស្រេកទឹក»។",
+      "translation": "That's right. And the word \"thirsty\" is \"srek tuk\".",
+      "romanization": "trov haey. haey peak \"thirsty\" keu \"srek tuk\"",
+      "known": false
+    },
+    {
+      "speaker": "B",
+      "text": "អ៊ីចឹង ខ្ញុំស្រេកទឹក។",
+      "translation": "So, I'm thirsty.",
+      "romanization": "eychoeng, khnhom srek tuk",
+      "known": false
+    },
+    {
+      "speaker": "A",
+      "text": "ល្អណាស់ អ្នករៀនឆាប់ចេះណាស់។",
+      "translation": "Very good, you pick things up quickly.",
+      "romanization": "l'or nas, neak rien chhab cheh nas",
+      "known": false
+    }
+  ]
+}
