@@ -46,8 +46,24 @@ async function pool<T>(items: T[], job: (item: T) => Promise<void>): Promise<num
   return failed;
 }
 
-/** Saves whatever is new or changed and prunes what's gone. Throws if offline. */
-export async function downloadAll(onProgress: (done: number, total: number) => void): Promise<number> {
+type OnProgress = (done: number, total: number) => void;
+
+let running: Promise<number> | null = null;
+let report: OnProgress = () => {};
+
+export const isDownloading = () => running !== null;
+
+/**
+ * Saves whatever is new or changed and prunes what's gone. Throws if offline.
+ * A call made while one is running joins it and takes over its progress.
+ */
+export function downloadAll(onProgress: OnProgress): Promise<number> {
+  report = onProgress;
+  running ??= download().finally(() => (running = null));
+  return running;
+}
+
+async function download(): Promise<number> {
   // Ask the browser not to evict our data. It may decline.
   await navigator.storage?.persist?.().catch(() => {});
   const cache = await caches.open(CONTENT);
@@ -80,7 +96,7 @@ export async function downloadAll(onProgress: (done: number, total: number) => v
     try {
       await cache.put(url, await fetchOk(url));
     } finally {
-      onProgress(++done, missing.length);
+      report(++done, missing.length);
     }
   });
 
