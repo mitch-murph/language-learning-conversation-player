@@ -36,7 +36,7 @@ export default function App() {
 
   const refresh = useCallback(() => {
     setError(false);
-    setList(null);
+    setList((cur) => (cur?.length ? cur : null)); // keep a loaded list on screen
     listConversations().then(setList).catch(() => { setError(true); setList([]); });
   }, []);
   useEffect(refresh, [refresh]);

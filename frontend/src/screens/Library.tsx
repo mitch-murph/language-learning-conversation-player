@@ -3,6 +3,7 @@ import type { ConversationSummary, Progress } from "../types";
 import type { Theme } from "../storage";
 import { PlayIcon } from "../components/Icons";
 import { DifficultyChip } from "../components/DifficultyChip";
+import { Download } from "../components/Download";
 import { displayName, pad } from "../label";
 
 interface Props {
@@ -44,6 +45,8 @@ export function Library({ list, error, progress, selectedId, lastId, theme, onTo
         </select>
         <button onClick={onHideAll} disabled={!anyRevealed}>Hide all</button>
       </div>
+
+      {list && list.length > 0 && <Download list={list} onDone={onRefresh} />}
 
       <div className="scroll" style={{ padding: "0 16px 12px" }}>
         {list === null && !error && (

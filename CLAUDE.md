@@ -13,6 +13,10 @@ Listening player for generated two-speaker dialogues. See README.md for running 
 - **"Hidden until reveal" is UI-level only.** The API returns the full script; the player simply doesn't
   render text until the user peeks/reveals.
 - **Static content**: `frontend/public/content/index.json` + `<slug>/conversation.json` + `NN.mp3`. Slugs are `<lang>-<topic>`, never include difficulty (many conversations per language/difficulty are expected).
+- **Installable PWA, works offline** (used on iPhone from the Home Screen). The Download button (`src/offline.ts`)
+  saves all content with the Cache API; `public/sw.js` keeps the app and serves saved files, including Safari's range
+  requests. Audio URLs carry `?v=<audioHash>`. The github.io origin is shared with other apps, so cache names start
+  `cp-`. No service worker in dev; test offline with `npm run build && npm run preview`. Icons: `scripts/make-icon.mjs`.
 - **Visuals**: layout from the "Player" Claude Design canvas; colours copied from
   `../language-learning-mobile-phrasebook/src/theme.js` (blue accent, white / `#0f1115`). Fonts: IBM Plex
   (Sans, Sans KR, Thai Looped, Mono) + Noto Sans Khmer. Don't reintroduce the comic/ink themes.
