@@ -6,6 +6,7 @@ import { Library } from "./screens/Library";
 import { Player } from "./screens/Player";
 import { Reveal } from "./screens/Reveal";
 import { displayName } from "./label";
+import { useSwipeBack } from "./useSwipeBack";
 
 function useMedia(query: string) {
   const [m, setM] = useState(() => window.matchMedia(query).matches);
@@ -61,6 +62,7 @@ export default function App() {
 
   const goPlayer = (line: number) => { setStartLine(line); setView("player"); };
   const home = () => setView("library");
+  const swipeBack = useSwipeBack(home);
 
   const showLib = wide || view === "library";
   const showMain = wide || view !== "library";
@@ -84,7 +86,7 @@ export default function App() {
       )}
       {showMain && (
         <main className="main-col">
-          <div className="main-inner">
+          <div className="main-inner" {...(view === "player" ? swipeBack : {})}>
             {!conv || view === "library" ? (
               <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 8, color: "var(--mu)", padding: 32, textAlign: "center" }}>
                 <div style={{ fontSize: 20, fontWeight: 600, color: "var(--tx)" }}>Pick a conversation</div>
